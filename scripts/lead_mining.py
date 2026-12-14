@@ -414,6 +414,7 @@ def main() -> int:
     ap.add_argument("--videos", type=int, default=8, help="保留的视频数上限")
     ap.add_argument("--comments", type=int, default=12, help="每个视频抓取的评论上限")
     ap.add_argument("--recent-days", type=int, default=0, help="只保留最近 N 天发布的视频（0=不限）")
+    ap.add_argument("--fallback-days", type=int, default=0, help="近期视频不足 2 条时放宽到 N 天")
     ap.add_argument("--dry-run", action="store_true", help="只打印摘要，不写文件/不更新状态")
     ap.add_argument("--verbose", action="store_true", help="dry-run 时打印全部候选")
     args = ap.parse_args()
@@ -484,17 +485,26 @@ def main() -> int:
                 pass
             time.sleep(0.3)
 
-    videos = rank_videos(list(uniq.values()))[: args.videos]
+    pool = rank_videos(list(uniq.values()))
 
-    if args.recent_days > 0:
-        cutoff = now_local() - timedelta(days=args.recent_days)
-        def recent(v):
+    def within_days(items, days):
+        cutoff = now_local() - timedelta(days=days)
+        out = []
+        for v in items:
             try:
                 d = datetime.strptime(v.get("pubdate") or "", "%Y-%m-%d").replace(tzinfo=now_local().tzinfo)
-                return d >= cutoff
+                if d >= cutoff:
+                    out.append(v)
             except Exception:
-                return False
-        videos = [v for v in videos if recent(v)]
+                pass
+        return out
+
+    days_used = args.recent_days
+    videos = within_days(pool, args.recent_days) if args.recent_days > 0 else pool
+    if args.recent_days > 0 and len(videos) < 2 and args.fallback_days > args.recent_days:
+        videos = within_days(pool, args.fallback_days)
+        days_used = args.fallback_days
+    videos = videos[: args.videos]
 
     if not videos:
         print("没有找到符合条件的视频；检查关键词/行业过滤。", file=sys.stderr)
@@ -535,6 +545,7 @@ def main() -> int:
         "keywords_used": keywords,
         "city_variant": city,
         "recent_days": args.recent_days,
+        "days_used": days_used,
         "search_orders": search_orders,
         "scoring": cfg["scoring"],
         "stats": {

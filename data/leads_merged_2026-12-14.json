@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T15:19:23.322509+00:00",
+  "generated_at": "2026-12-14T16:01:45.688789+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 34,
+    "runs": 35,
     "candidates": 72,
     "tier_a": 0,
     "tier_b": 12,
@@ -726,6 +726,27 @@
       "stats": {
         "videos_scanned": 5,
         "videos_kept": 3,
+        "comments_scanned": 3,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_160133",
+      "file": "2026-12-14_160133.json",
+      "industry": "少儿艺术·音乐",
+      "keywords": [
+        "少儿艺术 加盟",
+        "音乐机构 创业 厦门",
+        "少儿艺术培训 找铺"
+      ],
+      "city_variant": "厦门",
+      "generated_at": "2026-12-14T16:01:33.367022+00:00",
+      "stats": {
+        "videos_scanned": 4,
+        "videos_kept": 1,
         "comments_scanned": 3,
         "candidates": 0,
         "tier_a": 0,

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T13:41:48.368014+00:00",
+  "generated_at": "2026-12-14T14:33:59.041899+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 32,
-    "candidates": 71,
+    "runs": 33,
+    "candidates": 72,
     "tier_a": 0,
-    "tier_b": 11,
+    "tier_b": 12,
     "tier_c": 18,
     "tier_d": 42
   },
@@ -23,10 +23,11 @@
     "马术俱乐部": 1,
     "健身私教": 1,
     "高端宠物": 1,
+    "高尔夫": 1,
     "少儿艺术·音乐": 1
   },
   "by_tier": {
-    "B": 11,
+    "B": 12,
     "C": 18,
     "D": 42
   },
@@ -689,6 +690,27 @@
         "tier_b": 0,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-14_143314",
+      "file": "2026-12-14_143314.json",
+      "industry": "高尔夫",
+      "keywords": [
+        "高尔夫 投资",
+        "室内高尔夫 开店 苏州",
+        "高尔夫 装修"
+      ],
+      "city_variant": "苏州",
+      "generated_at": "2026-12-14T14:33:14.159351+00:00",
+      "stats": {
+        "videos_scanned": 7,
+        "videos_kept": 6,
+        "comments_scanned": 1,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 1,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -978,6 +1000,42 @@
       "tier": "B",
       "first_seen_run": "2026-12-14_032530",
       "last_seen_run": "2026-12-14_032530",
+      "seen_runs": 1
+    },
+    {
+      "username": "顺意创业日记",
+      "user_url": "https://space.bilibili.com/487636896",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1rnk6zuEC9",
+      "video_title": "投资人、高尔夫球会所，我的创业日记",
+      "video_published_at": "2026-12-03",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高尔夫",
+      "keyword": "高尔夫 投资",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 4,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "标题自述“投资人、高尔夫球会所，我的创业日记”，疑似经营者但未明确",
+        "pay_capacity": "高尔夫会所属高投入",
+        "urgency": "在经营/投资阶段，有获客与选址需求",
+        "industry_fit": "明确属于高尔夫",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2026-12-03，近期"
+      },
+      "weighted_score": 69,
+      "tier": "B",
+      "first_seen_run": "2026-12-14_143314",
+      "last_seen_run": "2026-12-14_143314",
       "seen_runs": 1
     },
     {

@@ -15,7 +15,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 import glob
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -413,6 +413,7 @@ def main() -> int:
     ap.add_argument("--keywords", help="自定义关键词，用 | 分隔（覆盖轮换）")
     ap.add_argument("--videos", type=int, default=8, help="保留的视频数上限")
     ap.add_argument("--comments", type=int, default=12, help="每个视频抓取的评论上限")
+    ap.add_argument("--recent-days", type=int, default=0, help="只保留最近 N 天发布的视频（0=不限）")
     ap.add_argument("--dry-run", action="store_true", help="只打印摘要，不写文件/不更新状态")
     ap.add_argument("--verbose", action="store_true", help="dry-run 时打印全部候选")
     args = ap.parse_args()
@@ -451,7 +452,8 @@ def main() -> int:
             keywords[1] = f"{keywords[1]} {city}"
 
     videos_all = []
-    orders = ["totalrank", "pubdate", "click"]
+    orders = ["pubdate", "pubdate", "pubdate"] if args.recent_days > 0 else ["totalrank", "pubdate", "click"]
+
     base = state.get("run_counter", 0)
     search_orders = []
     for i, kw in enumerate(keywords):
@@ -483,6 +485,16 @@ def main() -> int:
             time.sleep(0.3)
 
     videos = rank_videos(list(uniq.values()))[: args.videos]
+
+    if args.recent_days > 0:
+        cutoff = now_local() - timedelta(days=args.recent_days)
+        def recent(v):
+            try:
+                d = datetime.strptime(v.get("pubdate") or "", "%Y-%m-%d").replace(tzinfo=now_local().tzinfo)
+                return d >= cutoff
+            except Exception:
+                return False
+        videos = [v for v in videos if recent(v)]
 
     if not videos:
         print("没有找到符合条件的视频；检查关键词/行业过滤。", file=sys.stderr)
@@ -522,6 +534,7 @@ def main() -> int:
                      "tier": industry.get("tier"), "license": industry.get("license")},
         "keywords_used": keywords,
         "city_variant": city,
+        "recent_days": args.recent_days,
         "search_orders": search_orders,
         "scoring": cfg["scoring"],
         "stats": {

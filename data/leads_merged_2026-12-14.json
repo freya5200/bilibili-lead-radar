@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T12:40:53.415922+00:00",
+  "generated_at": "2026-12-14T13:11:16.192533+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 30,
+    "runs": 31,
     "candidates": 71,
     "tier_a": 0,
     "tier_b": 11,
@@ -642,6 +642,27 @@
         "videos_scanned": 8,
         "videos_kept": 2,
         "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_131103",
+      "file": "2026-12-14_131103.json",
+      "industry": "高端瑜伽",
+      "keywords": [
+        "瑜伽 加盟",
+        "高端瑜伽 创业 南京",
+        "瑜伽馆 招合伙人"
+      ],
+      "city_variant": "南京",
+      "generated_at": "2026-12-14T13:11:03.847936+00:00",
+      "stats": {
+        "videos_scanned": 16,
+        "videos_kept": 1,
+        "comments_scanned": 3,
         "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,

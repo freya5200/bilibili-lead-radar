@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T11:39:54.311399+00:00",
+  "generated_at": "2026-12-14T12:10:19.350149+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 28,
+    "runs": 29,
     "candidates": 71,
     "tier_a": 0,
     "tier_b": 11,
@@ -600,6 +600,27 @@
         "videos_scanned": 3,
         "videos_kept": 1,
         "comments_scanned": 3,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_121003",
+      "file": "2026-12-14_121003.json",
+      "industry": "美容院（皮肤管理）",
+      "keywords": [
+        "美容院 获客",
+        "开美容院 成本 杭州",
+        "美容院 转让"
+      ],
+      "city_variant": "杭州",
+      "generated_at": "2026-12-14T12:10:03.433686+00:00",
+      "stats": {
+        "videos_scanned": 17,
+        "videos_kept": 7,
+        "comments_scanned": 1,
         "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,

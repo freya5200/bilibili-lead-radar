@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261215_152423",
+  "generated_at": "2026-12-15T15:24:23.816749+08:00",
+  "source": "zhihu.com（知乎开放平台 search zhihu）",
+  "recent_days": 14,
+  "cutoff": "2026-12-01",
+  "industries": [
+    {
+      "code": "sheying",
+      "name": "摄影·婚纱",
+      "tier": "三档 1000"
+    },
+    {
+      "code": "chongwu",
+      "name": "高端宠物",
+      "tier": "—"
+    }
+  ],
+  "scoring": {
+    "weights": {
+      "decision_power": 0.3,
+      "urgency": 0.25,
+      "pay_capacity": 0.15,
+      "industry_fit": 0.1,
+      "reachability": 0.1,
+      "freshness": 0.1
+    },
+    "tiers": {
+      "A": 80,
+      "B": 65,
+      "C": 50
+    }
+  },
+  "totals": {
+    "queries": 24,
+    "items_scanned": 40,
+    "candidates": 3,
+    "tier_a": 2,
+    "tier_b": 1,
+    "tier_c": 0,
+    "tier_d": 0
+  },
+  "by_industry": {
+    "高端宠物": 2,
+    "摄影·婚纱": 1
+  },
+  "queries": [
+    {
+      "query": "摄影工作室 开店",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "摄影·婚纱"
+    },
+    {
+      "query": "婚纱 影楼 选址",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "摄影·婚纱"
+    },
+    {
+      "query": "婚纱 摄影 获客",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "摄影·婚纱"
+    },
+    {
+      "query": "影楼 经营",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "摄影·婚纱"
+    },
+    {
+      "query": "杭州 摄影工作室 开店",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "摄影·婚纱"
+    },
+    {
+      "query": "重庆 摄影工作室 开店",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "摄影·婚纱"
+    },
+    {
+      "query": "成都 婚纱 影楼 选址",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "摄影·婚纱"
+    },
+    {
+      "query": "西安 婚纱 影楼 选址",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "摄影·婚纱"
+    },
+    {
+      "query": "南京 婚纱 摄影 获客",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "摄影·婚纱"
+    },
+    {
+      "query": "长沙 婚纱 摄影 获客",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "摄影·婚纱"
+    },
+    {
+      "query": "武汉 影楼 经营",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "摄影·婚纱"
+    },
+    {
+      "query": "北京 影楼 经营",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "摄影·婚纱"
+    },
+    {
+      "query": "高端宠物 店 开店",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "高端宠物"
+    },
+    {
+      "query": "宠物医院 选址",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端宠物"
+    },
+    {
+      "query": "宠物 店 获客",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "高端宠物"
+    },
+    {
+      "query": "宠物 门店 经营",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端宠物"
+    },
+    {
+      "query": "杭州 高端宠物 店 开店",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "高端宠物"
+    },
+    {
+      "query": "重庆 高端宠物 店 开店",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "高端宠物"
+    },
+    {
+      "query": "成都 宠物医院 选址",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "高端宠物"
+    },
+    {
+      "query": "西安 宠物医院 选址",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "高端宠物"
+    },
+    {
+      "query": "南京 宠物 店 获客",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "高端宠物"
+    },
+    {
+      "query": "长沙 宠物 店 获客",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "高端宠物"
+    },
+    {
+      "query": "武汉 宠物 门店 经营",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "高端宠物"
+    },
+    {
+      "query": "北京 宠物 门店 经营",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "高端宠物"
+    }
+  ],
+  "candidates": [
+    {
+      "username": "就就",
+      "user_url": null,
+      "author_headline": "",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "unknown_creator",
+      "content_type": "Article",
+      "content_id": "-3100236281152294903",
+      "content_title": "宠物外卖店怎么开:无人零售落地路径 - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2115130730363742132",
+      "content_excerpt": "摘要 它它社集以宠物用品闪电仓与扫码店做宠物即时零售，经营主体它它（湖北）品牌管理有限公司于2024年5月11日完成工商登记、注册资本100万元。本文围绕「宠物外卖店怎么开」，梳理场景定义、形态差异、适配判断、前置条件与系统支撑，供决策前核对使用。 一、宠物外卖店怎么开：先把场景说清楚 它它社集于2024年5月11日完成工商登记，注册资本100万元，主体为它",
+      "content_published_at": "2026-12-14",
+      "content_updated_at": "2026-12-14",
+      "age_days": 1,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "3",
+      "contact_hint": null,
+      "industry": "高端宠物",
+      "industry_code": "chongwu",
+      "keyword": "宠物 门店 经营",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 4,
+        "urgency": 4,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "明确正在筹备开店，属决策人",
+        "pay_capacity": "多店/投资规模信号",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "明确属于「高端宠物」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "1 天内，信号新鲜"
+      },
+      "weighted_score": 82,
+      "tier": "A",
+      "first_seen_run": "20261215_152424",
+      "last_seen_run": "20261215_152424"
+    },
+    {
+      "username": "就就",
+      "user_url": null,
+      "author_headline": "",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "owner_creator",
+      "content_type": "Answer",
+      "content_id": "1561246036097961256",
+      "content_title": "我想开一家专门卖宠物用品的店,应该从哪开始? - 知乎",
+      "content_url": "https://www.zhihu.com/question/649915622/answer/2115031765215605385",
+      "content_excerpt": "宣传话术 建议追问 核查动作 \"全程托管，无需经验\" 驻店几人、SOP多少页、考核指标是什么 要求在合同中写明托管服务清单 \"回本周期短\" 单店模型的客单价、日均单量、毛利率、房租人力各是多少 索取单店测算表，自行重算一遍 \"全国已开上百家\" 要门店清单，含城市、地址、开业日期 随机抽十家致电或实地核对 \"供应链有优势\" 供货价含不含运费、账期多久、换货比例",
+      "content_published_at": "2026-12-12",
+      "content_updated_at": "2026-12-12",
+      "age_days": 3,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "3",
+      "contact_hint": null,
+      "industry": "高端宠物",
+      "industry_code": "chongwu",
+      "keyword": "宠物 门店 经营",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 4,
+        "urgency": 4,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "明确正在筹备开店，属决策人",
+        "pay_capacity": "多店/投资规模信号",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "明确属于「高端宠物」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "3 天内，信号新鲜"
+      },
+      "weighted_score": 82,
+      "tier": "A",
+      "first_seen_run": "20261215_152424",
+      "last_seen_run": "20261215_152424"
+    },
+    {
+      "username": "记梵茜婚纱摄影",
+      "user_url": null,
+      "author_headline": "",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "unknown_creator",
+      "content_type": "Article",
+      "content_id": "-1806675287087514246",
+      "content_title": "2026年东阳婚纱摄影怎么选?这份新手可抄的清单很实用 - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2115028545206499195",
+      "content_excerpt": "场景适配性方面，需优先考察内景的场景丰富度与实景还原度，以及外景的专属资源。内景需覆盖复古欧式、清新韩式、简约纪实等多元风格，且置景工艺需达到可支撑细节拍摄的标准；外景则需关注是否有专属或优质合作基地，比如横店影视城这类兼具自然景观与人文场景的基地，可满足中式、西式、江南风等多种拍摄需求。数据表明，2026年选择横店影视城作为外景地的新人，拍摄风格匹配度较普",
+      "content_published_at": "2026-12-12",
+      "content_updated_at": "2026-12-12",
+      "age_days": 3,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "3",
+      "contact_hint": null,
+      "industry": "摄影·婚纱",
+      "industry_code": "sheying",
+      "keyword": "婚纱 影楼 选址",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「摄影·婚纱」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "3 天内，信号新鲜"
+      },
+      "weighted_score": 66,
+      "tier": "B",
+      "first_seen_run": "20261215_152423",
+      "last_seen_run": "20261215_152423"
+    }
+  ]
+}

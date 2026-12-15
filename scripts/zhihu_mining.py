@@ -159,6 +159,12 @@ SERVICE_RE = re.compile(
 )
 MEDIA_RE = re.compile(r"日报|新闻|电视台|官方|融媒体|资讯|财经|晚报|周刊|传媒|观察|研究|发布|知乎日报")
 BROKER_RE = re.compile(r"地产|商铺|中介|经纪人|招商|转让|出租|求租|选址顾问")
+# 内容营销/服务商/招商噪音：标题命中直接判非线索
+NOISE_RE = re.compile(
+    r"运营商|代运营|广告投放|投流|招商加盟|加盟招商|推荐榜|预约系统|订场系统|收银系统|"
+    r"装修公司|装饰工程|装修报价|招商率|打卡地|网红|干货|攻略|指南|全拆解|"
+    r"培训营|陪跑|课程|商学院|测评|探店|哪个好|怎么选|值得去"
+)
 CONSUMER_RE = re.compile(
     r"避雷|踩坑|测评|种草|体验|探店|消费者|顾客|求推荐|哪家好|多少钱|被骗|投诉|烂脸|后悔|值不值"
 )
@@ -252,7 +258,10 @@ def score(text: str, title: str, author: str, headline: str,
     reasons: dict[str, str] = {}
     a_kind, a_dp = classify_author(author, headline, title)
 
-    if a_kind == "media":
+    if NOISE_RE.search(title):
+        a_kind = "service_provider"
+        dp, reasons["decision_power"] = 1, "标题是内容营销/服务商/招商类，不是开店决策者"
+    elif a_kind == "media":
         dp, reasons["decision_power"] = 1, "媒体/资讯号，不是付费决策者"
     elif a_kind == "broker":
         dp, reasons["decision_power"] = 1, "地产/商铺中介或招商方，是卖方"
@@ -286,6 +295,8 @@ def score(text: str, title: str, author: str, headline: str,
 
     if a_kind in ("media", "service_provider", "broker"):
         ur, reasons["urgency"] = 1, "内容为媒体/服务商选题，非自身需求"
+        if NOISE_RE.search(title):
+            reasons["urgency"] = "运营/招商/营销内容，无真实开店需求"
     elif URGENT_RE.search(text):
         ur, reasons["urgency"] = 5, "有明确、近期的开店/获客动作"
     elif re.search(r"想开|打算|准备|计划|考虑|咨询|求教|请教|怎么开|如何开|开店", text):

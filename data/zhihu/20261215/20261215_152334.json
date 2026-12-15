@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261215_152334",
+  "generated_at": "2026-12-15T15:23:34.799144+08:00",
+  "source": "zhihu.com（知乎开放平台 search zhihu）",
+  "recent_days": 14,
+  "cutoff": "2026-12-01",
+  "industries": [
+    {
+      "code": "kouqiang",
+      "name": "口腔（牙科）",
+      "tier": "二档 600"
+    },
+    {
+      "code": "meirong",
+      "name": "美容院（皮肤管理）",
+      "tier": "二档 600"
+    }
+  ],
+  "scoring": {
+    "weights": {
+      "decision_power": 0.3,
+      "urgency": 0.25,
+      "pay_capacity": 0.15,
+      "industry_fit": 0.1,
+      "reachability": 0.1,
+      "freshness": 0.1
+    },
+    "tiers": {
+      "A": 80,
+      "B": 65,
+      "C": 50
+    }
+  },
+  "totals": {
+    "queries": 24,
+    "items_scanned": 60,
+    "candidates": 4,
+    "tier_a": 1,
+    "tier_b": 2,
+    "tier_c": 0,
+    "tier_d": 1
+  },
+  "by_industry": {
+    "口腔（牙科）": 2,
+    "美容院（皮肤管理）": 2
+  },
+  "queries": [
+    {
+      "query": "牙科 诊所 开店",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "口腔（牙科）"
+    },
+    {
+      "query": "口腔 诊所 选址",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "口腔（牙科）"
+    },
+    {
+      "query": "口腔 获客",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "口腔（牙科）"
+    },
+    {
+      "query": "口腔 加盟",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "口腔（牙科）"
+    },
+    {
+      "query": "杭州 牙科 诊所 开店",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "口腔（牙科）"
+    },
+    {
+      "query": "重庆 牙科 诊所 开店",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "口腔（牙科）"
+    },
+    {
+      "query": "成都 口腔 诊所 选址",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "口腔（牙科）"
+    },
+    {
+      "query": "西安 口腔 诊所 选址",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "口腔（牙科）"
+    },
+    {
+      "query": "南京 口腔 获客",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "口腔（牙科）"
+    },
+    {
+      "query": "长沙 口腔 获客",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "口腔（牙科）"
+    },
+    {
+      "query": "武汉 口腔 加盟",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "口腔（牙科）"
+    },
+    {
+      "query": "北京 口腔 加盟",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "口腔（牙科）"
+    },
+    {
+      "query": "美容院 开店",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "美容院（皮肤管理）"
+    },
+    {
+      "query": "皮肤管理 工作室 创业",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "美容院（皮肤管理）"
+    },
+    {
+      "query": "美业 获客",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "美容院（皮肤管理）"
+    },
+    {
+      "query": "美容院 转让 经营",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "美容院（皮肤管理）"
+    },
+    {
+      "query": "杭州 美容院 开店",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "美容院（皮肤管理）"
+    },
+    {
+      "query": "重庆 美容院 开店",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "美容院（皮肤管理）"
+    },
+    {
+      "query": "成都 皮肤管理 工作室 创业",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "美容院（皮肤管理）"
+    },
+    {
+      "query": "西安 皮肤管理 工作室 创业",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "美容院（皮肤管理）"
+    },
+    {
+      "query": "南京 美业 获客",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "美容院（皮肤管理）"
+    },
+    {
+      "query": "长沙 美业 获客",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "美容院（皮肤管理）"
+    },
+    {
+      "query": "武汉 美容院 转让 经营",
+      "code": 30001,
+      "items": 0,
+      "kept_after_pipeline": 0,
+      "industry": "美容院（皮肤管理）"
+    },
+    {
+      "query": "北京 美容院 转让 经营",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "美容院（皮肤管理）"
+    }
+  ],
+  "candidates": [
+    {
+      "username": "阳佗诊所设计笔记",
+      "user_url": null,
+      "author_headline": "拾柒年只做一件事：让医疗空间好用好落地\n牙科·医美·门诊·医院·中医馆\n平面动线｜消防卫生｜筹建落地\n从选址到报建，帮你把坑提前填了",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "owner_creator",
+      "content_type": "Answer",
+      "content_id": "-7662393368913757260",
+      "content_title": "如果我以后想开一间口腔诊所,我该从哪些方面考虑?或者创新? - 知乎",
+      "content_url": "https://www.zhihu.com/question/13361541278/answer/2115547860355781615",
+      "content_excerpt": "如果是我，可能先不找设计师。先想清楚诊所准备靠什么活。哪怕先写在一张纸上，也比急着看效果图强。 我做了十几年医疗空间，见过不少诊所，设备不差，医生技术也过得去，开业后却总有点别扭。有的诊室不够用，有的护士一天来回跑，有的大厅空着，诊疗区挤成一团。 这些问题很少是开业后才出现的，图纸上往往就有迹象。 所以真要说考虑顺序，我会先看三件事：能不能合规开门；账能不能",
+      "content_published_at": "2026-12-13",
+      "content_updated_at": "2026-12-13",
+      "age_days": 2,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "2",
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "industry_code": "kouqiang",
+      "keyword": "牙科 诊所 开店",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 4,
+        "urgency": 4,
+        "industry_fit": 5,
+        "reachability": 4,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "明确正在筹备开店，属决策人",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "主动求联系，接受沟通",
+        "freshness": "2 天内，信号新鲜"
+      },
+      "weighted_score": 84,
+      "tier": "A",
+      "first_seen_run": "20261215_152334",
+      "last_seen_run": "20261215_152334"
+    },
+    {
+      "username": "美女村村长",
+      "user_url": "https://www.zhihu.com/people/71-62-9-5",
+      "author_headline": "",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "unknown_creator",
+      "content_type": "Article",
+      "content_id": "6145624534859400140",
+      "content_title": "2027年做皮肤管理加盟,靠谱品牌到底怎么选 - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2111435126387237444",
+      "content_excerpt": "最近后台攒了几十条粉丝提问：2027年想开家皮肤管理店，市面上加盟品牌多到挑花眼，吹得一个比一个神，到底怎么选才不会当韭菜？ 做美业调研这些年，见过太多人砸十几万加盟费，最后换回来一堆卖不掉的套盒、没人管的烂摊子。其实靠谱的皮肤管理加盟品牌，根本不用靠花里胡哨的概念包装，盯紧3个核心维度就行，结合上海舒尼化妆品有限公司旗下再爱一次健康养肤的真实门店数据，给大",
+      "content_published_at": "2026-12-02",
+      "content_updated_at": "2026-12-02",
+      "age_days": 13,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "2",
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "industry_code": "meirong",
+      "keyword": "皮肤管理 工作室 创业",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 3,
+        "urgency": 4,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "明确正在筹备开店，属决策人",
+        "pay_capacity": "多店/投资规模信号、低预算/小体量",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "13 天内，信号新鲜"
+      },
+      "weighted_score": 79,
+      "tier": "B",
+      "first_seen_run": "20261215_152335",
+      "last_seen_run": "20261215_152335"
+    },
+    {
+      "username": "医企无忧",
+      "user_url": null,
+      "author_headline": "",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "owner_creator",
+      "content_type": "Article",
+      "content_id": "-1846223550500727485",
+      "content_title": "开一家口腔诊所,从选址到接诊要多久?全流程时间表和 5 个避坑点 - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2114809372505395655",
+      "content_excerpt": "1.施工前：委托有资质的机构做职业病危害放射防护预评价，把报告报属地卫生健康部门做建设项目卫生审查。卫生健康部门自收到预评价报告之日起 30 日内作出审核决定，审核通过才能施工（第十二条）。 2.竣工后、验收前：做职业病危害控制效果评价，申请卫生验收（第十三条）。 3.开展放射诊疗前：申请《放射诊疗许可证》，提交许可申请表、《医疗机构执业许可证》或《设置医疗",
+      "content_published_at": "2026-12-11",
+      "content_updated_at": "2026-12-11",
+      "age_days": 4,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "2",
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "industry_code": "kouqiang",
+      "keyword": "牙科 诊所 开店",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "明确正在筹备开店，属决策人",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "4 天内，信号新鲜"
+      },
+      "weighted_score": 69,
+      "tier": "B",
+      "first_seen_run": "20261215_152334",
+      "last_seen_run": "20261215_152334"
+    },
+    {
+      "username": "观澜主笔",
+      "user_url": null,
+      "author_headline": "上海美哈联合创始人｜复旦心理学学士｜帮想做私护、美业的人选对品、跑通生意\n负责女性私护产品的源头供应链与线上渠道。复旦大学心理学理学学士，长期研究亲密关系与性心理。想做私护、美业、ODM/OEM、达人合作的朋友，我帮你选对品、跑通生意；女生关心的日常护理和亲密关系问题，我从心理学和源头工厂两个角度讲清楚。擅长话题：私护与美业选品、亲密关系的心理学视角。",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "media",
+      "content_type": "Answer",
+      "content_id": "2708066788058882544",
+      "content_title": "想开小型美容院,怎么入手,产品怎么选,仪器怎么弄,新手ying? - 知乎",
+      "content_url": "https://www.zhihu.com/question/278385249/answer/2114690159228744951",
+      "content_excerpt": "开店选址和仪器我不在行，就不乱说了。只说产品这一块：小店起步，产品别贪多，先选两三样能让老顾客回来的；进货前问清楚是谁生产的、每批检了什么；头一批量压小，现金留着付房租和人工。 先交代立场：我是观澜，上海美哈医药集团联合创始人，我们做女性私护品牌花田微香，美容院院线是我们在做的渠道。所以我有利益相关，下面不推荐具体品牌，只说怎么挑，拿去问哪家都适用。 一、小",
+      "content_published_at": "2026-12-11",
+      "content_updated_at": "2026-12-11",
+      "age_days": 4,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "3",
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "industry_code": "meirong",
+      "keyword": "美容院 开店",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "媒体/资讯号，不是付费决策者",
+        "pay_capacity": "低预算/小体量",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "4 天内，信号新鲜"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "20261215_152335",
+      "last_seen_run": "20261215_152335"
+    }
+  ]
+}

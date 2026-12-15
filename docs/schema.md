@@ -35,3 +35,21 @@
 | tier | A/B/C/D |
 | first_seen_run / last_seen_run | 首次/最近出现的轮次 |
 | seen_runs | 被多少轮命中（去重后） |
+
+## 知乎侧（data/zhihu）
+
+知乎轮次文件与 B 站同源同分，差异字段如下（详见 `data/zhihu/README.md`）：
+
+| 字段 | 说明 |
+|---|---|
+| content_type | Answer / Article |
+| content_id | 知乎内容 ID |
+| content_title | 标题 |
+| **content_url** | 原文链接（去 utm 参数） |
+| content_excerpt | 正文摘要（180 字） |
+| content_published_at / content_updated_at | 发布 / 更新日期 |
+| age_days | 距今天数，只保留 ≤14 |
+| votes / comments / authority_level | 点赞、评论、权威等级 |
+| author_headline / author_badge | 作者简介与认证 |
+| industry_code | 行业 code（yimei/kouqiang/... ） |
+| first_seen_run / last_seen_run | 首次 / 最近出现的轮次 |

@@ -26,8 +26,19 @@ A ≥80，B 65-79，C 50-64，D <50；超过一年的旧信号最高 B。
 - `data/leads_merged_latest.json`：去重后的全量合并集（含 runs 与 candidates）
 - `data/leads_merged_<date>.json`：按日快照
 - `data/summary.md`：按行业统计与得分前 10
+- `data/zhihu/`：知乎侧线索，按「每日文件夹 + 时间戳文件」组织，只保留近 14 天内容
 
-单条候选字段见 `docs/schema.md`。
+单条候选字段见 `docs/schema.md`；知乎数据结构见 `data/zhihu/README.md`。
+
+### 知乎侧数据
+
+```text
+data/zhihu/20261215/20261215_152055.json   # 每日文件夹 + 时间戳文件名
+```
+
+- 采集：`python3 scripts/zhihu_mining.py --recent-days 14`（走知乎官方 CLI，13 行业 × 关键词 × 城市变体）
+- 每日多个批次，每批写一个新的时间戳 JSON；`data/zhihu/latest.json` 为近 14 天合并去重快照。
+- 每条线索都带 `content_url` 原文链接，字段与 B 站侧对齐（六维评分 + A/B/C/D 等级）。
 
 ## 方法
 
@@ -39,4 +50,4 @@ A ≥80，B 65-79，C 50-64，D <50；超过一年的旧信号最高 B。
 
 ## 免责声明
 
-数据来自 B 站公开视频与评论，仅用于商业研究与线索筛选；请遵守平台规则，不要批量骚扰或爬取隐私信息。联系对方前请自行核实身份。
+数据来自 B 站公开视频与评论、知乎公开问答与文章，仅用于商业研究与线索筛选；请遵守平台规则，不要批量骚扰或爬取隐私信息。联系对方前请自行核实身份。

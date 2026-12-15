@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T15:11:03.844587+00:00",
+  "generated_at": "2026-12-15T16:10:36.654815+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 59,
-    "candidates": 72,
+    "runs": 60,
+    "candidates": 76,
     "tier_a": 0,
     "tier_b": 12,
-    "tier_c": 18,
-    "tier_d": 42
+    "tier_c": 20,
+    "tier_d": 44
   },
   "by_industry": {
     "医美（轻医美）": 18,
@@ -17,10 +17,10 @@
     "口腔（牙科）": 12,
     "普拉提": 7,
     "高端瑜伽": 6,
+    "马术俱乐部": 5,
     "网球": 5,
     "摄影·婚纱": 2,
     "少儿 STEM·英语": 2,
-    "马术俱乐部": 1,
     "健身私教": 1,
     "高端宠物": 1,
     "高尔夫": 1,
@@ -28,8 +28,8 @@
   },
   "by_tier": {
     "B": 12,
-    "C": 18,
-    "D": 42
+    "C": 20,
+    "D": 44
   },
   "runs": [
     {
@@ -1257,6 +1257,27 @@
         "tier_b": 0,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-15_154146",
+      "file": "2026-12-15_154146.json",
+      "industry": "马术俱乐部",
+      "keywords": [
+        "马术 老板",
+        "马术 运营 长沙",
+        "马术俱乐部 招聘 店长"
+      ],
+      "city_variant": "长沙",
+      "generated_at": "2026-12-15T15:41:46.638385+00:00",
+      "stats": {
+        "videos_scanned": 14,
+        "videos_kept": 1,
+        "comments_scanned": 3,
+        "candidates": 4,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -1909,6 +1930,42 @@
       "seen_runs": 1
     },
     {
+      "username": "甜崽逆袭记",
+      "user_url": "https://space.bilibili.com/3706935954115086",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1NcWZ6wEcF",
+      "video_title": "【全】我跟了京州最 bking 的男人三年。他滑雪，我扛长焦相机极限跟拍。高空俯冲，抓他的炫技转体马术，我骑另一匹马撒花瓣。确保镜头里，花瓣纷飞，他飞跃栏杆",
+      "video_published_at": "2026-11-13",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "马术 老板",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「马术俱乐部」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "32 天前"
+      },
+      "weighted_score": 58,
+      "tier": "C",
+      "first_seen_run": "2026-12-15_154146",
+      "last_seen_run": "2026-12-15_154146",
+      "seen_runs": 1
+    },
+    {
       "username": "鼎植爱牙圈",
       "user_url": "https://space.bilibili.com/630778043",
       "role": "video_author",
@@ -2341,6 +2398,42 @@
       "seen_runs": 1
     },
     {
+      "username": "虞戏枝",
+      "user_url": "https://space.bilibili.com/22962150",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1NcWZ6wEcF",
+      "video_title": "【全】我跟了京州最 bking 的男人三年。他滑雪，我扛长焦相机极限跟拍。高空俯冲，抓他的炫技转体马术，我骑另一匹马撒花瓣。确保镜头里，花瓣纷飞，他飞跃栏杆",
+      "video_published_at": "2026-11-13",
+      "comment": "女主真的好有精力啊，一天两份工，还得是男主给的多[笑哭]",
+      "comment_published_at": "2026-11-15",
+      "comment_likes": 161,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "马术 老板",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "30 天内，信号新鲜"
+      },
+      "weighted_score": 51,
+      "tier": "C",
+      "first_seen_run": "2026-12-15_154146",
+      "last_seen_run": "2026-12-15_154146",
+      "seen_runs": 1
+    },
+    {
       "username": "Itsechochen",
       "user_url": "https://space.bilibili.com/290284693",
       "role": "commenter",
@@ -2410,6 +2503,78 @@
       "tier": "D",
       "first_seen_run": "2026-12-13_200020",
       "last_seen_run": "2026-12-13_200020",
+      "seen_runs": 1
+    },
+    {
+      "username": "羽初狂岚",
+      "user_url": "https://space.bilibili.com/414851539",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1NcWZ6wEcF",
+      "video_title": "【全】我跟了京州最 bking 的男人三年。他滑雪，我扛长焦相机极限跟拍。高空俯冲，抓他的炫技转体马术，我骑另一匹马撒花瓣。确保镜头里，花瓣纷飞，他飞跃栏杆",
+      "video_published_at": "2026-11-13",
+      "comment": "省流：《为了爱情我变成了bking》",
+      "comment_published_at": "2026-11-13",
+      "comment_likes": 110,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "马术 老板",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "32 天前"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "first_seen_run": "2026-12-15_154146",
+      "last_seen_run": "2026-12-15_154146",
+      "seen_runs": 1
+    },
+    {
+      "username": "青山银鞍金骏眉",
+      "user_url": "https://space.bilibili.com/3546374473779629",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1NcWZ6wEcF",
+      "video_title": "【全】我跟了京州最 bking 的男人三年。他滑雪，我扛长焦相机极限跟拍。高空俯冲，抓他的炫技转体马术，我骑另一匹马撒花瓣。确保镜头里，花瓣纷飞，他飞跃栏杆",
+      "video_published_at": "2026-11-13",
+      "comment": "小甜文，还挺有意思的，不得不说女主和男主都是高精力人群了，一天两份工我看着的要没气了",
+      "comment_published_at": "2026-11-13",
+      "comment_likes": 151,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "马术 老板",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "32 天前"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "first_seen_run": "2026-12-15_154146",
+      "last_seen_run": "2026-12-15_154146",
       "seen_runs": 1
     },
     {

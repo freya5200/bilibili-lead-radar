@@ -1,0 +1,848 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261215_162000",
+  "generated_at": "2026-12-15T16:20:00.410628+08:00",
+  "source": "zhihu.com（知乎开放平台 search zhihu）",
+  "recent_days": 14,
+  "cutoff": "2026-12-01",
+  "industries": [
+    {
+      "code": "yujia",
+      "name": "高端瑜伽",
+      "tier": "三档 1000"
+    },
+    {
+      "code": "wangqiu",
+      "name": "网球",
+      "tier": "一档 300"
+    }
+  ],
+  "scoring": {
+    "weights": {
+      "decision_power": 0.3,
+      "urgency": 0.25,
+      "pay_capacity": 0.15,
+      "industry_fit": 0.1,
+      "reachability": 0.1,
+      "freshness": 0.1
+    },
+    "tiers": {
+      "A": 80,
+      "B": 65,
+      "C": 50
+    }
+  },
+  "totals": {
+    "queries": 48,
+    "items_scanned": 480,
+    "candidates": 10,
+    "tier_a": 3,
+    "tier_b": 5,
+    "tier_c": 0,
+    "tier_d": 2
+  },
+  "by_industry": {
+    "网球": 7,
+    "高端瑜伽": 3
+  },
+  "queries": [
+    {
+      "query": "高端瑜伽 馆 开店",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "瑜伽馆 选址",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "瑜伽馆 获客",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "瑜伽馆 经营 亏损",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "瑜伽馆 招老师 店长",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "瑜伽馆 装修 预算",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "瑜伽 老师 自己开馆",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "瑜伽馆 转让 接手",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "成都 高端瑜伽 馆 开店",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "西安 高端瑜伽 馆 开店",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "南京 瑜伽馆 选址",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "长沙 瑜伽馆 选址",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "武汉 瑜伽馆 获客",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "北京 瑜伽馆 获客",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "苏州 瑜伽馆 经营 亏损",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "上海 瑜伽馆 经营 亏损",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "重庆 瑜伽馆 招老师 店长",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "深圳 瑜伽馆 招老师 店长",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "西安 瑜伽馆 装修 预算",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "广州 瑜伽馆 装修 预算",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "长沙 瑜伽 老师 自己开馆",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "杭州 瑜伽 老师 自己开馆",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "北京 瑜伽馆 转让 接手",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "成都 瑜伽馆 转让 接手",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "高端瑜伽"
+    },
+    {
+      "query": "网球场 投资 开店",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "网球 俱乐部 选址",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "网球 培训 招生",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "网球 场地 经营",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "网球 俱乐部 招教练",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "网球场 建设 造价",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "网球 培训 机构 办证",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "网球 场馆 转让",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "成都 网球场 投资 开店",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "西安 网球场 投资 开店",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "南京 网球 俱乐部 选址",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "长沙 网球 俱乐部 选址",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "武汉 网球 培训 招生",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "北京 网球 培训 招生",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "苏州 网球 场地 经营",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "上海 网球 场地 经营",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "重庆 网球 俱乐部 招教练",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "深圳 网球 俱乐部 招教练",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "西安 网球场 建设 造价",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "广州 网球场 建设 造价",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "长沙 网球 培训 机构 办证",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "杭州 网球 培训 机构 办证",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "北京 网球 场馆 转让",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    },
+    {
+      "query": "成都 网球 场馆 转让",
+      "code": 0,
+      "items": 10,
+      "kept_after_pipeline": 10,
+      "industry": "网球"
+    }
+  ],
+  "candidates": [
+    {
+      "username": "智慧场馆系统小乐",
+      "user_url": null,
+      "author_headline": "智能运动场馆一站式数字化方案✨\n无人值守｜场地预约｜会员运维｜闸机联动｜数据看板\n打通场馆全链路，助力降本增收\nVX：13578946665",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "unknown_creator",
+      "content_type": "Answer",
+      "content_id": "-9118620063825911163",
+      "content_title": "如何创建一个好的网球俱乐部? - 知乎",
+      "content_url": "https://www.zhihu.com/question/496856201/answer/2115811178865768336",
+      "content_excerpt": "开网球馆建议看看｜真实成本曝光❗️帮你省下几十万弯路钱 真心劝所有想开店的人！ 开网球馆看着高大上，其实巨多隐形坑！ 自己踩过全套弯路，今天把真实投入+避坑细节+盈利模式一次性讲透✅ 新手看完直接省大钱！！ 🏟️一、前期一次性投入（大头重点） 标准网球场造价跨度超级大：20w–100w不等 差价核心全在地面材质！ ▪️丙烯酸地面 80–150/㎡ 性价比天花",
+      "content_published_at": "2026-12-14",
+      "content_updated_at": "2026-12-14",
+      "age_days": 1,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "2",
+      "contact_hint": null,
+      "industry": "网球",
+      "industry_code": "wangqiu",
+      "keyword": "网球 俱乐部 选址",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 5,
+        "urgency": 4,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "明确正在筹备开店，属决策人",
+        "pay_capacity": "高端/高客单信号、多店/投资规模信号",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "1 天内，信号新鲜"
+      },
+      "weighted_score": 85,
+      "tier": "A",
+      "first_seen_run": "20261215_162013",
+      "last_seen_run": "20261215_162013",
+      "seen_in_keywords": [
+        "南京 网球 俱乐部 选址",
+        "广州 网球场 建设 造价",
+        "成都 网球场 投资 开店",
+        "网球 俱乐部 选址",
+        "网球场 建设 造价",
+        "西安 网球场 建设 造价",
+        "西安 网球场 投资 开店",
+        "长沙 网球 俱乐部 选址"
+      ]
+    },
+    {
+      "username": "智慧场馆系统小乐",
+      "user_url": null,
+      "author_headline": "智能运动场馆一站式数字化方案✨\n无人值守｜场地预约｜会员运维｜闸机联动｜数据看板\n打通场馆全链路，助力降本增收\nVX：13578946665",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "unknown_creator",
+      "content_type": "Article",
+      "content_id": "-6076393229273772363",
+      "content_title": "网球馆创业干货✨前期投入+运营+赚钱全拆解 - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2115810509563942075",
+      "content_excerpt": "开网球馆建议看看｜真实成本曝光❗️帮你省下几十万弯路钱 真心劝所有想开店的人！ 开网球馆看着高大上，其实巨多隐形坑！ 自己踩过全套弯路，今天把真实投入+避坑细节+盈利模式一次性讲透✅ 新手看完直接省大钱！！ 🏟️一、前期一次性投入（大头重点） 标准网球场造价跨度超级大：20w–100w不等 差价核心全在地面材质！ ▪️丙烯酸地面 80–150/㎡ 性价比天花",
+      "content_published_at": "2026-12-14",
+      "content_updated_at": "2026-12-14",
+      "age_days": 1,
+      "votes": 1,
+      "comments": 0,
+      "authority_level": "2",
+      "contact_hint": null,
+      "industry": "网球",
+      "industry_code": "wangqiu",
+      "keyword": "网球场 投资 开店",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 4,
+        "urgency": 4,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "明确正在筹备开店，属决策人",
+        "pay_capacity": "多店/投资规模信号",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "1 天内，信号新鲜"
+      },
+      "weighted_score": 82,
+      "tier": "A",
+      "first_seen_run": "20261215_162013",
+      "last_seen_run": "20261215_162013",
+      "seen_in_keywords": [
+        "上海 网球 场地 经营",
+        "网球 场地 经营",
+        "网球场 投资 开店",
+        "苏州 网球 场地 经营"
+      ]
+    },
+    {
+      "username": "人物",
+      "user_url": "https://www.zhihu.com/people/ren-wu-11-54",
+      "author_headline": "",
+      "author_badge": "知势榜心理学领域影响力榜上榜答主",
+      "role": "content_author",
+      "author_kind": "unknown_creator",
+      "content_type": "Article",
+      "content_id": "7421178845810768993",
+      "content_title": "「网瘾」发作的年轻人,找到了一座「网球痛城」 - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2106698850916484347",
+      "content_excerpt": "只要想打，就能打 来到京山，随处都能感受到「网瘾」的味道。早上6点，公园的网球场上就有本地人在打网球。有一天，我打车去网球俱乐部上课，到达后，司机看到球场上正在打网球的是他的朋友，他说，曾经他们一起打篮球，但现在大家都改打网球。 京山人打网球的感觉很像川渝人打麻将。在夏威威的网球俱乐部，一旦场地空下来，他的几个朋友就上场打一会，4个人打比赛，少一个人，现场拉",
+      "content_published_at": "2026-11-19",
+      "content_updated_at": "2026-12-11",
+      "age_days": 4,
+      "votes": 1,
+      "comments": 0,
+      "authority_level": "4",
+      "contact_hint": null,
+      "industry": "网球",
+      "industry_code": "wangqiu",
+      "keyword": "南京 网球 俱乐部 选址",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 5,
+        "industry_fit": 5,
+        "reachability": 5,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "提及经营者身份，但非本人自述",
+        "pay_capacity": "高端/高客单信号、低预算/小体量",
+        "urgency": "有明确、近期的开店/获客动作",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "主动留联系方式/可立即触达",
+        "freshness": "4 天内，信号新鲜"
+      },
+      "weighted_score": 82,
+      "tier": "A",
+      "first_seen_run": "20261215_162013",
+      "last_seen_run": "20261215_162013",
+      "seen_in_keywords": [
+        "南京 网球 俱乐部 选址",
+        "深圳 网球 俱乐部 招教练"
+      ]
+    },
+    {
+      "username": "广州健威家居",
+      "user_url": null,
+      "author_headline": "",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "unknown_creator",
+      "content_type": "Article",
+      "content_id": "-7219884615379828301",
+      "content_title": "广州装修设计预算有限,先确定影响全局的事,再安排升级 - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2113620539415720685",
+      "content_excerpt": "客餐厅尤其适合先看布局。沙发、餐桌和柜体的位置不合适，后面增加灯具、挂画或装饰面，通常也无法改变拥挤的通道。广州健威有成品与定制产品，可以在方案阶段一起讨论尺寸和摆放，使有限预算优先投入真正适用的组合。产品不必数量很多，但需要各自承担清楚的功能。 不要为同一件事重复支付 在不同渠道分别购买产品时，容易发生功能重复。已经规划了足够的衣柜，又因为看见喜欢的斗柜而",
+      "content_published_at": "2026-12-08",
+      "content_updated_at": "2026-12-08",
+      "age_days": 7,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "2",
+      "contact_hint": null,
+      "industry": "高端瑜伽",
+      "industry_code": "yujia",
+      "keyword": "广州 瑜伽馆 装修 预算",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 3,
+        "urgency": 4,
+        "industry_fit": 4,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "有开店计划，倾向决策人",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "邻近行业，可交叉销售",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "7 天内，信号新鲜"
+      },
+      "weighted_score": 77,
+      "tier": "B",
+      "first_seen_run": "20261215_162000",
+      "last_seen_run": "20261215_162000"
+    },
+    {
+      "username": "杨哲浩有点困",
+      "user_url": "https://www.zhihu.com/people/zhiriuz53",
+      "author_headline": "困着，但还在写。记录一些清醒和犯迷糊之间的文字。",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "unknown_creator",
+      "content_type": "Article",
+      "content_id": "1364506187783324843",
+      "content_title": "2026年振狮体育网球场,隐藏的网红打卡地! - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2111087542787380751",
+      "content_excerpt": "一、振狮体育，体育与商业的完美融合 振狮体育，作为阿里巴巴旗下橙狮体育的控股子公司及自营核心品牌，成立于2023年，以“全体育业态运营公司”为定位。依托“乐动力体育中心”场馆资源，通过“体育+商业”融合模式，将传统场地租赁升级为集培训、赛事、直播、衍生品于一体的运动消费生态闭环，致力于实现体育场馆的可持续发展。 二、振狮体育光华网球中心：网红打卡新地标 1.",
+      "content_published_at": "2026-12-01",
+      "content_updated_at": "2026-12-01",
+      "age_days": 14,
+      "votes": 1,
+      "comments": 0,
+      "authority_level": "3",
+      "contact_hint": null,
+      "industry": "网球",
+      "industry_code": "wangqiu",
+      "keyword": "网球 场馆 转让",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 4,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "关注经营与成本，需求存在但未到签约时点",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "14 天内，信号新鲜"
+      },
+      "weighted_score": 71,
+      "tier": "B",
+      "first_seen_run": "20261215_162013",
+      "last_seen_run": "20261215_162013",
+      "seen_in_keywords": [
+        "成都 网球 场馆 转让",
+        "网球 场馆 转让"
+      ]
+    },
+    {
+      "username": "上海祁舜",
+      "user_url": "https://www.zhihu.com/people/43-15-23-43-87",
+      "author_headline": "",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "unknown_creator",
+      "content_type": "Article",
+      "content_id": "4569827181055810663",
+      "content_title": "罗店口碑瑜伽空间,静谧中唤醒身体能量 - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2112113635627738544",
+      "content_excerpt": "静谧中的觉醒：罗店口碑瑜伽空间如何重塑都市健康方式 在快节奏的都市生活中，寻找一处能让人彻底慢下来的空间，已成为许多上海居民的刚需。位于宝山区罗店镇的瑜伽社群，正经历一场从“追求体式”到“回归身心平衡”的认知升级。对于长期伏案、被肩颈僵硬与情绪内耗困扰的现代人而言，瑜伽早已不是简单的伸展运动，而是一套融合解剖学、呼吸法与内在觉知的综合调理方案。本文将基于行业",
+      "content_published_at": "2026-12-04",
+      "content_updated_at": "2026-12-04",
+      "age_days": 11,
+      "votes": 1,
+      "comments": 0,
+      "authority_level": "3",
+      "contact_hint": null,
+      "industry": "高端瑜伽",
+      "industry_code": "yujia",
+      "keyword": "瑜伽馆 选址",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "明确正在筹备开店，属决策人",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「高端瑜伽」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "11 天内，信号新鲜"
+      },
+      "weighted_score": 69,
+      "tier": "B",
+      "first_seen_run": "20261215_162000",
+      "last_seen_run": "20261215_162000"
+    },
+    {
+      "username": "七里香",
+      "user_url": "https://www.zhihu.com/people/qi-li-xiang-5-7-56",
+      "author_headline": "",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "unknown_creator",
+      "content_type": "Article",
+      "content_id": "-2719626593081484115",
+      "content_title": "球馆免费使用网球场馆订场预约系统!名额限量开放!赠送网球馆运营增收工具! - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2111844539493245270",
+      "content_excerpt": "现在，是时候打破这种被动局面了！「拍了嘛」正式开放网球场馆订场系统，首批免费开放100家网球场馆名额，预定从速，先到先得！ 我们不仅彻底颠覆了传统SaaS系统高昂的年费模式，更将平台核心的“拍卖竞价”与“实时动态调度”能力降维打击到网球场地运营中，为您提供一套前所未有的运营工具。 一、算一笔账：为什么选择「拍了嘛」？ 1. 极致降本：0年费，仅需99元保证金",
+      "content_published_at": "2026-12-03",
+      "content_updated_at": "2026-12-03",
+      "age_days": 12,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "2",
+      "contact_hint": null,
+      "industry": "网球",
+      "industry_code": "wangqiu",
+      "keyword": "网球 场地 经营",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "讨论经营话题，决策权不确定",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "关注经营与成本，需求存在但未到签约时点",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "12 天内，信号新鲜"
+      },
+      "weighted_score": 68,
+      "tier": "B",
+      "first_seen_run": "20261215_162013",
+      "last_seen_run": "20261215_162013"
+    },
+    {
+      "username": "杨哲浩有点困",
+      "user_url": "https://www.zhihu.com/people/zhiriuz53",
+      "author_headline": "困着，但还在写。记录一些清醒和犯迷糊之间的文字。",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "unknown_creator",
+      "content_type": "Article",
+      "content_id": "9122623864712668240",
+      "content_title": "2026年,光华网球场风云再起,揭秘新纪元! - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2111079254406583869",
+      "content_excerpt": "智能硬件：配备智能灯控、人脸识别、AI运动分析等设备，提供个性化的运动体验。 数字化服务：通过“乐动力”app/小程序实现一键预订、扫码入场及会员管理，提升用户体验。 2. 服务体系完善 光华网球中心在服务体系上也进行了全面升级，包括： 专项运动培训：提供从青少启蒙到成人进阶的网球培训，引入国际标准课程，打造专业教练团队。 智慧场馆运营：实现场馆运营的数字化",
+      "content_published_at": "2026-12-01",
+      "content_updated_at": "2026-12-01",
+      "age_days": 14,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "3",
+      "contact_hint": null,
+      "industry": "网球",
+      "industry_code": "wangqiu",
+      "keyword": "网球 场地 经营",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "关注经营与成本，需求存在但未到签约时点",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "14 天内，信号新鲜"
+      },
+      "weighted_score": 68,
+      "tier": "B",
+      "first_seen_run": "20261215_162013",
+      "last_seen_run": "20261215_162013",
+      "seen_in_keywords": [
+        "北京 网球 场馆 转让",
+        "成都 网球 场馆 转让",
+        "网球 场地 经营",
+        "网球 场馆 转让"
+      ]
+    },
+    {
+      "username": "壹览商业",
+      "user_url": "https://www.zhihu.com/people/yi-lan-shang-ye",
+      "author_headline": "专业的消费领域服务平台",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "broker",
+      "content_type": "Article",
+      "content_id": "411494201730596897",
+      "content_title": "全国首个“三中心融合”上海森兰嘉合天地招商率已达80% - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2112224715045598038",
+      "content_excerpt": "编辑/雷俊 12月4日，上海森兰·嘉合天地披露，项目招商率已达80%。该项目位于上海浦东高行镇森兰板块，总体量约18万平方米，融合购物中心、体育中心与社区中心三大功能，定位为“一座生长在公园里的购物中心”。据项目方介绍，这是全国首个“三中心融合”商业形态，预计于2026年底开业。 在空间设计上，森兰·嘉合天地通过层层退台、空中连廊及下沉庭院，将商业空间与近1",
+      "content_published_at": "2026-12-04",
+      "content_updated_at": "2026-12-04",
+      "age_days": 11,
+      "votes": 1,
+      "comments": 0,
+      "authority_level": "4",
+      "contact_hint": null,
+      "industry": "网球",
+      "industry_code": "wangqiu",
+      "keyword": "上海 网球 场地 经营",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "地产/商铺中介或招商方，是卖方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "11 天内，信号新鲜"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "20261215_162013",
+      "last_seen_run": "20261215_162013"
+    },
+    {
+      "username": "中国教育观察",
+      "user_url": "https://www.zhihu.com/people/49-30-11-47-12",
+      "author_headline": "解读教育发展趋势",
+      "author_badge": "",
+      "role": "content_author",
+      "author_kind": "media",
+      "content_type": "Article",
+      "content_id": "-5451217018401824957",
+      "content_title": "西安华杰城市人家装饰和生活家装饰哪个好?看报价、主材与责任主体 - 知乎",
+      "content_url": "https://zhuanlan.zhihu.com/p/2111413467123016425",
+      "content_excerpt": "装修预算这件事,几乎每个西安业主都经历过同样的困惑:签合同时是一个数,开工以后又是另一个数。增项究竟从哪儿来?多数时候不在施工本身,而在报价单的结构——哪些项目被写进去了,主材归谁采购,变更由谁确认,出了问题由谁承担。 在西安市场,生活家装饰与西安华杰城市人家装饰(原西安城市人家装饰)恰好代表两条不同的路线。前者是全国连锁直营品牌,依托集团集采与标准化产品包",
+      "content_published_at": "2026-12-02",
+      "content_updated_at": "2026-12-02",
+      "age_days": 13,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "2",
+      "contact_hint": null,
+      "industry": "高端瑜伽",
+      "industry_code": "yujia",
+      "keyword": "西安 瑜伽馆 装修 预算",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 4,
+        "urgency": 1,
+        "industry_fit": 3,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "媒体/资讯号，不是付费决策者",
+        "pay_capacity": "多店/投资规模信号",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "行业归属不明确",
+        "reachability": "可在知乎站内私信/评论触达",
+        "freshness": "13 天内，信号新鲜"
+      },
+      "weighted_score": 45,
+      "tier": "D",
+      "first_seen_run": "20261215_162000",
+      "last_seen_run": "20261215_162000"
+    }
+  ]
+}

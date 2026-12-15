@@ -133,7 +133,33 @@
         "tier_c": 0,
         "tier_d": 0
       }
+    },
+    {
+      "run_id": "20261215_153613",
+      "file": "20261215/20261215_153613.json",
+      "generated_at": "2026-12-15T15:36:13.706161+08:00",
+      "industries": [
+        {
+          "code": "yujia",
+          "name": "高端瑜伽",
+          "tier": "三档 1000"
+        },
+        {
+          "code": "wangqiu",
+          "name": "网球",
+          "tier": "一档 300"
+        }
+      ],
+      "totals": {
+        "queries": 24,
+        "items_scanned": 60,
+        "candidates": 1,
+        "tier_a": 1,
+        "tier_b": 0,
+        "tier_c": 0,
+        "tier_d": 0
+      }
     }
   ],
-  "updated_at": "2026-12-15T15:24:23.816749+08:00"
+  "updated_at": "2026-12-15T15:36:13.706161+08:00"
 }

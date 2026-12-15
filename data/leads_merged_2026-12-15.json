@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T14:39:57.676077+00:00",
+  "generated_at": "2026-12-15T15:11:03.844587+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 58,
+    "runs": 59,
     "candidates": 72,
     "tier_a": 0,
     "tier_b": 12,
@@ -1231,6 +1231,27 @@
         "videos_scanned": 4,
         "videos_kept": 7,
         "comments_scanned": 21,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_151032",
+      "file": "2026-12-15_151032.json",
+      "industry": "高尔夫",
+      "keywords": [
+        "高尔夫 老板",
+        "高尔夫 运营 厦门",
+        "高尔夫 招合伙人"
+      ],
+      "city_variant": "厦门",
+      "generated_at": "2026-12-15T15:10:32.966991+00:00",
+      "stats": {
+        "videos_scanned": 9,
+        "videos_kept": 8,
+        "comments_scanned": 7,
         "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,

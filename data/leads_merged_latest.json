@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T06:48:07.286832+00:00",
+  "generated_at": "2026-12-15T07:18:30.129980+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 43,
+    "runs": 44,
     "candidates": 72,
     "tier_a": 0,
     "tier_b": 12,
@@ -916,6 +916,27 @@
         "videos_scanned": 1,
         "videos_kept": 8,
         "comments_scanned": 20,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_071810",
+      "file": "2026-12-15_071810.json",
+      "industry": "高端瑜伽",
+      "keywords": [
+        "高端瑜伽 选址",
+        "瑜伽馆 获客 武汉",
+        "瑜伽馆 开业"
+      ],
+      "city_variant": "武汉",
+      "generated_at": "2026-12-15T07:18:10.359633+00:00",
+      "stats": {
+        "videos_scanned": 27,
+        "videos_kept": 2,
+        "comments_scanned": 6,
         "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,

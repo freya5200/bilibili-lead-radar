@@ -27,7 +27,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -39,7 +39,7 @@
       "calls": 1,
       "items": 10,
       "hits": 1,
-      "roi": 4.0,
+      "roi": 1,
       "new_unique": 1
     },
     {
@@ -51,7 +51,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -63,7 +63,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -75,7 +75,7 @@
       "calls": 1,
       "items": 10,
       "hits": 1,
-      "roi": 4.0,
+      "roi": 1,
       "new_unique": 1
     },
     {
@@ -87,7 +87,7 @@
       "calls": 1,
       "items": 10,
       "hits": 3,
-      "roi": 9.0,
+      "roi": 3,
       "new_unique": 3
     },
     {
@@ -99,7 +99,7 @@
       "calls": 1,
       "items": 10,
       "hits": 6,
-      "roi": 24.0,
+      "roi": 6,
       "new_unique": 6
     },
     {
@@ -111,7 +111,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -123,7 +123,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -135,7 +135,7 @@
       "calls": 1,
       "items": 10,
       "hits": 1,
-      "roi": 4.0,
+      "roi": 1,
       "new_unique": 1
     },
     {
@@ -147,7 +147,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -159,7 +159,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -171,7 +171,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -183,7 +183,7 @@
       "calls": 1,
       "items": 10,
       "hits": 1,
-      "roi": 4.0,
+      "roi": 1,
       "new_unique": 1
     },
     {
@@ -195,7 +195,7 @@
       "calls": 1,
       "items": 10,
       "hits": 1,
-      "roi": 4.0,
+      "roi": 1,
       "new_unique": 1
     },
     {
@@ -207,7 +207,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -219,7 +219,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -231,7 +231,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -243,7 +243,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -255,7 +255,7 @@
       "calls": 1,
       "items": 10,
       "hits": 3,
-      "roi": 9.0,
+      "roi": 3,
       "new_unique": 3
     },
     {
@@ -267,7 +267,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -279,7 +279,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -291,7 +291,7 @@
       "calls": 1,
       "items": 10,
       "hits": 1,
-      "roi": 4.0,
+      "roi": 1,
       "new_unique": 1
     },
     {
@@ -303,7 +303,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -315,7 +315,7 @@
       "calls": 1,
       "items": 10,
       "hits": 1,
-      "roi": 4.0,
+      "roi": 1,
       "new_unique": 1
     },
     {
@@ -327,7 +327,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -339,7 +339,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -351,8 +351,8 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 4.0,
-      "new_unique": 1
+      "roi": 0,
+      "new_unique": 0
     },
     {
       "q": "口腔 招不到正畸师 怎么办",
@@ -363,7 +363,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -375,7 +375,7 @@
       "calls": 1,
       "items": 10,
       "hits": 1,
-      "roi": 4.0,
+      "roi": 1,
       "new_unique": 1
     },
     {
@@ -387,7 +387,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -399,7 +399,7 @@
       "calls": 1,
       "items": 10,
       "hits": 2,
-      "roi": 5.0,
+      "roi": 2,
       "new_unique": 2
     },
     {
@@ -411,7 +411,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -423,7 +423,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -435,7 +435,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     },
     {
@@ -447,7 +447,7 @@
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 0.0,
+      "roi": 0,
       "new_unique": 0
     }
   ],

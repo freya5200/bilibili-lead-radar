@@ -24,6 +24,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -40,43 +41,95 @@ CST = timezone(timedelta(hours=8))
 INDUSTRIES: list[dict[str, Any]] = [
     {"code": "yimei", "name": "医美（轻医美）", "tier": "一档 300",
      "match": r"医美|轻医美|皮肤科|光电|热玛吉|超声炮|注射|玻尿酸|水光|抗衰|医疗美容|诊所",
-     "keywords": ["医美 诊所 开店", "轻医美 创业 选址", "医美 门店 获客", "医美 加盟 避坑"]},
+     "keywords": ["医美 诊所 开店", "轻医美 创业 选址", "医美 门店 获客", "医美 加盟 避坑",
+                  "医美 诊所 招合伙人",
+                  "医美 机构 装修 设备采购",
+                  "医美 诊所 资质 办理",
+                  "轻医美 门店 转让 接手"]},
     {"code": "kouqiang", "name": "口腔（牙科）", "tier": "二档 600",
      "match": r"口腔|牙科|种牙|种植牙|正畸|牙齿|齿科",
-     "keywords": ["牙科 诊所 开店", "口腔 诊所 选址", "口腔 获客", "口腔 加盟"]},
+     "keywords": ["牙科 诊所 开店", "口腔 诊所 选址", "口腔 获客", "口腔 加盟",
+                  "牙科 诊所 招医生 合伙人",
+                  "口腔 门诊 装修 设备",
+                  "口腔 诊所 医疗机构许可证",
+                  "牙科 诊所 转让 接手"]},
     {"code": "meirong", "name": "美容院（皮肤管理）", "tier": "二档 600",
      "match": r"美容院|皮肤管理|美业|美肤|生活美容",
-     "keywords": ["美容院 开店", "皮肤管理 工作室 创业", "美业 获客", "美容院 转让 经营"]},
+     "keywords": ["美容院 开店", "皮肤管理 工作室 创业", "美业 获客", "美容院 转让 经营",
+                  "美容院 招店长 美容师",
+                  "皮肤管理 店 装修 预算",
+                  "美容院 卫生许可 办证",
+                  "美业 门店 转让 接手"]},
     {"code": "pulati", "name": "普拉提", "tier": "二档 600",
      "match": r"普拉提|pilates|核心床",
-     "keywords": ["普拉提 工作室 开店", "普拉提 馆 选址", "普拉提 获客", "普拉提 扩店"]},
+     "keywords": ["普拉提 工作室 开店", "普拉提 馆 选址", "普拉提 获客", "普拉提 扩店",
+                  "普拉提 馆 招教练",
+                  "普拉提 工作室 装修 设备",
+                  "普拉提 教练 自己开店",
+                  "普拉提 馆 转让 接手"]},
     {"code": "yujia", "name": "高端瑜伽", "tier": "三档 1000",
      "match": r"瑜伽|艾扬格|阿汤|瑜伽馆",
-     "keywords": ["高端瑜伽 馆 开店", "瑜伽馆 选址", "瑜伽馆 获客", "瑜伽馆 经营 亏损"]},
+     "keywords": ["高端瑜伽 馆 开店", "瑜伽馆 选址", "瑜伽馆 获客", "瑜伽馆 经营 亏损",
+                  "瑜伽馆 招老师 店长",
+                  "瑜伽馆 装修 预算",
+                  "瑜伽 老师 自己开馆",
+                  "瑜伽馆 转让 接手"]},
     {"code": "wangqiu", "name": "网球", "tier": "一档 300",
      "match": r"网球|网球场|青少年网球|网球培训",
-     "keywords": ["网球场 投资 开店", "网球 俱乐部 选址", "网球 培训 招生", "网球 场地 经营"]},
+     "keywords": ["网球场 投资 开店", "网球 俱乐部 选址", "网球 培训 招生", "网球 场地 经营",
+                  "网球 俱乐部 招教练",
+                  "网球场 建设 造价",
+                  "网球 培训 机构 办证",
+                  "网球 场馆 转让"]},
     {"code": "gaoerfu", "name": "高尔夫", "tier": "三档 1000",
      "match": r"高尔夫|练习场|室内高尔夫|高球",
-     "keywords": ["高尔夫 练习场 投资", "室内高尔夫 开店", "高尔夫 学院 招生", "高尔夫 俱乐部 选址"]},
+     "keywords": ["高尔夫 练习场 投资", "室内高尔夫 开店", "高尔夫 学院 招生", "高尔夫 俱乐部 选址",
+                  "高尔夫 学院 招教练",
+                  "室内高尔夫 设备 投资",
+                  "高尔夫 练习场 转让",
+                  "高尔夫 会籍 经营"]},
     {"code": "mashu", "name": "马术俱乐部", "tier": "四档 2000",
      "match": r"马术|马场|俱乐部骑马|骑马",
-     "keywords": ["马术 俱乐部 投资", "马场 选址 土地", "马术 招生", "马术 俱乐部 经营"]},
+     "keywords": ["马术 俱乐部 投资", "马场 选址 土地", "马术 招生", "马术 俱乐部 经营",
+                  "马术 俱乐部 招教练 马工",
+                  "马场 建设 成本",
+                  "马术 俱乐部 转让",
+                  "马术 培训 土地 办证"]},
     {"code": "shaoer_yishu", "name": "少儿艺术·音乐", "tier": "二档 600",
      "match": r"少儿艺术|美术培训|音乐培训|钢琴|舞蹈培训|艺培|办学许可",
-     "keywords": ["少儿艺术 培训 开店", "艺培 机构 选址", "艺培 招生", "艺术培训 办学许可"]},
+     "keywords": ["少儿艺术 培训 开店", "艺培 机构 选址", "艺培 招生", "艺术培训 办学许可",
+                  "艺术培训 招老师 校长",
+                  "艺培 机构 装修 预算",
+                  "艺术培训 办学许可 办理",
+                  "艺培 机构 转让 接手"]},
     {"code": "shaoer_stem", "name": "少儿 STEM·英语", "tier": "二档 600",
      "match": r"少儿编程|STEM|机器人编程|少儿英语|科学教育",
-     "keywords": ["少儿编程 机构 开店", "少儿英语 机构 选址", "STEM 招生", "教培 机构 经营"]},
+     "keywords": ["少儿编程 机构 开店", "少儿英语 机构 选址", "STEM 招生", "教培 机构 经营",
+                  "少儿编程 招老师 校长",
+                  "教培 机构 装修 预算",
+                  "少儿英语 办学许可",
+                  "编程 机构 转让 接手"]},
     {"code": "jianshen", "name": "健身私教", "tier": "一档 300",
      "match": r"健身私教|私教工作室|健身工作室|健身教练",
-     "keywords": ["健身 工作室 开店", "私教 工作室 选址", "健身 获客", "健身 教练 创业"]},
+     "keywords": ["健身 工作室 开店", "私教 工作室 选址", "健身 获客", "健身 教练 创业",
+                  "健身房 招教练 店长",
+                  "健身工作室 器械 采购",
+                  "私教 工作室 转让",
+                  "健身 教练 合伙 开店"]},
     {"code": "sheying", "name": "摄影·婚纱", "tier": "三档 1000",
      "match": r"摄影|婚纱|写真|影楼|摄影工作室",
-     "keywords": ["摄影工作室 开店", "婚纱 影楼 选址", "婚纱 摄影 获客", "影楼 经营"]},
+     "keywords": ["摄影工作室 开店", "婚纱 影楼 选址", "婚纱 摄影 获客", "影楼 经营",
+                  "摄影工作室 招摄影师",
+                  "婚纱 影楼 装修 预算",
+                  "摄影工作室 转让",
+                  "影楼 设备 采购"]},
     {"code": "chongwu", "name": "高端宠物", "tier": "—",
      "match": r"宠物|猫舍|犬舍|宠物店|宠物医院|宠物美容",
-     "keywords": ["高端宠物 店 开店", "宠物医院 选址", "宠物 店 获客", "宠物 门店 经营"]},
+     "keywords": ["高端宠物 店 开店", "宠物医院 选址", "宠物 店 获客", "宠物 门店 经营",
+                  "宠物店 招美容师",
+                  "宠物医院 装修 设备",
+                  "宠物店 转让 接手",
+                  "宠物 门店 办证"]},
 ]
 
 BY_CODE = {i["code"]: i for i in INDUSTRIES}
@@ -126,13 +179,21 @@ def resolve_cli() -> str:
     raise SystemExit("找不到 zhihu-cli：先按 zhihu Skill 的 scripts/setup.sh 安装并登录")
 
 
-def search(cli: str, query: str, count: int, timeout: str = "120s") -> dict:
+def search(cli: str, query: str, count: int, timeout: str = "120s", retries: int = 4) -> dict:
+    """调知乎搜索；遇到限流（Code 30001 等）按退避重试。"""
     cmd = [cli, "search", "zhihu", "--query", query, "--count", str(count), "--timeout", timeout]
-    try:
-        out = subprocess.run(cmd, capture_output=True, text=True, timeout=180).stdout
-        return json.loads(out)
-    except Exception as exc:  # noqa: BLE001
-        return {"Code": -1, "Message": str(exc), "Data": None}
+    last: dict = {}
+    for attempt in range(retries):
+        try:
+            out = subprocess.run(cmd, capture_output=True, text=True, timeout=180).stdout
+            resp = json.loads(out)
+        except Exception as exc:  # noqa: BLE001
+            resp = {"Code": -1, "Message": str(exc), "Data": None}
+        if resp.get("Code") == 0:
+            return resp
+        last = resp
+        time.sleep(1.5 * (attempt + 1))  # 1.5s / 3s / 4.5s 退避
+    return last
 
 
 def clean_url(url: str) -> str:
@@ -489,8 +550,8 @@ def main() -> int:
     ap.add_argument("--keywords", help="自定义关键词，用 | 分隔（覆盖行业关键词）")
     ap.add_argument("--count", type=int, default=10, help="单次搜索条数 1-10（默认 10）")
     ap.add_argument("--recent-days", type=int, default=14, help="只保留最近 N 天发布的内容（默认 14）")
-    ap.add_argument("--max-queries", type=int, default=4, help="每个行业最多跑几个关键词")
-    ap.add_argument("--concurrency", type=int, default=4)
+    ap.add_argument("--max-queries", type=int, default=8, help="每个行业最多跑几个关键词（默认 8）")
+    ap.add_argument("--concurrency", type=int, default=2)
     ap.add_argument("--with-cities", dest="with_cities", action="store_true", default=True,
                     help="在关键词上叠加轮换城市（默认开启）")
     ap.add_argument("--no-cities", dest="with_cities", action="store_false")

@@ -159,7 +159,88 @@
         "tier_c": 0,
         "tier_d": 0
       }
+    },
+    {
+      "run_id": "20261215_154048",
+      "file": "20261215/20261215_154048.json",
+      "generated_at": "2026-12-15T15:40:48.378798+08:00",
+      "industries": [
+        {
+          "code": "yimei",
+          "name": "医美（轻医美）",
+          "tier": "一档 300"
+        },
+        {
+          "code": "kouqiang",
+          "name": "口腔（牙科）",
+          "tier": "二档 600"
+        },
+        {
+          "code": "meirong",
+          "name": "美容院（皮肤管理）",
+          "tier": "二档 600"
+        },
+        {
+          "code": "pulati",
+          "name": "普拉提",
+          "tier": "二档 600"
+        },
+        {
+          "code": "yujia",
+          "name": "高端瑜伽",
+          "tier": "三档 1000"
+        },
+        {
+          "code": "wangqiu",
+          "name": "网球",
+          "tier": "一档 300"
+        },
+        {
+          "code": "gaoerfu",
+          "name": "高尔夫",
+          "tier": "三档 1000"
+        },
+        {
+          "code": "mashu",
+          "name": "马术俱乐部",
+          "tier": "四档 2000"
+        },
+        {
+          "code": "shaoer_yishu",
+          "name": "少儿艺术·音乐",
+          "tier": "二档 600"
+        },
+        {
+          "code": "shaoer_stem",
+          "name": "少儿 STEM·英语",
+          "tier": "二档 600"
+        },
+        {
+          "code": "jianshen",
+          "name": "健身私教",
+          "tier": "一档 300"
+        },
+        {
+          "code": "sheying",
+          "name": "摄影·婚纱",
+          "tier": "三档 1000"
+        },
+        {
+          "code": "chongwu",
+          "name": "高端宠物",
+          "tier": "—"
+        }
+      ],
+      "totals": {
+        "queries": 312,
+        "items_scanned": 3120,
+        "candidates": 122,
+        "tier_a": 19,
+        "tier_b": 58,
+        "tier_c": 32,
+        "tier_d": 13
+      }
     }
   ],
-  "updated_at": "2026-12-15T15:36:13.706161+08:00"
+  "updated_at": "2026-12-15T15:40:48.378798+08:00"
 }

@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T06:13:19.659895+00:00",
+  "generated_at": "2026-12-15T06:48:07.286832+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 42,
+    "runs": 43,
     "candidates": 72,
     "tier_a": 0,
     "tier_b": 12,
@@ -895,6 +895,27 @@
         "videos_scanned": 9,
         "videos_kept": 2,
         "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_064755",
+      "file": "2026-12-15_064755.json",
+      "industry": "普拉提",
+      "keywords": [
+        "普拉提工作室 选址",
+        "普拉提 获客 南京",
+        "普拉提馆 转让"
+      ],
+      "city_variant": "南京",
+      "generated_at": "2026-12-15T06:47:55.182697+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 8,
+        "comments_scanned": 20,
         "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,

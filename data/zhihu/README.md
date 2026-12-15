@@ -70,3 +70,26 @@ python3 scripts/zhihu_mining.py --industries yimei --dry-run
 - 知乎搜索接口没有「按时间排序」参数，结果是相关度排序；因此**先抓取再按 14 天过滤**，冷门行业某一天可能为 0 条，属正常。
 - 同一篇文章可能在多条搜索结果里出现，输出前按 `content_url` 去重并保留高分。
 - 线索为公开内容启发式筛选，联系对方前请自行核实身份与意向。
+
+## schema 1.1 增量（2026-12-15 起）
+
+新 run 使用五维 0-100 评分与 `a/b/c/d` 层级；旧 1.0 run 保留六维 1-5 与 `A/B/C/D`，不回写、不改旧文件。
+
+candidate 增量/变更：
+
+- `author_id`：作者 ID；接口不返回主页 URL 时退化为 `sha1(昵称)`
+- `signal_family`：S1 选址 / S2 获客 / S3 窗口
+- `decision_maker_evidence`：≤60 字身份依据
+- `suggested_angle`：≤40 字建议切入
+- `published_at_confidence`：`high` / `low`
+- `published_at_conflict`：布尔
+- `dedup`：`{l1,l2,l3}` 实际命中
+- `content_id` 既有字段保留
+
+顶层增量：`batch`、`vocab_version`、`quota_used_total`、`breaker_state`、`verification_used`、`errors`。
+`scoring.model = five_dim_v1`，`thresholds.a = 70`、`b = 40`。
+
+评分：需求 30/15/0，付费 25/12/0，身份 20/10/0，可达性 10/5/0，时效性 `round(15 × (14 − age_days) / 14)`；合计 100。
+分层：`≥70 a`，`40–69 b`，`<40 c`，淘汰 `d`。`contact_hint` 恒为 null，不再抽取电话/微信号。
+
+新流程命令：`zhihu search zhihu <query> --count <1-10>`（旧 README 里的 `zhihu-cli` / 网页登录说明已过期）。

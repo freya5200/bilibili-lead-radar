@@ -435,7 +435,7 @@
       "retired_at": "2026-12-15T22:11:53+08:00"
     },
     {
-      "q": "轻医美 房东 涨租 怎么谈",
+      "q": "我开了轻医美诊所",
       "industry_code": "01",
       "signal_family": "S1",
       "source": "template",
@@ -447,7 +447,7 @@
       "retired_at": null
     },
     {
-      "q": "轻医美 老客户 怎么唤醒",
+      "q": "做美容馆的老板 选址",
       "industry_code": "01",
       "signal_family": "S2",
       "source": "template",
@@ -459,7 +459,7 @@
       "retired_at": null
     },
     {
-      "q": "轻医美 设备 租买 怎么选",
+      "q": "招店长 轻医美",
       "industry_code": "01",
       "signal_family": "S3",
       "source": "template",
@@ -471,7 +471,7 @@
       "retired_at": null
     },
     {
-      "q": "医美 咨询 转化 话术",
+      "q": "合伙人 开轻医美",
       "industry_code": "01",
       "signal_family": "S2",
       "source": "template",
@@ -483,7 +483,7 @@
       "retired_at": null
     },
     {
-      "q": "牙科 装修 隔音 怎么做",
+      "q": "我开了口腔诊所",
       "industry_code": "02",
       "signal_family": "S1",
       "source": "template",
@@ -495,7 +495,7 @@
       "retired_at": null
     },
     {
-      "q": "口腔 老患者 怎么复查",
+      "q": "做牙科的老板 选址",
       "industry_code": "02",
       "signal_family": "S2",
       "source": "template",
@@ -507,7 +507,7 @@
       "retired_at": null
     },
     {
-      "q": "口腔 报价 合同 怎么控",
+      "q": "招正畸医生 诊所",
       "industry_code": "02",
       "signal_family": "S3",
       "source": "template",
@@ -519,7 +519,7 @@
       "retired_at": null
     },
     {
-      "q": "牙科 店面 流量 怎么看",
+      "q": "合伙人 开牙科",
       "industry_code": "02",
       "signal_family": "S1",
       "source": "template",

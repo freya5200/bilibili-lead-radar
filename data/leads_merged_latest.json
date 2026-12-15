@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T16:10:36.654815+00:00",
+  "generated_at": "2026-12-15T16:43:06.569504+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 60,
+    "runs": 61,
     "candidates": 76,
     "tier_a": 0,
     "tier_b": 12,
@@ -1274,6 +1274,27 @@
         "videos_kept": 1,
         "comments_scanned": 3,
         "candidates": 4,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_164120",
+      "file": "2026-12-15_164120.json",
+      "industry": "少儿艺术·音乐",
+      "keywords": [
+        "艺术机构 校长",
+        "少儿艺术 运营 北京",
+        "少儿艺术培训 装修"
+      ],
+      "city_variant": "北京",
+      "generated_at": "2026-12-15T16:41:20.827570+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 2,
+        "comments_scanned": 0,
+        "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,
         "duplicates_removed": 0

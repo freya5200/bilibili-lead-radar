@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T05:36:34.485478+00:00",
+  "generated_at": "2026-12-16T06:06:10.911571+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 67,
+    "runs": 68,
     "candidates": 88,
     "tier_a": 0,
     "tier_b": 12,
@@ -1421,6 +1421,27 @@
         "videos_kept": 2,
         "comments_scanned": 2,
         "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_060531",
+      "file": "2026-12-16_060531.json",
+      "industry": "美容院（皮肤管理）",
+      "keywords": [
+        "开美容院 成本",
+        "美业老板 武汉",
+        "美容院 装修"
+      ],
+      "city_variant": "武汉",
+      "generated_at": "2026-12-16T06:05:31.731804+00:00",
+      "stats": {
+        "videos_scanned": 6,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,
         "duplicates_removed": 0

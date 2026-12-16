@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T07:02:16.543640+00:00",
+  "generated_at": "2026-12-16T09:01:59.925701+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 70,
-    "candidates": 91,
+    "runs": 71,
+    "candidates": 92,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 26,
-    "tier_d": 53
+    "tier_d": 54
   },
   "by_industry": {
     "医美（轻医美）": 19,
@@ -18,8 +18,8 @@
     "少儿 STEM·英语": 9,
     "普拉提": 9,
     "高端瑜伽": 7,
+    "网球": 6,
     "马术俱乐部": 5,
-    "网球": 5,
     "摄影·婚纱": 4,
     "健身私教": 2,
     "高端宠物": 1,
@@ -29,7 +29,7 @@
   "by_tier": {
     "B": 12,
     "C": 26,
-    "D": 53
+    "D": 54
   },
   "runs": [
     {
@@ -1483,6 +1483,27 @@
         "videos_scanned": 7,
         "videos_kept": 6,
         "comments_scanned": 9,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_090038",
+      "file": "2026-12-16_090038.json",
+      "industry": "网球",
+      "keywords": [
+        "网球 运营",
+        "网球 创业 厦门",
+        "网球俱乐部 转让"
+      ],
+      "city_variant": "厦门",
+      "generated_at": "2026-12-16T09:00:38.110521+00:00",
+      "stats": {
+        "videos_scanned": 12,
+        "videos_kept": 5,
+        "comments_scanned": 0,
         "candidates": 1,
         "tier_a": 0,
         "tier_b": 0,
@@ -3001,6 +3022,42 @@
       "tier": "D",
       "first_seen_run": "2026-12-13_200020",
       "last_seen_run": "2026-12-13_200020",
+      "seen_runs": 1
+    },
+    {
+      "username": "网球财神发",
+      "user_url": "https://space.bilibili.com/3691004028783405",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1frpw6aE7y",
+      "video_title": "网球馆加咖啡，营收直接翻倍？成本清单全公开！",
+      "video_published_at": "2026-10-06",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "网球",
+      "keyword": "网球 运营",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "账号「网球财神发」+「成本清单全公开」话术，典型内容/引流号（无描述、播放 242、赞 2），非自述馆主",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无开店/选址/缺客信号，「成本清单」是内容卖点",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "71 天前"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "first_seen_run": "2026-12-16_090038",
+      "last_seen_run": "2026-12-16_090038",
       "seen_runs": 1
     },
     {

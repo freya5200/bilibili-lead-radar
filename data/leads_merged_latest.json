@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T06:36:31.360108+00:00",
+  "generated_at": "2026-12-16T07:02:16.543640+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 69,
-    "candidates": 90,
+    "runs": 70,
+    "candidates": 91,
     "tier_a": 0,
     "tier_b": 12,
-    "tier_c": 25,
+    "tier_c": 26,
     "tier_d": 53
   },
   "by_industry": {
@@ -17,7 +17,7 @@
     "口腔（牙科）": 13,
     "少儿 STEM·英语": 9,
     "普拉提": 9,
-    "高端瑜伽": 6,
+    "高端瑜伽": 7,
     "马术俱乐部": 5,
     "网球": 5,
     "摄影·婚纱": 4,
@@ -28,7 +28,7 @@
   },
   "by_tier": {
     "B": 12,
-    "C": 25,
+    "C": 26,
     "D": 53
   },
   "runs": [
@@ -1467,6 +1467,27 @@
         "tier_b": 0,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-16_070042",
+      "file": "2026-12-16_070042.json",
+      "industry": "高端瑜伽",
+      "keywords": [
+        "高端瑜伽 创业",
+        "瑜伽馆 开店 宁波",
+        "瑜伽馆 找铺"
+      ],
+      "city_variant": "宁波",
+      "generated_at": "2026-12-16T07:00:42.116117+00:00",
+      "stats": {
+        "videos_scanned": 7,
+        "videos_kept": 6,
+        "comments_scanned": 9,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -2008,6 +2029,42 @@
       "tier": "C",
       "first_seen_run": "2026-12-16_040555",
       "last_seen_run": "2026-12-16_040555",
+      "seen_runs": 1
+    },
+    {
+      "username": "昱苏姐姐",
+      "user_url": "https://space.bilibili.com/1607341821",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1wUao6UEtC",
+      "video_title": "做健身瑜伽的同行，你们敢不敢国庆节出门玩几天？我有点不敢，怕客户万一来找不到我…#瑜伽馆 #健身#国庆#假期",
+      "video_published_at": "2026-09-30",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高端瑜伽",
+      "keyword": "瑜伽馆 找铺",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "自述「做健身瑜伽的同行…怕客户万一来找不到我」，明确有客户但未说明是否馆主，按 3 分",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「高端瑜伽」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "77 天前"
+      },
+      "weighted_score": 61,
+      "tier": "C",
+      "first_seen_run": "2026-12-16_070042",
+      "last_seen_run": "2026-12-16_070042",
       "seen_runs": 1
     },
     {

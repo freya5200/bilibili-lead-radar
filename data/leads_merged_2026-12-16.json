@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T04:37:57.485535+00:00",
+  "generated_at": "2026-12-16T05:07:46.855217+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 65,
-    "candidates": 86,
+    "runs": 66,
+    "candidates": 87,
     "tier_a": 0,
     "tier_b": 12,
-    "tier_c": 24,
+    "tier_c": 25,
     "tier_d": 50
   },
   "by_industry": {
-    "医美（轻医美）": 18,
+    "医美（轻医美）": 19,
     "美容院（皮肤管理）": 15,
     "口腔（牙科）": 12,
     "少儿 STEM·英语": 9,
@@ -28,7 +28,7 @@
   },
   "by_tier": {
     "B": 12,
-    "C": 24,
+    "C": 25,
     "D": 50
   },
   "runs": [
@@ -1383,6 +1383,27 @@
         "tier_b": 0,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-16_050551",
+      "file": "2026-12-16_050551.json",
+      "industry": "医美（轻医美）",
+      "keywords": [
+        "医美诊所 运营",
+        "医美 加盟 避坑 成都",
+        "医美 招合伙人"
+      ],
+      "city_variant": "成都",
+      "generated_at": "2026-12-16T05:05:51.650839+00:00",
+      "stats": {
+        "videos_scanned": 8,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -1960,6 +1981,42 @@
       "tier": "C",
       "first_seen_run": "2026-12-13_193633",
       "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "耳东-每丽-创始人-0962",
+      "user_url": "https://space.bilibili.com/3707050110486949",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1ANaw68E6z",
+      "video_title": "耽误老板10秒钟。每丽-玻璃盒子-透明医美#医美#医美避坑#医美人#医美微整 #成都医美#透明医美",
+      "video_published_at": "2026-09-24",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美 加盟 避坑 成都",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "账号名自述「每丽-创始人」，但同时是品牌营销号（标题全 hashtag 引流、播放 119），按裸角色词 3 分；若实为设备/加盟供应商应降 D",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "83 天前"
+      },
+      "weighted_score": 61,
+      "tier": "C",
+      "first_seen_run": "2026-12-16_050551",
+      "last_seen_run": "2026-12-16_050551",
       "seen_runs": 1
     },
     {

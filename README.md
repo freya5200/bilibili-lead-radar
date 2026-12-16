@@ -25,7 +25,7 @@ A ≥80，B 65-79，C 50-64，D <50；超过一年的旧信号最高 B。
 
 - `data/leads_merged_latest.json`：去重后的全量合并集（含 runs 与 candidates）
 - `data/leads_merged_<date>.json`：按日快照
-- `reports/daily_<date>.md`：每日线索日报（北京时间 00:30 自动生成并推送），索引见 `reports/index.md`
+- `reports/daily_<date>.txt`：每日线索日报纯文本（北京时间 00:30 自动生成并推送），索引见 `reports/index.txt`
 - `data/summary.md`：按行业统计与得分前 10
 - `data/zhihu/`：知乎侧线索，按「每日文件夹 + 时间戳文件」组织，只保留近 14 天内容
 

@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T03:39:06.150193+00:00",
+  "generated_at": "2026-12-16T04:08:01.911666+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 63,
-    "candidates": 84,
+    "runs": 64,
+    "candidates": 86,
     "tier_a": 0,
     "tier_b": 12,
-    "tier_c": 22,
+    "tier_c": 24,
     "tier_d": 50
   },
   "by_industry": {
@@ -20,7 +20,7 @@
     "高端瑜伽": 6,
     "马术俱乐部": 5,
     "网球": 5,
-    "摄影·婚纱": 2,
+    "摄影·婚纱": 4,
     "健身私教": 2,
     "高端宠物": 1,
     "高尔夫": 1,
@@ -28,7 +28,7 @@
   },
   "by_tier": {
     "B": 12,
-    "C": 22,
+    "C": 24,
     "D": 50
   },
   "runs": [
@@ -1341,6 +1341,27 @@
         "tier_b": 0,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-16_040555",
+      "file": "2026-12-16_040555.json",
+      "industry": "摄影·婚纱",
+      "keywords": [
+        "摄影 主理人",
+        "婚纱摄影 运营 广州",
+        "婚纱摄影 转让"
+      ],
+      "city_variant": "广州",
+      "generated_at": "2026-12-16T04:05:55.699849+00:00",
+      "stats": {
+        "videos_scanned": 8,
+        "videos_kept": 3,
+        "comments_scanned": 3,
+        "candidates": 2,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -1849,6 +1870,42 @@
       "seen_runs": 1
     },
     {
+      "username": "广州萱语变装摄影",
+      "user_url": "https://space.bilibili.com/3493291005839360",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1wuy5zzEht",
+      "video_title": "【广州变装摄影工作室 - 主理人访谈】萱娘：一份喜欢，变成十来年的日常，未来还会有新的故事发生",
+      "video_published_at": "2026-11-22",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "摄影·婚纱",
+      "keyword": "摄影 主理人",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 4,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "工作室官方账号，可代表工作室决策；非第一人称自述，按裸角色词 3 分",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "变装/写真摄影，与婚纱摄影邻近",
+        "reachability": "UP 主可站内私信",
+        "freshness": "24 天内，信号新鲜"
+      },
+      "weighted_score": 61,
+      "tier": "C",
+      "first_seen_run": "2026-12-16_040555",
+      "last_seen_run": "2026-12-16_040555",
+      "seen_runs": 1
+    },
+    {
       "username": "潘军医圈漫谈",
       "user_url": "https://space.bilibili.com/3461582164068401",
       "role": "commenter",
@@ -1882,6 +1939,42 @@
       "tier": "C",
       "first_seen_run": "2026-12-13_193633",
       "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "在花店闻花香的画笔",
+      "user_url": "https://space.bilibili.com/522644424",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1rW1bzEEUE",
+      "video_title": "枫稳婚纱摄影主理人",
+      "video_published_at": "2026-11-27",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "摄影·婚纱",
+      "keyword": "摄影 主理人",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「摄影·婚纱」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "19 天内，信号新鲜"
+      },
+      "weighted_score": 60,
+      "tier": "C",
+      "first_seen_run": "2026-12-16_040555",
+      "last_seen_run": "2026-12-16_040555",
       "seen_runs": 1
     },
     {

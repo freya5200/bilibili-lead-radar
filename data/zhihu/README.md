@@ -8,7 +8,7 @@
 data/zhihu/
 ├── <YYYYMMDD>/                     # 每日文件夹（北京时间）
 │   └── <YYYYMMDD>_<HHMMSS>.json    # 单次运行结果，文件名即时间戳
-├── latest.json                     # 近 14 天合并去重快照（含全部链接）
+├── latest.json                     # 最新一次 run 的副本（含全部链接）
 ├── summary.md                      # 按行业统计 + 得分前 15
 └── index.json                      # 运行索引（run_id / 文件 / 统计）
 ```
@@ -45,7 +45,7 @@ data/zhihu/
 | content_published_at / content_updated_at | 发布/更新日期 |
 | age_days | 距今天数（≤14 才保留） |
 | votes / comments / authority_level | 点赞、评论、权威等级 |
-| contact_hint | 正文里抽到的手机号/微信号（可能为空） |
+| contact_hint | 恒为 null（1.1 起保留字段，不抽取联系方式） |
 | industry / industry_code / keyword | 命中行业与搜索词 |
 | scores / reasons | 六维分数（1-5）与中文判断理由 |
 | weighted_score / tier | 加权总分 0-100，A≥80 / B 65-79 / C 50-64 / D <50 |
@@ -93,3 +93,13 @@ candidate 增量/变更：
 分层：`≥70 a`，`40–69 b`，`<40 c`，淘汰 `d`。`contact_hint` 恒为 null，不再抽取电话/微信号。
 
 新流程命令：`zhihu search zhihu <query> --count <1-10>`（旧 README 里的 `zhihu-cli` / 网页登录说明已过期）。
+
+## schema 1.1 目录与收尾产物（2026-12-16 补登）
+
+- `_index/seen_#YYYYMM#.jsonl`：跨天去重索引，只追加；每行 `key`、`layer`（l1/l2/l3）、`fingerprint_sha1`、`first_seen`、`industry_code`、`content_url`、`author_id`。
+- `_state/quota_#TODAY#.json`：日配额计数；字段 `date`、`batch`、`used_total`、`used_by_industry`、`buffer_used`、`breaker_state`、`updated_at`。
+- `_vocab/queries.json`：词库唯一载体；`{version, updated_at, queries:[{q, industry_code, signal_family, source, enabled_at, roi, calls, hits, new_unique, retired_at}]}`。
+- `#TODAY#/daily_report.md`：B6 收尾日报（固定 6 段 + DoD 勾选）。
+- `latest.json` 是最近一次 run 的副本，不再维护 14 天合并快照；`summary.md` 为旧版辅助文件。
+- B6（20:00）为收尾批次：仅用 buffer 184 做全行业补采/重试/核验，不新发现；`quota_used_total` 为当日累计（B1-B5 行业调用 + B6 buffer）；`_state/quota_#TODAY#.json` 记录 `buffer_used`。
+- 词库刷新：每批记录 calls/hits/roi，末位 `ceil(20%)` 淘汰并补替换词；B6 只累加 calls/hits/roi 并做重复条目修正，不再淘汰/补词。

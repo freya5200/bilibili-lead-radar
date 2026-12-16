@@ -1,6 +1,23 @@
 {
   "date": "2026-12-16",
-  "used_total": 234,
-  "planned_total": 640,
-  "breaker_state": "closed"
+  "batch": "B6",
+  "used_total": 418,
+  "used_by_industry": {
+    "01": 32,
+    "02": 34,
+    "03": 32,
+    "04": 32,
+    "05": 32,
+    "06": 32,
+    "07": 32,
+    "08": 32,
+    "09": 32,
+    "10": 32,
+    "11": 32,
+    "12": 32,
+    "13": 32
+  },
+  "buffer_used": 184,
+  "breaker_state": "closed",
+  "updated_at": "2026-12-16T20:24:54+08:00"
 }

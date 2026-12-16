@@ -318,7 +318,33 @@
         "tier_c": 0,
         "tier_d": 17
       }
+    },
+    {
+      "run_id": "20261216_110222",
+      "file": "20261216/20261216_110222.json",
+      "generated_at": "2026-12-16T11:02:22+08:00",
+      "industries": [
+        {
+          "code": "03",
+          "name": "美容院（皮肤管理）",
+          "tier": "320"
+        },
+        {
+          "code": "04",
+          "name": "普拉提",
+          "tier": "320"
+        }
+      ],
+      "totals": {
+        "queries": 36,
+        "items_scanned": 360,
+        "candidates": 7,
+        "tier_a": 0,
+        "tier_b": 0,
+        "tier_c": 0,
+        "tier_d": 7
+      }
     }
   ],
-  "updated_at": "2026-12-16T10:49:29+08:00"
+  "updated_at": "2026-12-16T11:02:22+08:00"
 }

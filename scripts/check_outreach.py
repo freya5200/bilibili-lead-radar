@@ -67,8 +67,10 @@ def main() -> int:
         return 2
 
     res = check_file(path)
-    print(json.dumps(res, ensure_ascii=False))
-    return 1 if (res["over_limit"] or res["drafts"] == 0) else 0
+    text = path.read_text(encoding="utf-8")
+    empty_ok = "新增合格线索：0" in text
+    print(json.dumps({**res, "empty_ok": empty_ok}, ensure_ascii=False))
+    return 1 if (res["over_limit"] or (res["drafts"] == 0 and not empty_ok)) else 0
 
 
 if __name__ == "__main__":

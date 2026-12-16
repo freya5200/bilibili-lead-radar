@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-16",
+  "source": "leads_merged_2026-12-16.json",
+  "generated_at": "2026-12-16T16:31:16.380568+00:00",
+  "count": 12,
+  "leads": [
+    {
+      "username": "糕前鹿子",
+      "tier": "B",
+      "score": 81,
+      "industry": "美容院（皮肤管理）",
+      "role": "video_author",
+      "contact_hint": "gaoqianluzi",
+      "video_url": "https://www.bilibili.com/video/BV1AY4y1B7rC",
+      "bvid": "BV1AY4y1B7rC",
+      "video_title": "从零基础到开店培训，我开美容院踩过的那些坑",
+      "comment": null,
+      "user_url": "https://space.bilibili.com/1787032494",
+      "reasons": {
+        "decision_power": "视频自述经营者身份，可能是老板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "主动留联系方式/可立即触达",
+        "freshness": "1717 天前，过时"
+      },
+      "video_desc": "资料包和更多赚钱实操干货请关注【糕前鹿子】公众号：gaoqianluzi，微信：gqluzi",
+      "owner": "糕前鹿子",
+      "stat": {
+        "view": 13928,
+        "reply": 37,
+        "like": 336
+      },
+      "pubdate": "2022-04-01",
+      "comments": [
+        {
+          "user": "持心Andrew",
+          "text": "不错！我们行业的视频来了。[喜欢]",
+          "likes": 9,
+          "ctime": "2022-04-01"
+        },
+        {
+          "user": "账号已注销",
+          "text": "你这个太旧了，我提供一种更轻资产赚钱思路，上门美容，把过程拍成抖音获客，最开始可以先免费给朋友做。",
+          "likes": 8,
+          "ctime": "2022-04-03"
+        },
+        {
+          "user": "パン酱怡宝",
+          "text": "李自然大年三十来找前妻 魔音 你俩那么要跟李自然结婚李自然不承认  都有录音喔 真没味呢",
+          "likes": 6,
+          "ctime": "2023-01-25"
+        }
+      ]
+    },
+    {
+      "username": "雅然-轻生活",
+      "tier": "B",
+      "score": 77,
+      "industry": "高端瑜伽",
+      "role": "video_author",
+      "contact_hint": null,
+      "video_url": "https://www.bilibili.com/video/BV1PZyfB9Eo7",
+      "bvid": "BV1PZyfB9Eo7",
+      "video_title": "55岁，十三年瑜伽馆女馆主的开店仪式，能量满满",
+      "comment": null,
+      "user_url": "https://space.bilibili.com/3546920001735112",
+      "reasons": {
+        "decision_power": "标题自述为十三年瑜伽馆女馆主，可拍板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "明确属于「高端瑜伽」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "406 天前，过时"
+      },
+      "video_desc": "",
+      "owner": "雅然-轻生活",
+      "stat": {
+        "view": 335,
+        "reply": 1,
+        "like": 1
+      },
+      "pubdate": "2025-11-02",
+      "comments": [
+        {
+          "user": "AAA选址获客",
+          "text": "能坚持经营 13 年真的太有沉淀了。瑜伽馆做长久，老客维护和高端项目拓新都特别关键。我们给不少高端瑜伽馆做过私域会员体系和同城精准引流，很多馆主反馈高端卡成交率提升很明显，有空可以交流下经验[热词系列_谢谢老师]",
+          "likes": 0,
+          "ctime": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "username": "为啥你的眼里饱含泪水",
+      "tier": "B",
+      "score": 75,
+      "industry": "医美（轻医美）",
+      "role": "commenter",
+      "contact_hint": "394258746",
+      "video_url": "https://www.bilibili.com/video/BV1Sv411G77Y",
+      "bvid": "BV1Sv411G77Y",
+      "video_title": "医美 创业开医美机构需要多少钱？",
+      "comment": "你好，我这也一直再合计做医美开店的事情，如果方便的话，可以加我微信嘛，一起多交流一下，394258746，这是我的号，谢谢。",
+      "user_url": "https://space.bilibili.com/444800363",
+      "reasons": {
+        "decision_power": "明确正在筹备开店，属决策人",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "主动留联系方式/可立即触达",
+        "freshness": "2020 天前，过时"
+      },
+      "video_desc": "-",
+      "owner": "lajiljc",
+      "stat": {
+        "view": 2657,
+        "reply": 7,
+        "like": 30
+      },
+      "pubdate": "2021-05-31",
+      "comments": [
+        {
+          "user": "为啥你的眼里饱含泪水",
+          "text": "你好，我这也一直再合计做医美开店的事情，如果方便的话，可以加我微信嘛，一起多交流一下，394258746，这是我的号，谢谢。",
+          "likes": 1,
+          "ctime": "2021-06-02"
+        },
+        {
+          "user": "索南美朵Nina",
+          "text": "能回一下信息吗，想跟您请教",
+          "likes": 1,
+          "ctime": "2024-11-11"
+        },
+        {
+          "user": "AAA选址获客",
+          "text": "我这边做过不少轻医美门店从 0 到 1 起店，从选址办证到首批客源引流都有完整方案，方便的话可以交流下，帮你避避坑",
+          "likes": 0,
+          "ctime": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "username": "徐老瞎",
+      "tier": "B",
+      "score": 75,
+      "industry": "摄影·婚纱",
+      "role": "video_author",
+      "contact_hint": null,
+      "video_url": "https://www.bilibili.com/video/BV1M84y1w7Yc",
+      "bvid": "BV1M84y1w7Yc",
+      "video_title": "从业近30年的摄影“老炮儿”，运营厦门唯一一家百年老洋房摄影工作室",
+      "comment": null,
+      "user_url": "https://space.bilibili.com/290491822",
+      "reasons": {
+        "decision_power": "标题自述运营厦门唯一百年老洋房摄影工作室，老板本人",
+        "pay_capacity": "百年老洋房工作室，高端场景",
+        "urgency": "在经营，有持续获客需求",
+        "industry_fit": "明确属于摄影工作室",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2023 年，偏旧"
+      },
+      "video_desc": "对话100位摄影师——No.10人蛙\n·厦门婚纱摄影师，从事婚纱摄影行业30年\n·经验分享：关于扩大单量，先要准备更市场化的作品，利用网络平台进行宣传，获取更多客咨，进而找专业的销售去转化客咨。",
+      "owner": "徐老瞎",
+      "stat": {
+        "view": 640,
+        "reply": 1,
+        "like": 5
+      },
+      "pubdate": "2023-03-26",
+      "comments": [
+        {
+          "user": "AAA选址获客",
+          "text": "百年老洋房工作室质感拉满了。高端摄影工作室的获客，精准同城高端客群触达和老客转介绍体系才是核心。我们给不少高端婚纱摄影工作室做过私域和同城引流，有空可以交流下运营经验",
+          "likes": 0,
+          "ctime": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "username": "明洋马术",
+      "tier": "B",
+      "score": 75,
+      "industry": "马术俱乐部",
+      "role": "video_author",
+      "contact_hint": null,
+      "video_url": "https://www.bilibili.com/video/BV1LGU5BHEuW",
+      "bvid": "BV1LGU5BHEuW",
+      "video_title": "00后开马术俱乐部当老板的一天",
+      "comment": null,
+      "user_url": "https://space.bilibili.com/291106796",
+      "reasons": {
+        "decision_power": "标题自述 00 后开马术俱乐部当老板，可拍板",
+        "pay_capacity": "马术属高客单赛道",
+        "urgency": "已在经营，需要持续获客",
+        "industry_fit": "明确属于马术俱乐部",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2025-11，偏旧"
+      },
+      "video_desc": "",
+      "owner": "明洋马术",
+      "stat": {
+        "view": 48,
+        "reply": 1,
+        "like": 0
+      },
+      "pubdate": "2025-11-21",
+      "comments": [
+        {
+          "user": "AAA选址获客",
+          "text": "00 后开马术俱乐部也太酷了。高端运动场馆的获客和普通门店差别很大，精准圈层和老客转介绍才是核心。我们给不少高端运动俱乐部做过会员体系和同城精准投放，有空可以交流下运营经验",
+          "likes": 0,
+          "ctime": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "username": "晓亮的思考",
+      "tier": "B",
+      "score": 74,
+      "industry": "少儿 STEM·英语",
+      "role": "video_author",
+      "contact_hint": null,
+      "video_url": "https://www.bilibili.com/video/BV1V7411R7Hd",
+      "bvid": "BV1V7411R7Hd",
+      "video_title": "90后小伙的创业小店，给准备开教培机构的你完整总结经验",
+      "comment": null,
+      "user_url": "https://space.bilibili.com/17350798",
+      "reasons": {
+        "decision_power": "简介自述“我自己的儿童美术培训机构”，老板本人",
+        "pay_capacity": "单店，3年半经营",
+        "urgency": "在经营，持续需要生源",
+        "industry_fit": "儿童美术机构，属少儿艺术邻近赛道",
+        "reachability": "简介写明“可以私我”",
+        "freshness": "2020 年，过时"
+      },
+      "video_desc": "90后小伙儿我自己的儿童美术培训机构，这间不大不小的店，凝结了我们3年半的心血，如果你有被我安利或者种草，可以私我。",
+      "owner": "晓亮的思考",
+      "stat": {
+        "view": 21057,
+        "reply": 46,
+        "like": 345
+      },
+      "pubdate": "2020-03-19",
+      "comments": [
+        {
+          "user": "三个女儿的",
+          "text": "社区店  二楼  \n前台  椅子  灯箱  监控  淘宝定制，几百元\n等待区  两个沙发  几百元   桌椅   墙绘\n家长手册  微信买  \n\n教室  座椅  桌布可换    架子 电视连电脑  柜子  淘宝定制\n书\n射灯 自己想装\n拍照墙\n\n教师2  书法   作品墙    桌柜架一个标准的    定时开关   监控，工业，小米      空调   照明灯   白板贴   作品墙    奖品兑换柜\n\n置物框\n\n多肉  每个孩子一盆      logo贴    \n背包\n钟表\n\n化妆镜 淘宝\n洗手热水器\n\n展架   联合招生\n小背包\n阳台",
+          "likes": 35,
+          "ctime": "2021-05-06"
+        },
+        {
+          "user": "kings2310",
+          "text": "非常感谢分享",
+          "likes": 7,
+          "ctime": "2020-05-10"
+        },
+        {
+          "user": "晓亮的思考",
+          "text": "这已经是前年的视频了，大家可以看我最新的视频",
+          "likes": 6,
+          "ctime": "2021-05-06"
+        }
+      ]
+    },
+    {
+      "username": "食物练",
+      "tier": "B",
+      "score": 72,
+      "industry": "健身私教",
+      "role": "video_author",
+      "contact_hint": null,
+      "video_url": "https://www.bilibili.com/video/BV1H4411j7bC",
+      "bvid": "BV1H4411j7bC",
+      "video_title": "自己的健身工作室终于选址落定，我实现理想的第一步！",
+      "comment": null,
+      "user_url": "https://space.bilibili.com/431199579",
+      "reasons": {
+        "decision_power": "自述自己的健身工作室已选址落定，属老板",
+        "pay_capacity": "私教工作室常规体量",
+        "urgency": "刚完成选址，后续有获客需求",
+        "industry_fit": "明确属于健身私教",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2019 年，过时"
+      },
+      "video_desc": "自己事业的第一步！第一个Vlog，大家多支持！",
+      "owner": "食物练",
+      "stat": {
+        "view": 1598,
+        "reply": 7,
+        "like": 32
+      },
+      "pubdate": "2019-05-20",
+      "comments": [
+        {
+          "user": "想冒险的噗叽叽",
+          "text": "牛啤，老冯",
+          "likes": 1,
+          "ctime": "2019-05-20"
+        },
+        {
+          "user": "食物练",
+          "text": "终于发布了！！快来围观",
+          "likes": 1,
+          "ctime": "2019-05-20"
+        },
+        {
+          "user": "我是诸葛钢铁呀",
+          "text": "工作室在哪哥？顺义吗？",
+          "likes": 0,
+          "ctime": "2020-02-21"
+        }
+      ]
+    },
+    {
+      "username": "宠物店老娄",
+      "tier": "B",
+      "score": 71,
+      "industry": "高端宠物",
+      "role": "video_author",
+      "contact_hint": null,
+      "video_url": "https://www.bilibili.com/video/BV1Nh411A7Jk",
+      "bvid": "BV1Nh411A7Jk",
+      "video_title": "<0-1开宠物店分享>-06宠物店开业前准备-《收银管理系统》",
+      "comment": null,
+      "user_url": "https://space.bilibili.com/270141277",
+      "reasons": {
+        "decision_power": "账号名与《0-1开宠物店分享》系列暗示本人在开宠物店",
+        "pay_capacity": "普通宠物店体量",
+        "urgency": "正在经历开店流程，有选址/获客需求",
+        "industry_fit": "明确属于高端宠物赛道",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2023 年，偏旧"
+      },
+      "video_desc": "",
+      "owner": "宠物店老娄",
+      "stat": {
+        "view": 740,
+        "reply": 3,
+        "like": 15
+      },
+      "pubdate": "2023-07-01",
+      "comments": [
+        {
+          "user": "愿我如睲",
+          "text": "我也是犹豫了很久，选了宠老板[doge]",
+          "likes": 0,
+          "ctime": "2023-07-10"
+        }
+      ]
+    },
+    {
+      "username": "顺意创业日记",
+      "tier": "B",
+      "score": 69,
+      "industry": "高尔夫",
+      "role": "video_author",
+      "contact_hint": null,
+      "video_url": "https://www.bilibili.com/video/BV1rnk6zuEC9",
+      "bvid": "BV1rnk6zuEC9",
+      "video_title": "投资人、高尔夫球会所，我的创业日记",
+      "comment": null,
+      "user_url": "https://space.bilibili.com/487636896",
+      "reasons": {
+        "decision_power": "标题自述“投资人、高尔夫球会所，我的创业日记”，疑似经营者但未明确",
+        "pay_capacity": "高尔夫会所属高投入",
+        "urgency": "在经营/投资阶段，有获客与选址需求",
+        "industry_fit": "明确属于高尔夫",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2026-12-03，近期"
+      },
+      "video_desc": "",
+      "owner": "顺意创业日记",
+      "stat": {
+        "view": 26,
+        "reply": 0,
+        "like": 0
+      },
+      "pubdate": "2026-12-03",
+      "comments": []
+    },
+    {
+      "username": "爱运动的龚老师",
+      "tier": "B",
+      "score": 67,
+      "industry": "少儿艺术·音乐",
+      "role": "video_author",
+      "contact_hint": null,
+      "video_url": "https://www.bilibili.com/video/BV1uV411K74N",
+      "bvid": "BV1uV411K74N",
+      "video_title": "武汉90后从上市总监裸辞，创办音乐培训机构当校长，后悔了吗？#创业 #武汉学音乐 #武汉学唱歌 #武汉学吉他",
+      "comment": null,
+      "user_url": "https://space.bilibili.com/76623430",
+      "reasons": {
+        "decision_power": "视频自述经营者身份，可能是老板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「少儿艺术·音乐」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1246 天前，过时"
+      },
+      "video_desc": "-",
+      "owner": "爱运动的龚老师",
+      "stat": {
+        "view": 447,
+        "reply": 1,
+        "like": 5
+      },
+      "pubdate": "2023-07-17",
+      "comments": [
+        {
+          "user": "和音悦_武汉声乐吉他",
+          "text": "喜欢你的视频~",
+          "likes": 0,
+          "ctime": "2023-07-18"
+        }
+      ]
+    },
+    {
+      "username": "软软别长大",
+      "tier": "B",
+      "score": 67,
+      "industry": "摄影·婚纱",
+      "role": "commenter",
+      "contact_hint": null,
+      "video_url": "https://www.bilibili.com/video/BV1mL411J7r1",
+      "bvid": "BV1mL411J7r1",
+      "video_title": "「摄影创业」如何只花5000块开一家摄影工作室",
+      "comment": "最近正有开工作室的想法，这些建议很宝贵，谢谢艹老师",
+      "user_url": "https://space.bilibili.com/8303940",
+      "reasons": {
+        "decision_power": "评论自述最近正有开工作室的想法",
+        "pay_capacity": "个人工作室，预算未明",
+        "urgency": "明确表达开店意向",
+        "industry_fit": "摄影工作室，含婚纱邻近",
+        "reachability": "仅公开评论，需主动回复",
+        "freshness": "2021 年，过时"
+      },
+      "video_desc": "",
+      "owner": "钟磊layne",
+      "stat": {
+        "view": 61178,
+        "reply": 156,
+        "like": 2121
+      },
+      "pubdate": "2021-07-28",
+      "comments": [
+        {
+          "user": "九铭-玩摄影",
+          "text": "还是先搞搞自己的客户群体，没有营销自己能力。作品拍摄，工作室开支，都是吃钱的。啥资源没有开工作室，死路一条。",
+          "likes": 139,
+          "ctime": "2021-07-29"
+        },
+        {
+          "user": "软软别长大",
+          "text": "最近正有开工作室的想法，这些建议很宝贵，谢谢艹老师",
+          "likes": 90,
+          "ctime": "2021-07-28"
+        },
+        {
+          "user": "BILEN就是百伦",
+          "text": "我感觉这个全租赁还是不现实 至少有个全画幅相机 2个600W闪光灯 一个可以修图的电脑 这样基本上可以完成基本的创作差多1W5左右，剩下的前找模特 置景（或者外景）道具 基本上一次也差不多要个600-800。棚子倒是可以租。其实这样投入效果也还不如一次到位来得实在",
+          "likes": 78,
+          "ctime": "2021-07-28"
+        }
+      ]
+    },
+    {
+      "username": "松鼠魔方小杨老师",
+      "tier": "B",
+      "score": 65,
+      "industry": "少儿 STEM·英语",
+      "role": "video_author",
+      "contact_hint": null,
+      "video_url": "https://www.bilibili.com/video/BV1yUtZeYEo8",
+      "bvid": "BV1yUtZeYEo8",
+      "video_title": "00年魔方培训机构老板工作日常分享",
+      "comment": null,
+      "user_url": "https://space.bilibili.com/696634682",
+      "reasons": {
+        "decision_power": "标题自述培训机构老板，可拍板",
+        "pay_capacity": "少儿培训常规客单，无规模信息",
+        "urgency": "已在经营，需要持续招生获客",
+        "industry_fit": "魔方培训属少儿 STEM 邻近赛道",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2024-09，偏旧"
+      },
+      "video_desc": "-",
+      "owner": "松鼠魔方小杨老师",
+      "stat": {
+        "view": 93,
+        "reply": 0,
+        "like": 0
+      },
+      "pubdate": "2024-09-20",
+      "comments": []
+    }
+  ]
+}

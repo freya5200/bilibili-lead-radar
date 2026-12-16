@@ -292,7 +292,33 @@
         "tier_c": 0,
         "tier_d": 22
       }
+    },
+    {
+      "run_id": "20261216_104929",
+      "file": "20261216/20261216_104929.json",
+      "generated_at": "2026-12-16T10:49:29+08:00",
+      "industries": [
+        {
+          "code": "01",
+          "name": "医美（轻医美）",
+          "tier": "320"
+        },
+        {
+          "code": "02",
+          "name": "口腔（牙科）",
+          "tier": "320"
+        }
+      ],
+      "totals": {
+        "queries": 36,
+        "items_scanned": 350,
+        "candidates": 17,
+        "tier_a": 0,
+        "tier_b": 0,
+        "tier_c": 0,
+        "tier_d": 17
+      }
     }
   ],
-  "updated_at": "2026-12-15T22:11:53+08:00"
+  "updated_at": "2026-12-16T10:49:29+08:00"
 }

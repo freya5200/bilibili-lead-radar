@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T09:01:59.925701+00:00",
+  "generated_at": "2026-12-16T11:01:52.841398+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 71,
-    "candidates": 92,
+    "runs": 72,
+    "candidates": 93,
     "tier_a": 0,
     "tier_b": 12,
-    "tier_c": 26,
+    "tier_c": 27,
     "tier_d": 54
   },
   "by_industry": {
@@ -22,13 +22,13 @@
     "马术俱乐部": 5,
     "摄影·婚纱": 4,
     "健身私教": 2,
+    "高尔夫": 2,
     "高端宠物": 1,
-    "高尔夫": 1,
     "少儿艺术·音乐": 1
   },
   "by_tier": {
     "B": 12,
-    "C": 26,
+    "C": 27,
     "D": 54
   },
   "runs": [
@@ -1509,6 +1509,27 @@
         "tier_b": 0,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-16_110113",
+      "file": "2026-12-16_110113.json",
+      "industry": "高尔夫",
+      "keywords": [
+        "室内高尔夫 开店",
+        "高尔夫俱乐部 经营 长沙",
+        "高尔夫 开业"
+      ],
+      "city_variant": "长沙",
+      "generated_at": "2026-12-16T11:01:13.670126+00:00",
+      "stats": {
+        "videos_scanned": 12,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -2842,6 +2863,42 @@
       "tier": "C",
       "first_seen_run": "2026-12-13_193633",
       "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "门哥-精英情感",
+      "user_url": "https://space.bilibili.com/3546380406622956",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1wDWq6TE3u",
+      "video_title": "42岁高尔夫球俱乐部老板包总",
+      "video_published_at": "2026-11-13",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高尔夫",
+      "keyword": "高尔夫俱乐部 经营 长沙",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "账号「门哥-精英情感」为情感类内容号，第三人称讲「42岁高尔夫俱乐部老板包总」，本人不在该账号",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无开店/选址/缺客信号",
+        "industry_fit": "明确属于「高尔夫」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "33 天前"
+      },
+      "weighted_score": 52,
+      "tier": "C",
+      "first_seen_run": "2026-12-16_110113",
+      "last_seen_run": "2026-12-16_110113",
       "seen_runs": 1
     },
     {

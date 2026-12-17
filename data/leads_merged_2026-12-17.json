@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T13:02:21.364846+00:00",
+  "generated_at": "2026-12-17T15:18:39.251103+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 81,
-    "candidates": 101,
+    "runs": 82,
+    "candidates": 102,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 28,
-    "tier_d": 61
+    "tier_d": 62
   },
   "by_industry": {
     "医美（轻医美）": 22,
     "美容院（皮肤管理）": 16,
     "口腔（牙科）": 13,
     "少儿 STEM·英语": 10,
-    "普拉提": 9,
+    "普拉提": 10,
     "高端瑜伽": 7,
     "马术俱乐部": 6,
     "网球": 6,
@@ -29,7 +29,7 @@
   "by_tier": {
     "B": 12,
     "C": 28,
-    "D": 61
+    "D": 62
   },
   "runs": [
     {
@@ -1719,6 +1719,27 @@
         "tier_b": 0,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-17_151709",
+      "file": "2026-12-17_151709.json",
+      "industry": "普拉提",
+      "keywords": [
+        "普拉提 获客",
+        "开普拉提馆 成本 宁波",
+        "普拉提馆 装修"
+      ],
+      "city_variant": "宁波",
+      "generated_at": "2026-12-17T15:17:09.420709+00:00",
+      "stats": {
+        "videos_scanned": 4,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -3268,6 +3289,42 @@
       "tier": "D",
       "first_seen_run": "2026-12-16_053526",
       "last_seen_run": "2026-12-16_053526",
+      "seen_runs": 1
+    },
+    {
+      "username": "温子萱教练",
+      "user_url": "https://space.bilibili.com/481371417",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1fj4x6rE8C",
+      "video_title": "西安曲江创意谷普拉提馆推荐，运动，是最低成本的自爱!祝你有良好的睡眠以及健康的身体，有前进的勇气以及万事都平淡的心境。",
+      "video_published_at": "2026-11-08",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "普拉提",
+      "keyword": "开普拉提馆 成本 宁波",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "馆内/独立教练兼探店推荐（“普拉提馆推荐”），非馆主",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "“低成本的自爱”是文案，不是经营成本或获客需求",
+        "industry_fit": "明确属于「普拉提」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "39 天前"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "first_seen_run": "2026-12-17_151709",
+      "last_seen_run": "2026-12-17_151709",
       "seen_runs": 1
     },
     {

@@ -1,0 +1,5056 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-17T02:32:02.403890+00:00",
+  "source": "bilibili.com（中国大陆）",
+  "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
+  "totals": {
+    "runs": 75,
+    "candidates": 96,
+    "tier_a": 0,
+    "tier_b": 12,
+    "tier_c": 27,
+    "tier_d": 57
+  },
+  "by_industry": {
+    "医美（轻医美）": 19,
+    "美容院（皮肤管理）": 15,
+    "口腔（牙科）": 13,
+    "少儿 STEM·英语": 10,
+    "普拉提": 9,
+    "高端瑜伽": 7,
+    "马术俱乐部": 6,
+    "网球": 6,
+    "摄影·婚纱": 4,
+    "健身私教": 2,
+    "高尔夫": 2,
+    "少儿艺术·音乐": 2,
+    "高端宠物": 1
+  },
+  "by_tier": {
+    "B": 12,
+    "C": 27,
+    "D": 57
+  },
+  "runs": [
+    {
+      "run_id": "2026-12-13_193628",
+      "file": "2026-12-13_193628.json",
+      "industry": "医美（轻医美）",
+      "keywords": [
+        "医美诊所 运营",
+        "医美 加盟 避坑",
+        "医美 创业"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-13T19:36:28.295411+00:00",
+      "stats": {
+        "videos_scanned": 13,
+        "videos_kept": 8,
+        "comments_scanned": 17,
+        "candidates": 18,
+        "tier_a": 0,
+        "tier_b": 1
+      }
+    },
+    {
+      "run_id": "2026-12-13_193633",
+      "file": "2026-12-13_193633.json",
+      "industry": "口腔（牙科）",
+      "keywords": [
+        "牙科 创业",
+        "口腔 加盟",
+        "口腔诊所 开店"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-13T19:36:33.822641+00:00",
+      "stats": {
+        "videos_scanned": 16,
+        "videos_kept": 8,
+        "comments_scanned": 10,
+        "candidates": 12,
+        "tier_a": 0,
+        "tier_b": 0
+      }
+    },
+    {
+      "run_id": "2026-12-13_193822",
+      "file": "2026-12-13_193822.json",
+      "industry": "美容院（皮肤管理）",
+      "keywords": [
+        "美业老板",
+        "美容院 运营",
+        "皮肤管理 加盟"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-13T19:38:22.019947+00:00",
+      "stats": {
+        "videos_scanned": 16,
+        "videos_kept": 8,
+        "comments_scanned": 11,
+        "candidates": 15,
+        "tier_a": 0,
+        "tier_b": 1
+      }
+    },
+    {
+      "run_id": "2026-12-13_195029",
+      "file": "2026-12-13_195029.json",
+      "industry": "普拉提",
+      "keywords": [
+        "普拉提馆 开店",
+        "普拉提工作室 选址",
+        "普拉提 获客"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-13T19:50:29.609217+00:00",
+      "stats": {
+        "videos_scanned": 10,
+        "videos_kept": 8,
+        "comments_scanned": 1,
+        "candidates": 7,
+        "tier_a": 0,
+        "tier_b": 0
+      }
+    },
+    {
+      "run_id": "2026-12-13_200020",
+      "file": "2026-12-13_200020.json",
+      "industry": "高端瑜伽",
+      "keywords": [
+        "瑜伽馆 开店",
+        "高端瑜伽 选址",
+        "瑜伽馆 获客"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-13T20:00:20.974515+00:00",
+      "stats": {
+        "videos_scanned": 8,
+        "videos_kept": 8,
+        "comments_scanned": 3,
+        "candidates": 6,
+        "tier_a": 0,
+        "tier_b": 1
+      }
+    },
+    {
+      "run_id": "2026-12-14_011110",
+      "file": "2026-12-14_011110.json",
+      "industry": "网球",
+      "keywords": [
+        "网球 创业",
+        "网球场 投资",
+        "网球俱乐部 开店"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-14T01:11:10.890628+00:00",
+      "stats": {
+        "videos_scanned": 12,
+        "videos_kept": 8,
+        "comments_scanned": 16,
+        "candidates": 5,
+        "tier_a": 0,
+        "tier_b": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_012541",
+      "file": "2026-12-14_012541.json",
+      "industry": "高尔夫",
+      "keywords": [
+        "高尔夫俱乐部 经营",
+        "高尔夫 选址",
+        "高尔夫 获客"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-14T01:25:41.652836+00:00",
+      "stats": {
+        "videos_scanned": 2,
+        "videos_kept": 8,
+        "comments_scanned": 18,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_015113",
+      "file": "2026-12-14_015113.json",
+      "industry": "马术俱乐部",
+      "keywords": [
+        "开马术俱乐部 成本",
+        "马术 老板",
+        "马术 创业"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-14T01:51:13.995980+00:00",
+      "stats": {
+        "videos_scanned": 11,
+        "videos_kept": 8,
+        "comments_scanned": 3,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 1
+      }
+    },
+    {
+      "run_id": "2026-12-14_020129",
+      "file": "2026-12-14_020129.json",
+      "industry": "少儿艺术·音乐",
+      "keywords": [
+        "开艺术培训机构 成本",
+        "艺术机构 校长",
+        "音乐机构 创业"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-14T02:01:29.668553+00:00",
+      "stats": {
+        "videos_scanned": 3,
+        "videos_kept": 3,
+        "comments_scanned": 3,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 1
+      }
+    },
+    {
+      "run_id": "2026-12-14_022847",
+      "file": "2026-12-14_022847.json",
+      "industry": "少儿 STEM·英语",
+      "keywords": [
+        "儿童培训机构 老板",
+        "英语培训机构 经营",
+        "少儿英语 机构 创业"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-14T02:28:47.896220+00:00",
+      "stats": {
+        "videos_scanned": 11,
+        "videos_kept": 8,
+        "comments_scanned": 11,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 1
+      }
+    },
+    {
+      "run_id": "2026-12-14_025040",
+      "file": "2026-12-14_025040.json",
+      "industry": "健身私教",
+      "keywords": [
+        "私教工作室 开店",
+        "健身工作室 选址",
+        "健身私教 获客"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-14T02:50:40.750902+00:00",
+      "stats": {
+        "videos_scanned": 16,
+        "videos_kept": 8,
+        "comments_scanned": 9,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 1
+      }
+    },
+    {
+      "run_id": "2026-12-14_030037",
+      "file": "2026-12-14_030037.json",
+      "industry": "摄影·婚纱",
+      "keywords": [
+        "婚纱摄影 开店",
+        "摄影工作室 选址",
+        "婚纱摄影 获客"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-14T03:00:37.212635+00:00",
+      "stats": {
+        "videos_scanned": 18,
+        "videos_kept": 8,
+        "comments_scanned": 7,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 1
+      }
+    },
+    {
+      "run_id": "2026-12-14_032530",
+      "file": "2026-12-14_032530.json",
+      "industry": "高端宠物",
+      "keywords": [
+        "高端宠物店 开店",
+        "宠物店 选址",
+        "宠物店 获客"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-14T03:25:30.288371+00:00",
+      "stats": {
+        "videos_scanned": 17,
+        "videos_kept": 8,
+        "comments_scanned": 7,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 1
+      }
+    },
+    {
+      "run_id": "2026-12-14_035230",
+      "file": "2026-12-14_035230.json",
+      "industry": "医美（轻医美）",
+      "keywords": [
+        "医美 加盟 避坑",
+        "医美 创业 广州",
+        "开医美机构 成本"
+      ],
+      "city_variant": "广州",
+      "generated_at": "2026-12-14T03:52:30.187373+00:00",
+      "stats": {
+        "videos_scanned": 5,
+        "videos_kept": 4,
+        "comments_scanned": 9,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 3
+      }
+    },
+    {
+      "run_id": "2026-12-14_040852",
+      "file": "2026-12-14_040852.json",
+      "industry": "口腔（牙科）",
+      "keywords": [
+        "开牙科诊所 成本",
+        "口腔门诊 选址 深圳",
+        "牙科 获客"
+      ],
+      "city_variant": "深圳",
+      "generated_at": "2026-12-14T04:08:52.376025+00:00",
+      "stats": {
+        "videos_scanned": 25,
+        "videos_kept": 8,
+        "comments_scanned": 7,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 4
+      }
+    },
+    {
+      "run_id": "2026-12-14_042523",
+      "file": "2026-12-14_042523.json",
+      "industry": "美容院（皮肤管理）",
+      "keywords": [
+        "美业 创业",
+        "美容院 开店 广州",
+        "皮肤管理 选址"
+      ],
+      "city_variant": "广州",
+      "generated_at": "2026-12-14T04:25:23.269234+00:00",
+      "stats": {
+        "videos_scanned": 12,
+        "videos_kept": 8,
+        "comments_scanned": 9,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 4
+      }
+    },
+    {
+      "run_id": "2026-12-14_045037",
+      "file": "2026-12-14_045037.json",
+      "industry": "普拉提",
+      "keywords": [
+        "开普拉提馆 成本",
+        "普拉提 主理人 杭州",
+        "普拉提 运营"
+      ],
+      "city_variant": "杭州",
+      "generated_at": "2026-12-14T04:50:37.543635+00:00",
+      "stats": {
+        "videos_scanned": 3,
+        "videos_kept": 3,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 1
+      }
+    },
+    {
+      "run_id": "2026-12-14_050047",
+      "file": "2026-12-14_050047.json",
+      "industry": "高端瑜伽",
+      "keywords": [
+        "开瑜伽馆 成本",
+        "瑜伽馆 老板 成都",
+        "瑜伽 运营"
+      ],
+      "city_variant": "成都",
+      "generated_at": "2026-12-14T05:00:47.590788+00:00",
+      "stats": {
+        "videos_scanned": 12,
+        "videos_kept": 8,
+        "comments_scanned": 12,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_052535",
+      "file": "2026-12-14_052535.json",
+      "industry": "网球",
+      "keywords": [
+        "网球场 选址",
+        "网球培训 获客 南京",
+        "开网球场 成本"
+      ],
+      "city_variant": "南京",
+      "generated_at": "2026-12-14T05:25:35.269075+00:00",
+      "stats": {
+        "videos_scanned": 11,
+        "videos_kept": 8,
+        "comments_scanned": 15,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_055035",
+      "file": "2026-12-14_055035.json",
+      "industry": "高尔夫",
+      "keywords": [
+        "高尔夫会籍",
+        "高尔夫 老板 武汉",
+        "高尔夫 运营"
+      ],
+      "city_variant": "武汉",
+      "generated_at": "2026-12-14T05:50:35.085850+00:00",
+      "stats": {
+        "videos_scanned": 2,
+        "videos_kept": 8,
+        "comments_scanned": 22,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_060038",
+      "file": "2026-12-14_060038.json",
+      "industry": "马术俱乐部",
+      "keywords": [
+        "开马术俱乐部 成本",
+        "马术 老板 苏州",
+        "马术 运营"
+      ],
+      "city_variant": "苏州",
+      "generated_at": "2026-12-14T06:00:38.673751+00:00",
+      "stats": {
+        "videos_scanned": 13,
+        "videos_kept": 8,
+        "comments_scanned": 10,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_062543",
+      "file": "2026-12-14_062543.json",
+      "industry": "少儿艺术·音乐",
+      "keywords": [
+        "开艺术培训机构 成本",
+        "艺术机构 校长 宁波",
+        "少儿艺术 运营"
+      ],
+      "city_variant": "宁波",
+      "generated_at": "2026-12-14T06:25:43.179315+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 2,
+        "comments_scanned": 5,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_071101",
+      "file": "2026-12-14_071101.json",
+      "industry": "少儿 STEM·英语",
+      "keywords": [
+        "开少儿培训机构 成本",
+        "培训机构 校长 厦门",
+        "少儿STEM 运营"
+      ],
+      "city_variant": null,
+      "generated_at": "2026-12-14T07:11:01.176119+00:00",
+      "stats": {
+        "videos_scanned": 2,
+        "videos_kept": 8,
+        "comments_scanned": 20,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 1,
+        "duplicates_removed": 1
+      }
+    },
+    {
+      "run_id": "2026-12-14_072543",
+      "file": "2026-12-14_072543.json",
+      "industry": "健身私教",
+      "keywords": [
+        "开健身工作室 成本",
+        "私教 老板 长沙",
+        "健身工作室 运营"
+      ],
+      "city_variant": "长沙",
+      "generated_at": "2026-12-14T07:25:43.192459+00:00",
+      "stats": {
+        "videos_scanned": 20,
+        "videos_kept": 8,
+        "comments_scanned": 9,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_075030",
+      "file": "2026-12-14_075030.json",
+      "industry": "摄影·婚纱",
+      "keywords": [
+        "开摄影工作室 成本",
+        "摄影 主理人 北京",
+        "婚纱摄影 运营"
+      ],
+      "city_variant": "北京",
+      "generated_at": "2026-12-14T07:50:30.858834+00:00",
+      "stats": {
+        "videos_scanned": 12,
+        "videos_kept": 8,
+        "comments_scanned": 16,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 1,
+        "duplicates_removed": 1
+      }
+    },
+    {
+      "run_id": "2026-12-14_080028",
+      "file": "2026-12-14_080028.json",
+      "industry": "高端宠物",
+      "keywords": [
+        "开宠物店 成本",
+        "宠物店 老板 上海",
+        "宠物店 运营"
+      ],
+      "city_variant": "上海",
+      "generated_at": "2026-12-14T08:00:28.522945+00:00",
+      "stats": {
+        "videos_scanned": 32,
+        "videos_kept": 8,
+        "comments_scanned": 12,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_090227",
+      "file": "2026-12-14_090227.json",
+      "industry": "医美（轻医美）",
+      "keywords": [
+        "医美老板 经营",
+        "医美诊所 运营 广州",
+        "医美 找铺"
+      ],
+      "city_variant": "广州",
+      "generated_at": "2026-12-14T09:02:27.252794+00:00",
+      "stats": {
+        "videos_scanned": 6,
+        "videos_kept": 0,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_113917",
+      "file": "2026-12-14_113917.json",
+      "industry": "口腔（牙科）",
+      "keywords": [
+        "口腔老板",
+        "口腔诊所 运营 广州",
+        "口腔诊所 找铺"
+      ],
+      "city_variant": "广州",
+      "generated_at": "2026-12-14T11:39:17.765383+00:00",
+      "stats": {
+        "videos_scanned": 3,
+        "videos_kept": 1,
+        "comments_scanned": 3,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_121003",
+      "file": "2026-12-14_121003.json",
+      "industry": "美容院（皮肤管理）",
+      "keywords": [
+        "美容院 获客",
+        "开美容院 成本 杭州",
+        "美容院 转让"
+      ],
+      "city_variant": "杭州",
+      "generated_at": "2026-12-14T12:10:03.433686+00:00",
+      "stats": {
+        "videos_scanned": 17,
+        "videos_kept": 7,
+        "comments_scanned": 1,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_124024",
+      "file": "2026-12-14_124024.json",
+      "industry": "普拉提",
+      "keywords": [
+        "普拉提 加盟",
+        "普拉提 创业 成都",
+        "普拉提馆 开业"
+      ],
+      "city_variant": "成都",
+      "generated_at": "2026-12-14T12:40:24.023657+00:00",
+      "stats": {
+        "videos_scanned": 8,
+        "videos_kept": 2,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_131103",
+      "file": "2026-12-14_131103.json",
+      "industry": "高端瑜伽",
+      "keywords": [
+        "瑜伽 加盟",
+        "高端瑜伽 创业 南京",
+        "瑜伽馆 招合伙人"
+      ],
+      "city_variant": "南京",
+      "generated_at": "2026-12-14T13:11:03.847936+00:00",
+      "stats": {
+        "videos_scanned": 16,
+        "videos_kept": 1,
+        "comments_scanned": 3,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_134128",
+      "file": "2026-12-14_134128.json",
+      "industry": "网球",
+      "keywords": [
+        "网球俱乐部 老板",
+        "网球 运营 武汉",
+        "网球俱乐部 招聘 店长"
+      ],
+      "city_variant": "武汉",
+      "generated_at": "2026-12-14T13:41:28.574972+00:00",
+      "stats": {
+        "videos_scanned": 6,
+        "videos_kept": 2,
+        "comments_scanned": 6,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_143314",
+      "file": "2026-12-14_143314.json",
+      "industry": "高尔夫",
+      "keywords": [
+        "高尔夫 投资",
+        "室内高尔夫 开店 苏州",
+        "高尔夫 装修"
+      ],
+      "city_variant": "苏州",
+      "generated_at": "2026-12-14T14:33:14.159351+00:00",
+      "stats": {
+        "videos_scanned": 7,
+        "videos_kept": 6,
+        "comments_scanned": 1,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 1,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_151911",
+      "file": "2026-12-14_151911.json",
+      "industry": "马术俱乐部",
+      "keywords": [
+        "马术 投资",
+        "马术 创业 宁波",
+        "马术俱乐部 获客难"
+      ],
+      "city_variant": "宁波",
+      "generated_at": "2026-12-14T15:19:11.101330+00:00",
+      "stats": {
+        "videos_scanned": 5,
+        "videos_kept": 3,
+        "comments_scanned": 3,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_160133",
+      "file": "2026-12-14_160133.json",
+      "industry": "少儿艺术·音乐",
+      "keywords": [
+        "少儿艺术 加盟",
+        "音乐机构 创业 厦门",
+        "少儿艺术培训 找铺"
+      ],
+      "city_variant": "厦门",
+      "generated_at": "2026-12-14T16:01:33.367022+00:00",
+      "stats": {
+        "videos_scanned": 4,
+        "videos_kept": 1,
+        "comments_scanned": 3,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-14_163159",
+      "file": "2026-12-14_163159.json",
+      "industry": "少儿 STEM·英语",
+      "keywords": [
+        "少儿英语 加盟",
+        "少儿教育 创业 长沙",
+        "少儿英语培训 转让"
+      ],
+      "city_variant": "长沙",
+      "generated_at": "2026-12-14T16:31:59.862560+00:00",
+      "stats": {
+        "videos_scanned": 2,
+        "videos_kept": 0,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_015609",
+      "file": "2026-12-15_015609.json",
+      "industry": "健身私教",
+      "keywords": [
+        "健身 创业",
+        "私教 加盟 北京",
+        "健身工作室 开业"
+      ],
+      "city_variant": "北京",
+      "generated_at": "2026-12-15T01:56:09.792112+00:00",
+      "stats": {
+        "videos_scanned": 14,
+        "videos_kept": 6,
+        "comments_scanned": 1,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_022704",
+      "file": "2026-12-15_022704.json",
+      "industry": "摄影·婚纱",
+      "keywords": [
+        "摄影 加盟",
+        "婚纱摄影 创业 上海",
+        "婚纱摄影 招合伙人"
+      ],
+      "city_variant": "上海",
+      "generated_at": "2026-12-15T02:27:04.516117+00:00",
+      "stats": {
+        "videos_scanned": 9,
+        "videos_kept": 2,
+        "comments_scanned": 4,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_025719",
+      "file": "2026-12-15_025719.json",
+      "industry": "高端宠物",
+      "keywords": [
+        "宠物 加盟",
+        "高端宠物 创业 深圳",
+        "宠物店 招聘 店长"
+      ],
+      "city_variant": "深圳",
+      "generated_at": "2026-12-15T02:57:19.534949+00:00",
+      "stats": {
+        "videos_scanned": 6,
+        "videos_kept": 4,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_051219",
+      "file": "2026-12-15_051219.json",
+      "industry": "医美（轻医美）",
+      "keywords": [
+        "医美 创业",
+        "开医美机构 成本 广州",
+        "医美 装修"
+      ],
+      "city_variant": "广州",
+      "generated_at": "2026-12-15T05:12:19.189914+00:00",
+      "stats": {
+        "videos_scanned": 4,
+        "videos_kept": 3,
+        "comments_scanned": 4,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_054232",
+      "file": "2026-12-15_054232.json",
+      "industry": "口腔（牙科）",
+      "keywords": [
+        "口腔 加盟",
+        "口腔诊所 开店 杭州",
+        "口腔诊所 获客难"
+      ],
+      "city_variant": "杭州",
+      "generated_at": "2026-12-15T05:42:32.107383+00:00",
+      "stats": {
+        "videos_scanned": 15,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_061302",
+      "file": "2026-12-15_061302.json",
+      "industry": "美容院（皮肤管理）",
+      "keywords": [
+        "美容院 运营",
+        "皮肤管理 加盟 成都",
+        "美容院 找铺"
+      ],
+      "city_variant": "成都",
+      "generated_at": "2026-12-15T06:13:02.211773+00:00",
+      "stats": {
+        "videos_scanned": 9,
+        "videos_kept": 2,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_064755",
+      "file": "2026-12-15_064755.json",
+      "industry": "普拉提",
+      "keywords": [
+        "普拉提工作室 选址",
+        "普拉提 获客 南京",
+        "普拉提馆 转让"
+      ],
+      "city_variant": "南京",
+      "generated_at": "2026-12-15T06:47:55.182697+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 8,
+        "comments_scanned": 20,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_071810",
+      "file": "2026-12-15_071810.json",
+      "industry": "高端瑜伽",
+      "keywords": [
+        "高端瑜伽 选址",
+        "瑜伽馆 获客 武汉",
+        "瑜伽馆 开业"
+      ],
+      "city_variant": "武汉",
+      "generated_at": "2026-12-15T07:18:10.359633+00:00",
+      "stats": {
+        "videos_scanned": 27,
+        "videos_kept": 2,
+        "comments_scanned": 6,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_074837",
+      "file": "2026-12-15_074837.json",
+      "industry": "网球",
+      "keywords": [
+        "网球场 投资",
+        "网球俱乐部 开店 苏州",
+        "网球俱乐部 招合伙人"
+      ],
+      "city_variant": "苏州",
+      "generated_at": "2026-12-15T07:48:37.952237+00:00",
+      "stats": {
+        "videos_scanned": 8,
+        "videos_kept": 2,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_081907",
+      "file": "2026-12-15_081907.json",
+      "industry": "高尔夫",
+      "keywords": [
+        "高尔夫 选址",
+        "高尔夫 获客 宁波",
+        "高尔夫 招聘 店长"
+      ],
+      "city_variant": "宁波",
+      "generated_at": "2026-12-15T08:19:07.720519+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 8,
+        "comments_scanned": 14,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_084945",
+      "file": "2026-12-15_084945.json",
+      "industry": "马术俱乐部",
+      "keywords": [
+        "马术 选址",
+        "马术 获客 厦门",
+        "马术俱乐部 装修"
+      ],
+      "city_variant": "厦门",
+      "generated_at": "2026-12-15T08:49:45.513203+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 8,
+        "comments_scanned": 9,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_092008",
+      "file": "2026-12-15_092008.json",
+      "industry": "少儿艺术·音乐",
+      "keywords": [
+        "少儿音乐 选址",
+        "少儿艺术 招生 长沙",
+        "少儿艺术培训 获客难"
+      ],
+      "city_variant": "长沙",
+      "generated_at": "2026-12-15T09:20:08.796130+00:00",
+      "stats": {
+        "videos_scanned": 0,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_095033",
+      "file": "2026-12-15_095033.json",
+      "industry": "少儿 STEM·英语",
+      "keywords": [
+        "少儿编程 选址",
+        "少儿英语 招生 北京",
+        "少儿英语培训 找铺"
+      ],
+      "city_variant": "北京",
+      "generated_at": "2026-12-15T09:50:33.783775+00:00",
+      "stats": {
+        "videos_scanned": 0,
+        "videos_kept": 3,
+        "comments_scanned": 3,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_102116",
+      "file": "2026-12-15_102116.json",
+      "industry": "健身私教",
+      "keywords": [
+        "健身工作室 选址",
+        "健身私教 获客 上海",
+        "健身工作室 转让"
+      ],
+      "city_variant": "上海",
+      "generated_at": "2026-12-15T10:21:16.491609+00:00",
+      "stats": {
+        "videos_scanned": 13,
+        "videos_kept": 0,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_110122",
+      "file": "2026-12-15_110122.json",
+      "industry": "摄影·婚纱",
+      "keywords": [
+        "摄影工作室 选址",
+        "婚纱摄影 获客 深圳",
+        "婚纱摄影 开业"
+      ],
+      "city_variant": "深圳",
+      "generated_at": "2026-12-15T11:01:22.258267+00:00",
+      "stats": {
+        "videos_scanned": 8,
+        "videos_kept": 3,
+        "comments_scanned": 1,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_113135",
+      "file": "2026-12-15_113135.json",
+      "industry": "高端宠物",
+      "keywords": [
+        "宠物店 选址",
+        "宠物店 获客 广州",
+        "宠物店 招合伙人"
+      ],
+      "city_variant": "广州",
+      "generated_at": "2026-12-15T11:31:35.582335+00:00",
+      "stats": {
+        "videos_scanned": 15,
+        "videos_kept": 1,
+        "comments_scanned": 3,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_120221",
+      "file": "2026-12-15_120221.json",
+      "industry": "医美（轻医美）",
+      "keywords": [
+        "轻医美 开店",
+        "医美 获客 杭州",
+        "医美 招聘 店长"
+      ],
+      "city_variant": "杭州",
+      "generated_at": "2026-12-15T12:02:21.272301+00:00",
+      "stats": {
+        "videos_scanned": 7,
+        "videos_kept": 2,
+        "comments_scanned": 6,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_123308",
+      "file": "2026-12-15_123308.json",
+      "industry": "口腔（牙科）",
+      "keywords": [
+        "口腔门诊 选址",
+        "牙科 获客 成都",
+        "口腔诊所 装修"
+      ],
+      "city_variant": "成都",
+      "generated_at": "2026-12-15T12:33:08.142059+00:00",
+      "stats": {
+        "videos_scanned": 11,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_130408",
+      "file": "2026-12-15_130408.json",
+      "industry": "美容院（皮肤管理）",
+      "keywords": [
+        "美容院 开店",
+        "皮肤管理 选址 南京",
+        "美容院 获客难"
+      ],
+      "city_variant": "南京",
+      "generated_at": "2026-12-15T13:04:08.725408+00:00",
+      "stats": {
+        "videos_scanned": 16,
+        "videos_kept": 2,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_133506",
+      "file": "2026-12-15_133506.json",
+      "industry": "普拉提",
+      "keywords": [
+        "普拉提 主理人",
+        "普拉提 运营 武汉",
+        "普拉提馆 找铺"
+      ],
+      "city_variant": "武汉",
+      "generated_at": "2026-12-15T13:35:06.065620+00:00",
+      "stats": {
+        "videos_scanned": 3,
+        "videos_kept": 5,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_140608",
+      "file": "2026-12-15_140608.json",
+      "industry": "高端瑜伽",
+      "keywords": [
+        "瑜伽馆 老板",
+        "瑜伽 运营 苏州",
+        "瑜伽馆 转让"
+      ],
+      "city_variant": "苏州",
+      "generated_at": "2026-12-15T14:06:08.187738+00:00",
+      "stats": {
+        "videos_scanned": 21,
+        "videos_kept": 4,
+        "comments_scanned": 2,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_143857",
+      "file": "2026-12-15_143857.json",
+      "industry": "网球",
+      "keywords": [
+        "网球培训 获客",
+        "开网球场 成本 宁波",
+        "网球俱乐部 开业"
+      ],
+      "city_variant": "宁波",
+      "generated_at": "2026-12-15T14:38:57.836579+00:00",
+      "stats": {
+        "videos_scanned": 4,
+        "videos_kept": 7,
+        "comments_scanned": 21,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_151032",
+      "file": "2026-12-15_151032.json",
+      "industry": "高尔夫",
+      "keywords": [
+        "高尔夫 老板",
+        "高尔夫 运营 厦门",
+        "高尔夫 招合伙人"
+      ],
+      "city_variant": "厦门",
+      "generated_at": "2026-12-15T15:10:32.966991+00:00",
+      "stats": {
+        "videos_scanned": 9,
+        "videos_kept": 8,
+        "comments_scanned": 7,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_154146",
+      "file": "2026-12-15_154146.json",
+      "industry": "马术俱乐部",
+      "keywords": [
+        "马术 老板",
+        "马术 运营 长沙",
+        "马术俱乐部 招聘 店长"
+      ],
+      "city_variant": "长沙",
+      "generated_at": "2026-12-15T15:41:46.638385+00:00",
+      "stats": {
+        "videos_scanned": 14,
+        "videos_kept": 1,
+        "comments_scanned": 3,
+        "candidates": 4,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_164120",
+      "file": "2026-12-15_164120.json",
+      "industry": "少儿艺术·音乐",
+      "keywords": [
+        "艺术机构 校长",
+        "少儿艺术 运营 北京",
+        "少儿艺术培训 装修"
+      ],
+      "city_variant": "北京",
+      "generated_at": "2026-12-15T16:41:20.827570+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 2,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-15_171233",
+      "file": "2026-12-15_171233.json",
+      "industry": "少儿 STEM·英语",
+      "keywords": [
+        "培训机构 校长",
+        "少儿STEM 运营 上海",
+        "少儿英语培训 获客难"
+      ],
+      "city_variant": "上海",
+      "generated_at": "2026-12-15T17:12:33.121251+00:00",
+      "stats": {
+        "videos_scanned": 9,
+        "videos_kept": 8,
+        "comments_scanned": 1,
+        "candidates": 7,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_033608",
+      "file": "2026-12-16_033608.json",
+      "industry": "健身私教",
+      "keywords": [
+        "私教 老板",
+        "健身工作室 运营 深圳",
+        "健身工作室 找铺"
+      ],
+      "city_variant": "深圳",
+      "generated_at": "2026-12-16T03:36:08.800914+00:00",
+      "stats": {
+        "videos_scanned": 13,
+        "videos_kept": 8,
+        "comments_scanned": 15,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_040555",
+      "file": "2026-12-16_040555.json",
+      "industry": "摄影·婚纱",
+      "keywords": [
+        "摄影 主理人",
+        "婚纱摄影 运营 广州",
+        "婚纱摄影 转让"
+      ],
+      "city_variant": "广州",
+      "generated_at": "2026-12-16T04:05:55.699849+00:00",
+      "stats": {
+        "videos_scanned": 8,
+        "videos_kept": 3,
+        "comments_scanned": 3,
+        "candidates": 2,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_043549",
+      "file": "2026-12-16_043549.json",
+      "industry": "高端宠物",
+      "keywords": [
+        "宠物店 老板",
+        "宠物店 运营 杭州",
+        "宠物店 开业"
+      ],
+      "city_variant": "杭州",
+      "generated_at": "2026-12-16T04:35:49.231691+00:00",
+      "stats": {
+        "videos_scanned": 24,
+        "videos_kept": 8,
+        "comments_scanned": 9,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_050551",
+      "file": "2026-12-16_050551.json",
+      "industry": "医美（轻医美）",
+      "keywords": [
+        "医美诊所 运营",
+        "医美 加盟 避坑 成都",
+        "医美 招合伙人"
+      ],
+      "city_variant": "成都",
+      "generated_at": "2026-12-16T05:05:51.650839+00:00",
+      "stats": {
+        "videos_scanned": 8,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_053526",
+      "file": "2026-12-16_053526.json",
+      "industry": "口腔（牙科）",
+      "keywords": [
+        "口腔诊所 运营",
+        "牙科 创业 南京",
+        "口腔诊所 招聘 店长"
+      ],
+      "city_variant": "南京",
+      "generated_at": "2026-12-16T05:35:26.925512+00:00",
+      "stats": {
+        "videos_scanned": 12,
+        "videos_kept": 2,
+        "comments_scanned": 2,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_060531",
+      "file": "2026-12-16_060531.json",
+      "industry": "美容院（皮肤管理）",
+      "keywords": [
+        "开美容院 成本",
+        "美业老板 武汉",
+        "美容院 装修"
+      ],
+      "city_variant": "武汉",
+      "generated_at": "2026-12-16T06:05:31.731804+00:00",
+      "stats": {
+        "videos_scanned": 6,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_063525",
+      "file": "2026-12-16_063525.json",
+      "industry": "普拉提",
+      "keywords": [
+        "普拉提 创业",
+        "普拉提馆 开店 苏州",
+        "普拉提馆 获客难"
+      ],
+      "city_variant": "苏州",
+      "generated_at": "2026-12-16T06:35:25.147248+00:00",
+      "stats": {
+        "videos_scanned": 8,
+        "videos_kept": 3,
+        "comments_scanned": 0,
+        "candidates": 2,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_070042",
+      "file": "2026-12-16_070042.json",
+      "industry": "高端瑜伽",
+      "keywords": [
+        "高端瑜伽 创业",
+        "瑜伽馆 开店 宁波",
+        "瑜伽馆 找铺"
+      ],
+      "city_variant": "宁波",
+      "generated_at": "2026-12-16T07:00:42.116117+00:00",
+      "stats": {
+        "videos_scanned": 7,
+        "videos_kept": 6,
+        "comments_scanned": 9,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_090038",
+      "file": "2026-12-16_090038.json",
+      "industry": "网球",
+      "keywords": [
+        "网球 运营",
+        "网球 创业 厦门",
+        "网球俱乐部 转让"
+      ],
+      "city_variant": "厦门",
+      "generated_at": "2026-12-16T09:00:38.110521+00:00",
+      "stats": {
+        "videos_scanned": 12,
+        "videos_kept": 5,
+        "comments_scanned": 0,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_110113",
+      "file": "2026-12-16_110113.json",
+      "industry": "高尔夫",
+      "keywords": [
+        "室内高尔夫 开店",
+        "高尔夫俱乐部 经营 长沙",
+        "高尔夫 开业"
+      ],
+      "city_variant": "长沙",
+      "generated_at": "2026-12-16T11:01:13.670126+00:00",
+      "stats": {
+        "videos_scanned": 12,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_130325",
+      "file": "2026-12-16_130325.json",
+      "industry": "马术俱乐部",
+      "keywords": [
+        "马术 创业",
+        "马术俱乐部 开店 北京",
+        "马术俱乐部 招合伙人"
+      ],
+      "city_variant": "北京",
+      "generated_at": "2026-12-16T13:03:25.370326+00:00",
+      "stats": {
+        "videos_scanned": 5,
+        "videos_kept": 8,
+        "comments_scanned": 6,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-16_150045",
+      "file": "2026-12-16_150045.json",
+      "industry": "少儿艺术·音乐",
+      "keywords": [
+        "音乐机构 创业",
+        "少儿艺术培训 开店 上海",
+        "少儿艺术培训 招聘 店长"
+      ],
+      "city_variant": "上海",
+      "generated_at": "2026-12-16T15:00:45.860260+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 7,
+        "comments_scanned": 3,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-17_023051",
+      "file": "2026-12-17_023051.json",
+      "industry": "少儿 STEM·英语",
+      "keywords": [
+        "少儿教育 创业",
+        "少儿英语 开店 深圳",
+        "少儿英语培训 装修"
+      ],
+      "city_variant": "深圳",
+      "generated_at": "2026-12-17T02:30:51.839716+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "username": "糕前鹿子",
+      "user_url": "https://space.bilibili.com/1787032494",
+      "role": "video_author",
+      "author_kind": "owner_creator",
+      "video_url": "https://www.bilibili.com/video/BV1AY4y1B7rC",
+      "video_title": "从零基础到开店培训，我开美容院踩过的那些坑",
+      "video_published_at": "2022-04-01",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": "gaoqianluzi",
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 5,
+        "pay_capacity": 3,
+        "urgency": 4,
+        "industry_fit": 5,
+        "reachability": 5,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "视频自述经营者身份，可能是老板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "主动留联系方式/可立即触达",
+        "freshness": "1717 天前，过时"
+      },
+      "weighted_score": 81,
+      "tier": "B",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "雅然-轻生活",
+      "user_url": "https://space.bilibili.com/3546920001735112",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1PZyfB9Eo7",
+      "video_title": "55岁，十三年瑜伽馆女馆主的开店仪式，能量满满",
+      "video_published_at": "2025-11-02",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高端瑜伽",
+      "keyword": "瑜伽馆 开店",
+      "scores": {
+        "decision_power": 5,
+        "pay_capacity": 3,
+        "urgency": 4,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "标题自述为十三年瑜伽馆女馆主，可拍板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "明确属于「高端瑜伽」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "406 天前，过时"
+      },
+      "weighted_score": 77,
+      "tier": "B",
+      "first_seen_run": "2026-12-13_200020",
+      "last_seen_run": "2026-12-13_200020",
+      "seen_runs": 1
+    },
+    {
+      "username": "为啥你的眼里饱含泪水",
+      "user_url": "https://space.bilibili.com/444800363",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1Sv411G77Y",
+      "video_title": "医美 创业开医美机构需要多少钱？",
+      "video_published_at": "2021-05-30",
+      "comment": "你好，我这也一直再合计做医美开店的事情，如果方便的话，可以加我微信嘛，一起多交流一下，394258746，这是我的号，谢谢。",
+      "comment_published_at": "2021-06-02",
+      "comment_likes": 1,
+      "contact_hint": "394258746",
+      "industry": "医美（轻医美）",
+      "keyword": "医美诊所 运营",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 3,
+        "urgency": 4,
+        "industry_fit": 5,
+        "reachability": 5,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "明确正在筹备开店，属决策人",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "主动留联系方式/可立即触达",
+        "freshness": "2020 天前，过时"
+      },
+      "weighted_score": 75,
+      "tier": "B",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "徐老瞎",
+      "user_url": "https://space.bilibili.com/290491822",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1M84y1w7Yc",
+      "video_title": "从业近30年的摄影“老炮儿”，运营厦门唯一一家百年老洋房摄影工作室",
+      "video_published_at": "2023-03-26",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "摄影·婚纱",
+      "keyword": "婚纱摄影 运营",
+      "scores": {
+        "decision_power": 5,
+        "pay_capacity": 4,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "标题自述运营厦门唯一百年老洋房摄影工作室，老板本人",
+        "pay_capacity": "百年老洋房工作室，高端场景",
+        "urgency": "在经营，有持续获客需求",
+        "industry_fit": "明确属于摄影工作室",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2023 年，偏旧"
+      },
+      "weighted_score": 75,
+      "tier": "B",
+      "first_seen_run": "2026-12-14_075030",
+      "last_seen_run": "2026-12-14_075030",
+      "seen_runs": 1
+    },
+    {
+      "username": "明洋马术",
+      "user_url": "https://space.bilibili.com/291106796",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1LGU5BHEuW",
+      "video_title": "00后开马术俱乐部当老板的一天",
+      "video_published_at": "2025-11-21",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "开马术俱乐部 成本",
+      "scores": {
+        "decision_power": 5,
+        "pay_capacity": 4,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "标题自述 00 后开马术俱乐部当老板，可拍板",
+        "pay_capacity": "马术属高客单赛道",
+        "urgency": "已在经营，需要持续获客",
+        "industry_fit": "明确属于马术俱乐部",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2025-11，偏旧"
+      },
+      "weighted_score": 75,
+      "tier": "B",
+      "first_seen_run": "2026-12-14_015113",
+      "last_seen_run": "2026-12-14_015113",
+      "seen_runs": 1
+    },
+    {
+      "username": "晓亮的思考",
+      "user_url": "https://space.bilibili.com/17350798",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1V7411R7Hd",
+      "video_title": "90后小伙的创业小店，给准备开教培机构的你完整总结经验",
+      "video_published_at": "2020-03-19",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "开少儿培训机构 成本",
+      "scores": {
+        "decision_power": 5,
+        "pay_capacity": 3,
+        "urgency": 3,
+        "industry_fit": 4,
+        "reachability": 5,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "简介自述“我自己的儿童美术培训机构”，老板本人",
+        "pay_capacity": "单店，3年半经营",
+        "urgency": "在经营，持续需要生源",
+        "industry_fit": "儿童美术机构，属少儿艺术邻近赛道",
+        "reachability": "简介写明“可以私我”",
+        "freshness": "2020 年，过时"
+      },
+      "weighted_score": 74,
+      "tier": "B",
+      "first_seen_run": "2026-12-14_071101",
+      "last_seen_run": "2026-12-14_071101",
+      "seen_runs": 1
+    },
+    {
+      "username": "食物练",
+      "user_url": "https://space.bilibili.com/431199579",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1H4411j7bC",
+      "video_title": "自己的健身工作室终于选址落定，我实现理想的第一步！",
+      "video_published_at": "2019-05-20",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "健身私教",
+      "keyword": "健身工作室 选址",
+      "scores": {
+        "decision_power": 5,
+        "pay_capacity": 3,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "自述自己的健身工作室已选址落定，属老板",
+        "pay_capacity": "私教工作室常规体量",
+        "urgency": "刚完成选址，后续有获客需求",
+        "industry_fit": "明确属于健身私教",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2019 年，过时"
+      },
+      "weighted_score": 72,
+      "tier": "B",
+      "first_seen_run": "2026-12-14_025040",
+      "last_seen_run": "2026-12-14_025040",
+      "seen_runs": 1
+    },
+    {
+      "username": "宠物店老娄",
+      "user_url": "https://space.bilibili.com/270141277",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1Nh411A7Jk",
+      "video_title": "&lt;0-1开宠物店分享&gt;-06宠物店开业前准备-《收银管理系统》",
+      "video_published_at": "2023-06-30",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高端宠物",
+      "keyword": "高端宠物店 开店",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 3,
+        "urgency": 4,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "账号名与《0-1开宠物店分享》系列暗示本人在开宠物店",
+        "pay_capacity": "普通宠物店体量",
+        "urgency": "正在经历开店流程，有选址/获客需求",
+        "industry_fit": "明确属于高端宠物赛道",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2023 年，偏旧"
+      },
+      "weighted_score": 71,
+      "tier": "B",
+      "first_seen_run": "2026-12-14_032530",
+      "last_seen_run": "2026-12-14_032530",
+      "seen_runs": 1
+    },
+    {
+      "username": "顺意创业日记",
+      "user_url": "https://space.bilibili.com/487636896",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1rnk6zuEC9",
+      "video_title": "投资人、高尔夫球会所，我的创业日记",
+      "video_published_at": "2026-12-03",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高尔夫",
+      "keyword": "高尔夫 投资",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 4,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "标题自述“投资人、高尔夫球会所，我的创业日记”，疑似经营者但未明确",
+        "pay_capacity": "高尔夫会所属高投入",
+        "urgency": "在经营/投资阶段，有获客与选址需求",
+        "industry_fit": "明确属于高尔夫",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2026-12-03，近期"
+      },
+      "weighted_score": 69,
+      "tier": "B",
+      "first_seen_run": "2026-12-14_143314",
+      "last_seen_run": "2026-12-14_143314",
+      "seen_runs": 1
+    },
+    {
+      "username": "爱运动的龚老师",
+      "user_url": "https://space.bilibili.com/76623430",
+      "role": "video_author",
+      "author_kind": "owner_creator",
+      "video_url": "https://www.bilibili.com/video/BV1uV411K74N",
+      "video_title": "武汉90后从上市总监裸辞，创办音乐培训机构当校长，后悔了吗？#创业 #武汉学音乐 #武汉学唱歌 #武汉学吉他",
+      "video_published_at": "2023-07-17",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿艺术·音乐",
+      "keyword": "音乐机构 创业",
+      "scores": {
+        "decision_power": 5,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "视频自述经营者身份，可能是老板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「少儿艺术·音乐」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1246 天前，过时"
+      },
+      "weighted_score": 67,
+      "tier": "B",
+      "first_seen_run": "2026-12-14_020129",
+      "last_seen_run": "2026-12-14_020129",
+      "seen_runs": 1
+    },
+    {
+      "username": "软软别长大",
+      "user_url": "https://space.bilibili.com/8303940",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1mL411J7r1",
+      "video_title": "「摄影创业」如何只花5000块开一家摄影工作室",
+      "video_published_at": "2021-07-28",
+      "comment": "最近正有开工作室的想法，这些建议很宝贵，谢谢艹老师",
+      "comment_published_at": "2021-07-28",
+      "comment_likes": 90,
+      "contact_hint": null,
+      "industry": "摄影·婚纱",
+      "keyword": "摄影工作室 选址",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 3,
+        "urgency": 4,
+        "industry_fit": 4,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "评论自述最近正有开工作室的想法",
+        "pay_capacity": "个人工作室，预算未明",
+        "urgency": "明确表达开店意向",
+        "industry_fit": "摄影工作室，含婚纱邻近",
+        "reachability": "仅公开评论，需主动回复",
+        "freshness": "2021 年，过时"
+      },
+      "weighted_score": 67,
+      "tier": "B",
+      "first_seen_run": "2026-12-14_030037",
+      "last_seen_run": "2026-12-14_030037",
+      "seen_runs": 1
+    },
+    {
+      "username": "松鼠魔方小杨老师",
+      "user_url": "https://space.bilibili.com/696634682",
+      "role": "video_author",
+      "author_kind": "owner_creator",
+      "video_url": "https://www.bilibili.com/video/BV1yUtZeYEo8",
+      "video_title": "00年魔方培训机构老板工作日常分享",
+      "video_published_at": "2024-09-20",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "儿童培训机构 老板",
+      "scores": {
+        "decision_power": 5,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 4,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "标题自述培训机构老板，可拍板",
+        "pay_capacity": "少儿培训常规客单，无规模信息",
+        "urgency": "已在经营，需要持续招生获客",
+        "industry_fit": "魔方培训属少儿 STEM 邻近赛道",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2024-09，偏旧"
+      },
+      "weighted_score": 65,
+      "tier": "B",
+      "first_seen_run": "2026-12-14_022847",
+      "last_seen_run": "2026-12-14_022847",
+      "seen_runs": 1
+    },
+    {
+      "username": "JayniDu",
+      "user_url": "https://space.bilibili.com/1903073441",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1HCCBzzEXD",
+      "video_title": "武清杨村黑马健身私教工作室是老板也是教练。练后必然拍结算视频",
+      "video_published_at": "2026-12-09",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "健身私教",
+      "keyword": "私教 老板",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "店铺账号标题自述「是老板也是教练」，非第一人称，按裸角色词 3 分",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「健身私教」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "7 天内，信号新鲜"
+      },
+      "weighted_score": 63,
+      "tier": "C",
+      "first_seen_run": "2026-12-16_033608",
+      "last_seen_run": "2026-12-16_033608",
+      "seen_runs": 1
+    },
+    {
+      "username": "暨彩化妆品-海伦",
+      "user_url": "https://space.bilibili.com/3707023560542739",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1YLykzMEez",
+      "video_title": "对面对接门店从容果断，私下也偏爱小美好，美业女老板的反差，你也是这样嘛？#美业#化妆品#女性#老板#创业",
+      "video_published_at": "2026-11-25",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美业老板",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "18 天内，信号新鲜"
+      },
+      "weighted_score": 63,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "广州萱语变装摄影",
+      "user_url": "https://space.bilibili.com/3493291005839360",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1wuy5zzEht",
+      "video_title": "【广州变装摄影工作室 - 主理人访谈】萱娘：一份喜欢，变成十来年的日常，未来还会有新的故事发生",
+      "video_published_at": "2026-11-22",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "摄影·婚纱",
+      "keyword": "摄影 主理人",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 4,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "工作室官方账号，可代表工作室决策；非第一人称自述，按裸角色词 3 分",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "变装/写真摄影，与婚纱摄影邻近",
+        "reachability": "UP 主可站内私信",
+        "freshness": "24 天内，信号新鲜"
+      },
+      "weighted_score": 61,
+      "tier": "C",
+      "first_seen_run": "2026-12-16_040555",
+      "last_seen_run": "2026-12-16_040555",
+      "seen_runs": 1
+    },
+    {
+      "username": "昱苏姐姐",
+      "user_url": "https://space.bilibili.com/1607341821",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1wUao6UEtC",
+      "video_title": "做健身瑜伽的同行，你们敢不敢国庆节出门玩几天？我有点不敢，怕客户万一来找不到我…#瑜伽馆 #健身#国庆#假期",
+      "video_published_at": "2026-09-30",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高端瑜伽",
+      "keyword": "瑜伽馆 找铺",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "自述「做健身瑜伽的同行…怕客户万一来找不到我」，明确有客户但未说明是否馆主，按 3 分",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「高端瑜伽」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "77 天前"
+      },
+      "weighted_score": 61,
+      "tier": "C",
+      "first_seen_run": "2026-12-16_070042",
+      "last_seen_run": "2026-12-16_070042",
+      "seen_runs": 1
+    },
+    {
+      "username": "潘军医圈漫谈",
+      "user_url": "https://space.bilibili.com/3461582164068401",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1Ss4y1s76e",
+      "video_title": "口腔医生创业四年营收近千万，他说：除了没赚到钱其他都挺好",
+      "video_published_at": "2023-01-29",
+      "comment": "这条视频可能会打破大家的一些看法，比如：啊？不是口腔医生开个门诊自己都能年入百万吗？哈？口腔不是真的很赚钱吗？等等，值得指出的是，视频中的年收千万指的是公司的营业额，不是个人的收入过千万。由于这期视频是十月份拍的，还没有现在和大家交流后的想法，所以我后面还会到各个门店去拍一些素材，再和大家交流我的想法。以下是本期视频讲到的话题：\n如何拥有勇气从公立医院出来\n离开公立医院情怀实现几何\n情怀讲述：降低看牙门槛，让预防真正落地\n拥有一口好牙意味着什么\n为什么老百姓对口腔健康重视不够\n如何评价自己的创业之路\n创业是否改变医疗初心\n关于牙医创业的看法\n当医生和创业的差异",
+      "comment_published_at": "2023-01-29",
+      "comment_likes": 72,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "口腔诊所 开店",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 4,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "讨论经营话题，决策权不确定",
+        "pay_capacity": "多店/投资规模信号",
+        "urgency": "关注经营与成本，需求存在但未到签约时点",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1414 天前，过时"
+      },
+      "weighted_score": 61,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193633",
+      "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "耳东-每丽-创始人-0962",
+      "user_url": "https://space.bilibili.com/3707050110486949",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1ANaw68E6z",
+      "video_title": "耽误老板10秒钟。每丽-玻璃盒子-透明医美#医美#医美避坑#医美人#医美微整 #成都医美#透明医美",
+      "video_published_at": "2026-09-24",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美 加盟 避坑 成都",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "账号名自述「每丽-创始人」，但同时是品牌营销号（标题全 hashtag 引流、播放 119），按裸角色词 3 分；若实为设备/加盟供应商应降 D",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "83 天前"
+      },
+      "weighted_score": 61,
+      "tier": "C",
+      "first_seen_run": "2026-12-16_050551",
+      "last_seen_run": "2026-12-16_050551",
+      "seen_runs": 1
+    },
+    {
+      "username": "在花店闻花香的画笔",
+      "user_url": "https://space.bilibili.com/522644424",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1rW1bzEEUE",
+      "video_title": "枫稳婚纱摄影主理人",
+      "video_published_at": "2026-11-27",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "摄影·婚纱",
+      "keyword": "摄影 主理人",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「摄影·婚纱」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "19 天内，信号新鲜"
+      },
+      "weighted_score": 60,
+      "tier": "C",
+      "first_seen_run": "2026-12-16_040555",
+      "last_seen_run": "2026-12-16_040555",
+      "seen_runs": 1
+    },
+    {
+      "username": "悦普拉提",
+      "user_url": "https://space.bilibili.com/474673469",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1Qc411g77E",
+      "video_title": "普拉提馆经营管理",
+      "video_published_at": "2023-06-02",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "普拉提",
+      "keyword": "普拉提馆 开店",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "关注经营与成本，需求存在但未到签约时点",
+        "industry_fit": "明确属于「普拉提」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1290 天前，过时"
+      },
+      "weighted_score": 60,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_195029",
+      "last_seen_run": "2026-12-13_195029",
+      "seen_runs": 1
+    },
+    {
+      "username": "曾熙雅",
+      "user_url": "https://space.bilibili.com/667417140",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1C3411S7En",
+      "video_title": "普拉提工作室拓客最低成本和提高业绩的方法",
+      "video_published_at": "2023-01-07",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "普拉提",
+      "keyword": "普拉提 获客",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "关注经营与成本，需求存在但未到签约时点",
+        "industry_fit": "明确属于「普拉提」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1436 天前，过时"
+      },
+      "weighted_score": 60,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_195029",
+      "last_seen_run": "2026-12-13_195029",
+      "seen_runs": 1
+    },
+    {
+      "username": "ND-1942-8-L",
+      "user_url": "https://space.bilibili.com/3493088454511346",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1Hx4y1f7vX",
+      "video_title": "三个关键词！揭秘网球俱乐部运营的秘密",
+      "video_published_at": "2024-02-05",
+      "comment": "我不信。\n老师，靠老板挖。\nnpc，不现实，一个微信号多个人用，这人答应了另一个人没看见，白搭。要不就全年无休呗？看员工乐不乐意。\n不要挣钱，那就被地租压死。\n三个月的俱乐部算个屁，有种开三十年。\n上海博宽，玩羽的，今年第二十年了，牛不牛？硬不硬？没有跑路哦？一兆韦德十年出头就跑路了哦？虽然他们和yypy交易挺多的。\n还有那句筛选会员？真的日子太好过了，你知道上海有多少场子吗？筛选？好像一直是打球的筛场地哦？订不到么不打，打不爽了换地儿，谁筛谁，谁是爸爸，搞搞清爽。\n我倒是挺期待你说的俱乐部有多牛逼的。。。所谓大型比赛是什么fast4还是什么有鹰眼带裁判的。不要跟我说是什么36块钱报名费一球定胜负的那种？那种属于营销活动。",
+      "comment_published_at": "2024-03-01",
+      "comment_likes": 2,
+      "contact_hint": null,
+      "industry": "网球",
+      "keyword": "网球俱乐部 开店",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 5,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "提及经营者身份，但非本人自述",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "主动留联系方式/可立即触达",
+        "freshness": "1018 天前，过时"
+      },
+      "weighted_score": 58,
+      "tier": "C",
+      "first_seen_run": "2026-12-14_011110",
+      "last_seen_run": "2026-12-14_011110",
+      "seen_runs": 1
+    },
+    {
+      "username": "潘军医圈漫谈",
+      "user_url": "https://space.bilibili.com/3461582164068401",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1Ss4y1s76e",
+      "video_title": "口腔医生创业四年营收近千万，他说：除了没赚到钱其他都挺好",
+      "video_published_at": "2023-01-29",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "口腔诊所 开店",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "多店/投资规模信号",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1414 天前，过时"
+      },
+      "weighted_score": 58,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193633",
+      "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "甜崽逆袭记",
+      "user_url": "https://space.bilibili.com/3706935954115086",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1NcWZ6wEcF",
+      "video_title": "【全】我跟了京州最 bking 的男人三年。他滑雪，我扛长焦相机极限跟拍。高空俯冲，抓他的炫技转体马术，我骑另一匹马撒花瓣。确保镜头里，花瓣纷飞，他飞跃栏杆",
+      "video_published_at": "2026-11-13",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "马术 老板",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「马术俱乐部」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "32 天前"
+      },
+      "weighted_score": 58,
+      "tier": "C",
+      "first_seen_run": "2026-12-15_154146",
+      "last_seen_run": "2026-12-15_154146",
+      "seen_runs": 1
+    },
+    {
+      "username": "鼎植爱牙圈",
+      "user_url": "https://space.bilibili.com/630778043",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1aV411W7Ay",
+      "video_title": "“60岁前一定做一家上市公司！”黎强总55岁辞职，卸任拜博口腔集团执行总裁，加盟鼎植口腔，重新出发，开启第二次创业新征程！",
+      "video_published_at": "2021-07-09",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "口腔 加盟",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "多店/投资规模信号",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1983 天前，过时"
+      },
+      "weighted_score": 58,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193633",
+      "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "日本牙医黄安祺",
+      "user_url": "https://space.bilibili.com/16923417",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1m4qgBNEiV",
+      "video_title": "东京银座牙科老板聊聊一个理想主义者的创业故事",
+      "video_published_at": "2025-12-17",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "牙科 创业",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 2
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "361 天前，偏旧"
+      },
+      "weighted_score": 57,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193633",
+      "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "立风羽毛球赵老师",
+      "user_url": "https://space.bilibili.com/332761273",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1f81QzkEZW",
+      "video_title": "一线网球教练年入50W，要不要开球馆创业",
+      "video_published_at": "2026-12-04",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "网球",
+      "keyword": "网球 创业",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "10 天内，信号新鲜"
+      },
+      "weighted_score": 57,
+      "tier": "C",
+      "first_seen_run": "2026-12-14_011110",
+      "last_seen_run": "2026-12-14_011110",
+      "seen_runs": 1
+    },
+    {
+      "username": "索南美朵Nina",
+      "user_url": "https://space.bilibili.com/240727214",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1Sv411G77Y",
+      "video_title": "医美 创业开医美机构需要多少钱？",
+      "video_published_at": "2021-05-30",
+      "comment": "能回一下信息吗，想跟您请教",
+      "comment_published_at": "2024-11-11",
+      "comment_likes": 1,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美诊所 运营",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 4,
+        "industry_fit": 3,
+        "reachability": 4,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "表达开店/经营意向，仍在了解阶段",
+        "industry_fit": "行业归属不明确",
+        "reachability": "主动求联系，接受沟通",
+        "freshness": "762 天前，过时"
+      },
+      "weighted_score": 57,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "lajiljc",
+      "user_url": "https://space.bilibili.com/478377725",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1Sv411G77Y",
+      "video_title": "医美 创业开医美机构需要多少钱？",
+      "video_published_at": "2021-05-30",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美诊所 运营",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2023 天前，过时"
+      },
+      "weighted_score": 55,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "vv微微很清醒",
+      "user_url": "https://space.bilibili.com/3537107551258695",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1FV411L75B",
+      "video_title": "2023要不要投资瑜伽普拉提馆？",
+      "video_published_at": "2023-07-24",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "普拉提",
+      "keyword": "普拉提馆 开店",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「普拉提」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1238 天前，过时"
+      },
+      "weighted_score": 55,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_195029",
+      "last_seen_run": "2026-12-13_195029",
+      "seen_runs": 1
+    },
+    {
+      "username": "史熹创业",
+      "user_url": "https://space.bilibili.com/1149914368",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1UDTyzrEyj",
+      "video_title": "牙科福利！一年 300 搞定门店预约小程序。史熹小程序开发，史熹创业，商业模式，商业思维，认知。",
+      "video_published_at": "2025-06-07",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "牙科 创业",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "554 天前，过时"
+      },
+      "weighted_score": 55,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193633",
+      "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "星光左岸",
+      "user_url": "https://space.bilibili.com/49168872",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1ZQtQeTEw5",
+      "video_title": "【医美避坑】：过度整容的代价！",
+      "video_published_at": "2024-09-19",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美 加盟 避坑",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "815 天前，过时"
+      },
+      "weighted_score": 55,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "是你的苏老师",
+      "user_url": "https://space.bilibili.com/1619372434",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV14Fpg6YEYX",
+      "video_title": "90后教培机构校长，早上通勤Vlog，行业十年，交流感想感悟！",
+      "video_published_at": "2026-10-10",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "培训机构 校长",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「少儿 STEM·英语」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "66 天前"
+      },
+      "weighted_score": 55,
+      "tier": "C",
+      "first_seen_run": "2026-12-15_171233",
+      "last_seen_run": "2026-12-15_171233",
+      "seen_runs": 1
+    },
+    {
+      "username": "暴美大圆子",
+      "user_url": "https://space.bilibili.com/3493104145402384",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1Ws4y167x6",
+      "video_title": "医美行业创业8年，我崩溃了3年！",
+      "video_published_at": "2023-07-05",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美 创业",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1257 天前，过时"
+      },
+      "weighted_score": 55,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "益发人说美业",
+      "user_url": "https://space.bilibili.com/558092830",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1Xf4y117rQ",
+      "video_title": "美容院拓客的4个具体方法，可以增加客户到店率，第4个方法很有用",
+      "video_published_at": "2020-05-28",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2390 天前，过时"
+      },
+      "weighted_score": 55,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "立新维思董思成",
+      "user_url": "https://space.bilibili.com/433244662",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1J4411T7cB",
+      "video_title": "美容院拓客",
+      "video_published_at": "2019-06-08",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "普通创作者，决策权待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2745 天前，过时"
+      },
+      "weighted_score": 55,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "Gulit7",
+      "user_url": "https://space.bilibili.com/251035993",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1Ss4y1s76e",
+      "video_title": "口腔医生创业四年营收近千万，他说：除了没赚到钱其他都挺好",
+      "video_published_at": "2023-01-29",
+      "comment": "开始一般是把公立医院的病人引流到自己的诊所，现在温州附属口腔还有人这么干，牙科这东西是赚钱温州牙科私人诊所开满洗牙9.9[笑哭]",
+      "comment_published_at": "2023-02-01",
+      "comment_likes": 34,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "口腔诊所 开店",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "关注经营与成本，需求存在但未到签约时点",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1411 天前，过时"
+      },
+      "weighted_score": 52,
+      "tier": "C",
+      "first_seen_run": "2026-12-13_193633",
+      "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "门哥-精英情感",
+      "user_url": "https://space.bilibili.com/3546380406622956",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1wDWq6TE3u",
+      "video_title": "42岁高尔夫球俱乐部老板包总",
+      "video_published_at": "2026-11-13",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高尔夫",
+      "keyword": "高尔夫俱乐部 经营 长沙",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "账号「门哥-精英情感」为情感类内容号，第三人称讲「42岁高尔夫俱乐部老板包总」，本人不在该账号",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无开店/选址/缺客信号",
+        "industry_fit": "明确属于「高尔夫」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "33 天前"
+      },
+      "weighted_score": 52,
+      "tier": "C",
+      "first_seen_run": "2026-12-16_110113",
+      "last_seen_run": "2026-12-16_110113",
+      "seen_runs": 1
+    },
+    {
+      "username": "虞戏枝",
+      "user_url": "https://space.bilibili.com/22962150",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1NcWZ6wEcF",
+      "video_title": "【全】我跟了京州最 bking 的男人三年。他滑雪，我扛长焦相机极限跟拍。高空俯冲，抓他的炫技转体马术，我骑另一匹马撒花瓣。确保镜头里，花瓣纷飞，他飞跃栏杆",
+      "video_published_at": "2026-11-13",
+      "comment": "女主真的好有精力啊，一天两份工，还得是男主给的多[笑哭]",
+      "comment_published_at": "2026-11-15",
+      "comment_likes": 161,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "马术 老板",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "30 天内，信号新鲜"
+      },
+      "weighted_score": 51,
+      "tier": "C",
+      "first_seen_run": "2026-12-15_154146",
+      "last_seen_run": "2026-12-15_154146",
+      "seen_runs": 1
+    },
+    {
+      "username": "Itsechochen",
+      "user_url": "https://space.bilibili.com/290284693",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1RZr5BNEPW",
+      "video_title": "Vlog过年前变美日记|清理毛孔|医美小白do脸如何避坑",
+      "video_published_at": "2026-01-13",
+      "comment": "https://b23.tv/cm-cmt-1-1Sy2K 左侧链接➕管家，9.9 元得199 元劵包 +三包棉柔巾，福利炸裂即将售罄，先到先得拼手速！超多超值医美项目，一站式满足变美需求！",
+      "comment_published_at": "2026-01-13",
+      "comment_likes": 8,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美 加盟 避坑",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 2,
+        "freshness": 2
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "334 天前，偏旧"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "Linsay讲普拉提",
+      "user_url": "https://space.bilibili.com/474083648",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1xSJD66EBA",
+      "video_title": "普拉提创业5年，我到底都花在了哪儿❓做一件事很简单，做成一件事不容易转眼角，已经转行5年了在普拉提这个赛道上有很多人挤进来也有很多人退出，听听我的初心吧",
+      "video_published_at": "2026-10-16",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "普拉提",
+      "keyword": "普拉提 创业",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "账号名「讲普拉提」为知识/教练内容号，标题是创业成本复盘，非明确自述老板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「普拉提」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "61 天前"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "first_seen_run": "2026-12-16_063525",
+      "last_seen_run": "2026-12-16_063525",
+      "seen_runs": 1
+    },
+    {
+      "username": "凌霄百科",
+      "user_url": "https://space.bilibili.com/49312754",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1u6sV6SETp",
+      "video_title": "牙科诊所经营管理表",
+      "video_published_at": "2026-11-14",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "口腔诊所 运营",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "「凌霄百科」为知识/模板类内容号，卖牙科经营管理表，属服务商，非诊所老板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无开店/选址/缺客信号，「经营管理表」是卖货标题不是需求",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "32 天前"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "first_seen_run": "2026-12-16_053526",
+      "last_seen_run": "2026-12-16_053526",
+      "seen_runs": 1
+    },
+    {
+      "username": "糖糖的日常",
+      "user_url": "https://space.bilibili.com/1914527355",
+      "role": "video_author",
+      "author_kind": "owner_creator",
+      "video_url": "https://www.bilibili.com/video/BV17Y41167uN",
+      "video_title": "我见过最深的套路，就是销售的套路！全城连锁的高端瑜伽馆没有很好的经营理念，用着没有笑脸的店长和顾问，如何长久？",
+      "video_published_at": "2023-03-05",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高端瑜伽",
+      "keyword": "高端瑜伽 选址",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "消费者/员工吐槽连锁馆，非决策者",
+        "pay_capacity": "高端连锁是吐槽对象，不代表本人预算",
+        "urgency": "无自身开店/获客动作",
+        "industry_fit": "明确属于高端瑜伽",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2023 年，过时"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_200020",
+      "last_seen_run": "2026-12-13_200020",
+      "seen_runs": 1
+    },
+    {
+      "username": "网球财神发",
+      "user_url": "https://space.bilibili.com/3691004028783405",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1frpw6aE7y",
+      "video_title": "网球馆加咖啡，营收直接翻倍？成本清单全公开！",
+      "video_published_at": "2026-10-06",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "网球",
+      "keyword": "网球 运营",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "账号「网球财神发」+「成本清单全公开」话术，典型内容/引流号（无描述、播放 242、赞 2），非自述馆主",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无开店/选址/缺客信号，「成本清单」是内容卖点",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "71 天前"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "first_seen_run": "2026-12-16_090038",
+      "last_seen_run": "2026-12-16_090038",
+      "seen_runs": 1
+    },
+    {
+      "username": "羽初狂岚",
+      "user_url": "https://space.bilibili.com/414851539",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1NcWZ6wEcF",
+      "video_title": "【全】我跟了京州最 bking 的男人三年。他滑雪，我扛长焦相机极限跟拍。高空俯冲，抓他的炫技转体马术，我骑另一匹马撒花瓣。确保镜头里，花瓣纷飞，他飞跃栏杆",
+      "video_published_at": "2026-11-13",
+      "comment": "省流：《为了爱情我变成了bking》",
+      "comment_published_at": "2026-11-13",
+      "comment_likes": 110,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "马术 老板",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "32 天前"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "first_seen_run": "2026-12-15_154146",
+      "last_seen_run": "2026-12-15_154146",
+      "seen_runs": 1
+    },
+    {
+      "username": "青山银鞍金骏眉",
+      "user_url": "https://space.bilibili.com/3546374473779629",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1NcWZ6wEcF",
+      "video_title": "【全】我跟了京州最 bking 的男人三年。他滑雪，我扛长焦相机极限跟拍。高空俯冲，抓他的炫技转体马术，我骑另一匹马撒花瓣。确保镜头里，花瓣纷飞，他飞跃栏杆",
+      "video_published_at": "2026-11-13",
+      "comment": "小甜文，还挺有意思的，不得不说女主和男主都是高精力人群了，一天两份工我看着的要没气了",
+      "comment_published_at": "2026-11-13",
+      "comment_likes": 151,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "马术 老板",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "32 天前"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "first_seen_run": "2026-12-15_154146",
+      "last_seen_run": "2026-12-15_154146",
+      "seen_runs": 1
+    },
+    {
+      "username": "Richaaaard",
+      "user_url": "https://space.bilibili.com/227513445",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1MJCCzhEpP",
+      "video_title": "少儿英语启蒙 Restaurant - Basic",
+      "video_published_at": "2026-12-13",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "少儿英语 开店 深圳",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "个人英语老师发的启蒙教学内容（BV1MJCCzhEpP：无描述、播放 59、赞 0），非培训机构老板",
+        "pay_capacity": "个人号，无机构规模信息",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「少儿 STEM·英语」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "4 天内，信号新鲜"
+      },
+      "weighted_score": 48,
+      "tier": "D",
+      "first_seen_run": "2026-12-17_023051",
+      "last_seen_run": "2026-12-17_023051",
+      "seen_runs": 1
+    },
+    {
+      "username": "修仙骑士",
+      "user_url": "https://space.bilibili.com/268160214",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV18W4y1x7rh",
+      "video_title": "口腔医生回乡创业，投资52W开口腔门诊，一个月引流220 多人",
+      "video_published_at": "2022-11-17",
+      "comment": "引流容易，有好技艺难。运营再好知识手艺不到位还是白搭。",
+      "comment_published_at": "2022-12-12",
+      "comment_likes": 5,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "口腔诊所 开店",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 3,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "关注经营与成本，需求存在但未到签约时点",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1462 天前，过时"
+      },
+      "weighted_score": 48,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193633",
+      "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "账号已注销",
+      "user_url": "https://space.bilibili.com/258570204",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1AY4y1B7rC",
+      "video_title": "从零基础到开店培训，我开美容院踩过的那些坑",
+      "video_published_at": "2022-04-01",
+      "comment": "你这个太旧了，我提供一种更轻资产赚钱思路，上门美容，把过程拍成抖音获客，最开始可以先免费给朋友做。",
+      "comment_published_at": "2022-04-02",
+      "comment_likes": 8,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 3,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "关注经营与成本，需求存在但未到签约时点",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1716 天前，过时"
+      },
+      "weighted_score": 48,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "AI视频小助理",
+      "user_url": "https://space.bilibili.com/1141159409",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1Ws4y167x6",
+      "video_title": "医美行业创业8年，我崩溃了3年！",
+      "video_published_at": "2023-07-05",
+      "comment": "本视频讲述了一位资深的医美从业者分享了他的创业心路历程，包括医美行业的发展现状、客户基础的重要性以及广告法的限制等。此外，他还介绍了一种名为喜事美且副作用低、效果好的头痛药，并分享了与粉丝互动的快乐。--以上内容由模型基于视频内容生成，仅供参考",
+      "comment_published_at": "2023-07-06",
+      "comment_likes": 4,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美 创业",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1256 天前，过时"
+      },
+      "weighted_score": 47,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "吉川日语_明日叶留学",
+      "user_url": "https://space.bilibili.com/678762115",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1i4p26DEH3",
+      "video_title": "无锡吉川日语培训机构孙校长前往参加日商俱乐部产业交流会！与日语爱好者们亲切交流！",
+      "video_published_at": "2026-10-14",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "培训机构 校长",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 4,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「少儿 STEM·英语」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "62 天前"
+      },
+      "weighted_score": 47,
+      "tier": "D",
+      "first_seen_run": "2026-12-15_171233",
+      "last_seen_run": "2026-12-15_171233",
+      "seen_runs": 1
+    },
+    {
+      "username": "-柚子园-",
+      "user_url": "https://space.bilibili.com/2060603568",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1Hx4y1f7vX",
+      "video_title": "三个关键词！揭秘网球俱乐部运营的秘密",
+      "video_published_at": "2024-02-05",
+      "comment": "我们这片地都是为了收学员课费 一些教练组织起来的“俱乐部”",
+      "comment_published_at": "2024-02-08",
+      "comment_likes": 6,
+      "contact_hint": null,
+      "industry": "网球",
+      "keyword": "网球俱乐部 开店",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1040 天前，过时"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-14_011110",
+      "last_seen_run": "2026-12-14_011110",
+      "seen_runs": 1
+    },
+    {
+      "username": "Itsechochen",
+      "user_url": "https://space.bilibili.com/290284693",
+      "role": "video_author",
+      "author_kind": "content_marketer",
+      "video_url": "https://www.bilibili.com/video/BV1RZr5BNEPW",
+      "video_title": "Vlog过年前变美日记|清理毛孔|医美小白do脸如何避坑",
+      "video_published_at": "2026-01-13",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美 加盟 避坑",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 2
+      },
+      "reasons": {
+        "decision_power": "教学内容/营销号，多为服务方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "334 天前，偏旧"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "健身piupiu",
+      "user_url": "https://space.bilibili.com/267090770",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1rSrTB4Eyk",
+      "video_title": "「场馆选址踩中这3个坑，开业当天就离倒闭不远｜健身房/瑜伽馆/普拉提通用」",
+      "video_published_at": "2026-01-09",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高端瑜伽",
+      "keyword": "瑜伽馆 开店",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 2
+      },
+      "reasons": {
+        "decision_power": "以顾问口吻讲选址，疑似服务方",
+        "pay_capacity": "无本人门店规模",
+        "urgency": "内容是选题，非自身需求",
+        "industry_fit": "明确属于瑜伽/健身场馆",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2026-01，偏旧"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_200020",
+      "last_seen_run": "2026-12-13_200020",
+      "seen_runs": 1
+    },
+    {
+      "username": "头马官拍马术摄影",
+      "user_url": "https://space.bilibili.com/3546904484907749",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV17j1CznEms",
+      "video_title": "中国体育彩票杯济南市青少年马术锦标赛来自济南天天向上马术俱乐部100cm冠军佟恩颉搭档马匹凯恩",
+      "video_published_at": "2026-12-02",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "马术俱乐部 招合伙人",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "赛事摄影服务商（拍济南青少年马术锦标赛），非俱乐部老板",
+        "pay_capacity": "摄影服务商本人规模未知，按中性",
+        "urgency": "无开店/选址/缺客信号",
+        "industry_fit": "明确属于「马术俱乐部」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "14 天内，信号新鲜"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-16_130325",
+      "last_seen_run": "2026-12-16_130325",
+      "seen_runs": 1
+    },
+    {
+      "username": "宁姐-全国1对1校区顾问",
+      "user_url": "https://space.bilibili.com/1254058203",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1KD1LzWEZi",
+      "video_title": "教培校长一定要量才而用员工。#教培机构#校长#培训机构#宁姐校区经营顾问",
+      "video_published_at": "2026-11-29",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "培训机构 校长",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「少儿 STEM·英语」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "16 天内，信号新鲜"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-15_171233",
+      "last_seen_run": "2026-12-15_171233",
+      "seen_runs": 1
+    },
+    {
+      "username": "闪耀童星少儿春晚",
+      "user_url": "https://space.bilibili.com/3546611865094616",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1Zc1vztEJA",
+      "video_title": "#贵阳电视艺术节#闪耀童星#马年春晚 梦舞凤飞艺术培训中心《春花秋月》#贵州少儿春晚",
+      "video_published_at": "2026-12-01",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿艺术·音乐",
+      "keyword": "少儿艺术培训 开店 上海",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「少儿艺术·音乐」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "15 天内，信号新鲜"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-16_150045",
+      "last_seen_run": "2026-12-16_150045",
+      "seen_runs": 1
+    },
+    {
+      "username": "陳大發是陈小花",
+      "user_url": "https://space.bilibili.com/10133962",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1RZr5BNEPW",
+      "video_title": "Vlog过年前变美日记|清理毛孔|医美小白do脸如何避坑",
+      "video_published_at": "2026-01-13",
+      "comment": "敏感肌本来都停了美美项目 无意点进up的视频又疯狂心动想做美美项目了",
+      "comment_published_at": "2026-01-23",
+      "comment_likes": 10,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美 加盟 避坑",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 2
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "324 天前，偏旧"
+      },
+      "weighted_score": 45,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "多論多談",
+      "user_url": "https://space.bilibili.com/3546572249893426",
+      "role": "video_author",
+      "author_kind": "content_marketer",
+      "video_url": "https://www.bilibili.com/video/BV1RAEazLERF",
+      "video_title": "加拿大最大普拉提馆揭秘行业内幕 | 开店需要多少钱？教练天花板收入多少？创业最大的坑居然是这个",
+      "video_published_at": "2025-05-16",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "普拉提",
+      "keyword": "普拉提馆 开店",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "教学内容/营销号，多为服务方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「普拉提」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "576 天前，过时"
+      },
+      "weighted_score": 44,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_195029",
+      "last_seen_run": "2026-12-13_195029",
+      "seen_runs": 1
+    },
+    {
+      "username": "宁姐心理成长笔记",
+      "user_url": "https://space.bilibili.com/3546929763977424",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1R4HL6xEwE",
+      "video_title": "教培校长要学会识人，#教培机构#校长#培训机构#宁姐校区经营顾问",
+      "video_published_at": "2026-10-04",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "培训机构 校长",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「少儿 STEM·英语」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "72 天前"
+      },
+      "weighted_score": 44,
+      "tier": "D",
+      "first_seen_run": "2026-12-15_171233",
+      "last_seen_run": "2026-12-15_171233",
+      "seen_runs": 1
+    },
+    {
+      "username": "心动科技专注力家长号",
+      "user_url": "https://space.bilibili.com/1051943309",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1Poxv6GEeF",
+      "video_title": "11年教培女校长关于续费#心动科技 #培训机构#教培机构 #教培人#教培女校长",
+      "video_published_at": "2026-10-30",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "培训机构 校长",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「少儿 STEM·英语」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "46 天前"
+      },
+      "weighted_score": 44,
+      "tier": "D",
+      "first_seen_run": "2026-12-15_171233",
+      "last_seen_run": "2026-12-15_171233",
+      "seen_runs": 1
+    },
+    {
+      "username": "快程教育",
+      "user_url": "https://space.bilibili.com/1030233827",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1Eisd6pE7K",
+      "video_title": "民办校长资格证怎么考？民办校长证怎么考？民办校长证培训机构？民办校长证有用吗？",
+      "video_published_at": "2026-10-29",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "培训机构 校长",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「少儿 STEM·英语」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "47 天前"
+      },
+      "weighted_score": 44,
+      "tier": "D",
+      "first_seen_run": "2026-12-15_171233",
+      "last_seen_run": "2026-12-15_171233",
+      "seen_runs": 1
+    },
+    {
+      "username": "木山克尔普拉提",
+      "user_url": "https://space.bilibili.com/3546717236496975",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV13oaq6rEeK",
+      "video_title": "韩国MOTIONCARE又一套普拉提工作室全套落地！从选型方案、供货到安装售后，一站式对接完毕不用东奔西跑。自研环保器械 + 整馆配置，开馆创业就省心省力。",
+      "video_published_at": "2026-09-28",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "普拉提",
+      "keyword": "普拉提 创业",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「普拉提」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "79 天前"
+      },
+      "weighted_score": 44,
+      "tier": "D",
+      "first_seen_run": "2026-12-16_063525",
+      "last_seen_run": "2026-12-16_063525",
+      "seen_runs": 1
+    },
+    {
+      "username": "沧海key",
+      "user_url": "https://space.bilibili.com/279271698",
+      "role": "video_author",
+      "author_kind": "content_marketer",
+      "video_url": "https://www.bilibili.com/video/BV1MA411w7Dn",
+      "video_title": "如何开办一家口腔诊所",
+      "video_published_at": "2021-09-07",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "口腔诊所 开店",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "教学内容/营销号，多为服务方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1923 天前，过时"
+      },
+      "weighted_score": 44,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193633",
+      "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "白氏课程",
+      "user_url": "https://space.bilibili.com/3707021297715828",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1s5eu6WEFX",
+      "video_title": "《瑜伽馆盈利模式3.0》课程（内部观看）",
+      "video_published_at": "2026-09-17",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高端瑜伽",
+      "keyword": "瑜伽馆 获客",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「高端瑜伽」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "87 天前"
+      },
+      "weighted_score": 44,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_200020",
+      "last_seen_run": "2026-12-13_200020",
+      "seen_runs": 1
+    },
+    {
+      "username": "舒提瑜伽预售",
+      "user_url": "https://space.bilibili.com/1184273314",
+      "role": "video_author",
+      "author_kind": "content_marketer",
+      "video_url": "https://www.bilibili.com/video/BV1xf4y1p7p3",
+      "video_title": "瑜伽馆开店流程是什么？",
+      "video_published_at": "2021-04-26",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高端瑜伽",
+      "keyword": "瑜伽馆 开店",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "教学内容/营销号，多为服务方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「高端瑜伽」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2057 天前，过时"
+      },
+      "weighted_score": 44,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_200020",
+      "last_seen_run": "2026-12-13_200020",
+      "seen_runs": 1
+    },
+    {
+      "username": "课堂街高高老师聊卖课",
+      "user_url": "https://space.bilibili.com/391435964",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1STnm6vEPU",
+      "video_title": "培训结业证明怎么高效归档？这个功能教培校长一定要看",
+      "video_published_at": "2026-10-22",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "培训机构 校长",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「少儿 STEM·英语」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "54 天前"
+      },
+      "weighted_score": 44,
+      "tier": "D",
+      "first_seen_run": "2026-12-15_171233",
+      "last_seen_run": "2026-12-15_171233",
+      "seen_runs": 1
+    },
+    {
+      "username": "Fb一手供应",
+      "user_url": "https://space.bilibili.com/251942766",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1BX4y1g7Bm",
+      "video_title": "抖音运营，短视频文案，抖音策划案，门店引流，美容院抖音策划案",
+      "video_published_at": "2021-04-10",
+      "comment": "Facebook无货源跨境电商，无学费\nFacebook在2010年5月份有的商店，在疫情之后，彻底火了起来，目前国内玩家很少，客户量载体非常大，货物供不应求，平均每单纯利润500+，单人平均一天能出5-15单\n平台优势，不需要花钱做广告，上架就有客户，平台不抽手续费，不需要营业执照，也可以卖货\nfacebook使用者遍布全球，目前主要做东南亚国家，市场还在不断开发，可持续发展，技术不断更新\n（大黑号联系）包首登，双验证，包商店\n15880858159（V同步）",
+      "comment_published_at": "2021-12-04",
+      "comment_likes": 0,
+      "contact_hint": "15880858159",
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1835 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "WristCives",
+      "user_url": "https://space.bilibili.com/1494819314",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1Ws4y167x6",
+      "video_title": "医美行业创业8年，我崩溃了3年！",
+      "video_published_at": "2023-07-05",
+      "comment": "别人总跟我说睡一觉就好了，但是头疼的时候几乎没办法睡着，有时候一晚上睡过去第二天还是头疼",
+      "comment_published_at": "2023-07-05",
+      "comment_likes": 5,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美 创业",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1257 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "operator多特",
+      "user_url": "https://space.bilibili.com/59349682",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1Ss4y1s76e",
+      "video_title": "口腔医生创业四年营收近千万，他说：除了没赚到钱其他都挺好",
+      "video_published_at": "2023-01-29",
+      "comment": "求中医 针灸[打call][打call][打call]",
+      "comment_published_at": "2023-01-29",
+      "comment_likes": 14,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "口腔诊所 开店",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1414 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193633",
+      "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "パン酱怡宝",
+      "user_url": "https://space.bilibili.com/2002439152",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1AY4y1B7rC",
+      "video_title": "从零基础到开店培训，我开美容院踩过的那些坑",
+      "video_published_at": "2022-04-01",
+      "comment": "李自然大年三十来找前妻 魔音 你俩那么要跟李自然结婚李自然不承认  都有录音喔 真没味呢",
+      "comment_published_at": "2023-01-24",
+      "comment_likes": 6,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1419 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "一个敲钟的和尚",
+      "user_url": "https://space.bilibili.com/41098772",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1kM4y1c7dC",
+      "video_title": "开皮肤管理门店/美容院/工作室应该考虑哪些问题？如何才能成功运营好一家门店？",
+      "video_published_at": "2021-12-17",
+      "comment": "请问有联系方式么，谢谢",
+      "comment_published_at": "2022-03-08",
+      "comment_likes": 0,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1741 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "可乐君er",
+      "user_url": "https://space.bilibili.com/25342656",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1ZQtQeTEw5",
+      "video_title": "【医美避坑】：过度整容的代价！",
+      "video_published_at": "2024-09-19",
+      "comment": "没有杨紫吗？",
+      "comment_published_at": "2024-09-20",
+      "comment_likes": 198,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美 加盟 避坑",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "814 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "张璟瀚",
+      "user_url": "https://space.bilibili.com/11290318",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1kM4y1c7dC",
+      "video_title": "开皮肤管理门店/美容院/工作室应该考虑哪些问题？如何才能成功运营好一家门店？",
+      "video_published_at": "2021-12-17",
+      "comment": "合作",
+      "comment_published_at": "2023-10-03",
+      "comment_likes": 0,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似招商/招生服务方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1167 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "持心Andrew",
+      "user_url": "https://space.bilibili.com/565638757",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1AY4y1B7rC",
+      "video_title": "从零基础到开店培训，我开美容院踩过的那些坑",
+      "video_published_at": "2022-04-01",
+      "comment": "不错！我们行业的视频来了。[喜欢]",
+      "comment_published_at": "2022-04-01",
+      "comment_likes": 9,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1717 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "耶侓德光",
+      "user_url": "https://space.bilibili.com/398510073",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV18W4y1x7rh",
+      "video_title": "口腔医生回乡创业，投资52W开口腔门诊，一个月引流220 多人",
+      "video_published_at": "2022-11-17",
+      "comment": "当别人给你描述饼有多大的时候，前面就肯定是个坑",
+      "comment_published_at": "2022-11-21",
+      "comment_likes": 54,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "口腔诊所 开店",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1483 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193633",
+      "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "苝邺乆宄",
+      "user_url": "https://space.bilibili.com/652320665",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1SvpsevEsG",
+      "video_title": "小红书运营|医美赛道如何运营小红书账号？KOS？违规封号？其实很简单",
+      "video_published_at": "2024-09-10",
+      "comment": "怎么样才能从矩阵获得客流。",
+      "comment_published_at": "2024-09-18",
+      "comment_likes": 1,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美诊所 运营",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "816 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "要钱又要命",
+      "user_url": "https://space.bilibili.com/422586304",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1ZQtQeTEw5",
+      "video_title": "【医美避坑】：过度整容的代价！",
+      "video_published_at": "2024-09-19",
+      "comment": "看到尚雯婕现在这张脸就想起西游记后传里的无天～[洛天依_滑稽]",
+      "comment_published_at": "2024-09-21",
+      "comment_likes": 324,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美 加盟 避坑",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "813 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "货系",
+      "user_url": "https://space.bilibili.com/1712346507",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1gq4y157iZ",
+      "video_title": "美容院拓客引流方案！低成本线上获客技巧",
+      "video_published_at": "2021-10-12",
+      "comment": "按摩店怎么拓客？",
+      "comment_published_at": "2023-08-14",
+      "comment_likes": 1,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1217 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "隆旗体育",
+      "user_url": "https://space.bilibili.com/668954234",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1rEL26rEtz",
+      "video_title": "网球场馆值得投资吗？网球场经营是一个好生意吗？网球培训网球俱乐部",
+      "video_published_at": "2026-05-20",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "网球",
+      "keyword": "网球场 投资",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 4,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 2
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "208 天前，偏旧"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-14_011110",
+      "last_seen_run": "2026-12-14_011110",
+      "seen_runs": 1
+    },
+    {
+      "username": "风清朗月-",
+      "user_url": "https://space.bilibili.com/201682997",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV1ZQtQeTEw5",
+      "video_title": "【医美避坑】：过度整容的代价！",
+      "video_published_at": "2024-09-19",
+      "comment": "聂远植发过，我和他在一个医院种植的，医院的人给我看过他的植发视频，只能看不能录制，还有天龙八部里的那个虚竹香港的，[笑哭]",
+      "comment_published_at": "2024-09-24",
+      "comment_likes": 132,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美 加盟 避坑",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "810 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "食吾大鳥",
+      "user_url": "https://space.bilibili.com/12621089",
+      "role": "commenter",
+      "author_kind": "commenter",
+      "video_url": "https://www.bilibili.com/video/BV18W4y1x7rh",
+      "video_title": "口腔医生回乡创业，投资52W开口腔门诊，一个月引流220 多人",
+      "video_published_at": "2022-11-17",
+      "comment": "卧槽，王刚师傅",
+      "comment_published_at": "2022-11-19",
+      "comment_likes": 8,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "口腔诊所 开店",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 3,
+        "reachability": 2,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "未显示决策权",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "行业归属不明确",
+        "reachability": "仅公开评论，触达需额外动作",
+        "freshness": "1485 天前，过时"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193633",
+      "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "bili学习社",
+      "user_url": "https://space.bilibili.com/3546777449925359",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1AyPPzCEnX",
+      "video_title": "【小红书运营】医美赛道如何运营小红书账号？医美行业最新运营方向！小红书运营实战教学！",
+      "video_published_at": "2026-03-04",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美诊所 运营",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 2
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "284 天前，偏旧"
+      },
+      "weighted_score": 40,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "周老师做IP孵化陪跑",
+      "user_url": "https://space.bilibili.com/3537125498686128",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1oPCmBTEgD",
+      "video_title": "普拉提馆的短视频怎么做获客？普拉提一定是短视频获取客户，直播进行转化！短视频做不起来根本原因是方法不对？普拉提直播做不起来的真正原因？为什么短视频没咨询？",
+      "video_published_at": "2025-11-15",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "普拉提",
+      "keyword": "普拉提 获客",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 4,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「普拉提」",
+        "reachability": "主动求联系，接受沟通",
+        "freshness": "393 天前，过时"
+      },
+      "weighted_score": 40,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_195029",
+      "last_seen_run": "2026-12-13_195029",
+      "seen_runs": 1
+    },
+    {
+      "username": "丝路赞学院",
+      "user_url": "https://space.bilibili.com/40013429",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1JU4y1u7LF",
+      "video_title": "医美行业抖音运营技巧：合规运营照样可以让视频爆红",
+      "video_published_at": "2021-11-20",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美诊所 运营",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1849 天前，过时"
+      },
+      "weighted_score": 38,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "丝路赞学院",
+      "user_url": "https://space.bilibili.com/40013429",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1U94y1y77v",
+      "video_title": "瑜伽普拉提行业如何利用腾讯附近推广告进行精准获客？",
+      "video_published_at": "2022-06-23",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "普拉提",
+      "keyword": "普拉提 获客",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「普拉提」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1634 天前，过时"
+      },
+      "weighted_score": 38,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_195029",
+      "last_seen_run": "2026-12-13_195029",
+      "seen_runs": 1
+    },
+    {
+      "username": "口腔运营",
+      "user_url": "https://space.bilibili.com/3461579729275081",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV18W4y1x7rh",
+      "video_title": "口腔医生回乡创业，投资52W开口腔门诊，一个月引流220 多人",
+      "video_published_at": "2022-11-17",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "口腔诊所 开店",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1487 天前，过时"
+      },
+      "weighted_score": 38,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193633",
+      "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "大咖猿计划全栈运营",
+      "user_url": "https://space.bilibili.com/1545935549",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1SvpsevEsG",
+      "video_title": "小红书运营|医美赛道如何运营小红书账号？KOS？违规封号？其实很简单",
+      "video_published_at": "2024-09-10",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美诊所 运营",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "824 天前，过时"
+      },
+      "weighted_score": 38,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "智慧场馆系统-汤姆哥",
+      "user_url": "https://space.bilibili.com/3546585101241248",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1kjYxzVEjg",
+      "video_title": "🎾95后创业网球馆，分享5条血泪避坑指南",
+      "video_published_at": "2025-08-18",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "网球",
+      "keyword": "网球俱乐部 开店",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "483 天前，过时"
+      },
+      "weighted_score": 38,
+      "tier": "D",
+      "first_seen_run": "2026-12-14_011110",
+      "last_seen_run": "2026-12-14_011110",
+      "seen_runs": 1
+    },
+    {
+      "username": "极美国际",
+      "user_url": "https://space.bilibili.com/1901013966",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1kM4y1c7dC",
+      "video_title": "开皮肤管理门店/美容院/工作室应该考虑哪些问题？如何才能成功运营好一家门店？",
+      "video_published_at": "2021-12-17",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1822 天前，过时"
+      },
+      "weighted_score": 38,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "王兆锋法师",
+      "user_url": "https://space.bilibili.com/1767175681",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1i3411Q7ge",
+      "video_title": "医美营销方案整形医院拓客100种方法诊所拓客100种方法诊所开业活动方案宣传如何推广自己的诊所轻医美项目拓客方案医美诊所 运营计划书",
+      "video_published_at": "2022-12-24",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "医美诊所 运营",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1450 天前，过时"
+      },
+      "weighted_score": 38,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193628",
+      "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "瑜人瑜己yogi",
+      "user_url": "https://space.bilibili.com/471769634",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV12U411Z7xx",
+      "video_title": "一次讲透！来学习一流瑜伽馆经管秘籍，优秀瑜伽馆普拉提馆的运营策略",
+      "video_published_at": "2024-05-24",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "普拉提",
+      "keyword": "普拉提馆 开店",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「普拉提」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "933 天前，过时"
+      },
+      "weighted_score": 38,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_195029",
+      "last_seen_run": "2026-12-13_195029",
+      "seen_runs": 1
+    },
+    {
+      "username": "腾德科技",
+      "user_url": "https://space.bilibili.com/578079379",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1gq4y157iZ",
+      "video_title": "美容院拓客引流方案！低成本线上获客技巧",
+      "video_published_at": "2021-10-12",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1888 天前，过时"
+      },
+      "weighted_score": 38,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "话茬儿",
+      "user_url": "https://space.bilibili.com/598974226",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1BX4y1g7Bm",
+      "video_title": "抖音运营，短视频文案，抖音策划案，门店引流，美容院抖音策划案",
+      "video_published_at": "2021-04-10",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2073 天前，过时"
+      },
+      "weighted_score": 38,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "账号已注销",
+      "user_url": "https://space.bilibili.com/1326991936",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1Rm4y1Y74p",
+      "video_title": "美业总裁课第九节：抖音运营",
+      "video_published_at": "2023-06-18",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 运营",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1274 天前，过时"
+      },
+      "weighted_score": 38,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_193822",
+      "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "酱冷茶杯",
+      "user_url": "https://space.bilibili.com/390788566",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1Ut411s7Sj",
+      "video_title": "《瑜伽馆开店100招》第1期：社区瑜伽馆选址3种盈利模式",
+      "video_published_at": "2019-01-09",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "高端瑜伽",
+      "keyword": "瑜伽馆 开店",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 1
+      },
+      "reasons": {
+        "decision_power": "《开店100招》课程号，服务方",
+        "pay_capacity": "无本人门店信息",
+        "urgency": "内容为课程选题",
+        "industry_fit": "明确属于瑜伽馆",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2019 年，过时"
+      },
+      "weighted_score": 38,
+      "tier": "D",
+      "first_seen_run": "2026-12-13_200020",
+      "last_seen_run": "2026-12-13_200020",
+      "seen_runs": 1
+    }
+  ]
+}

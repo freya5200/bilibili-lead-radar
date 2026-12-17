@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T15:01:27.238087+00:00",
+  "generated_at": "2026-12-17T02:32:02.403890+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 74,
-    "candidates": 95,
+    "runs": 75,
+    "candidates": 96,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 27,
-    "tier_d": 56
+    "tier_d": 57
   },
   "by_industry": {
     "医美（轻医美）": 19,
     "美容院（皮肤管理）": 15,
     "口腔（牙科）": 13,
-    "少儿 STEM·英语": 9,
+    "少儿 STEM·英语": 10,
     "普拉提": 9,
     "高端瑜伽": 7,
     "马术俱乐部": 6,
@@ -29,7 +29,7 @@
   "by_tier": {
     "B": 12,
     "C": 27,
-    "D": 56
+    "D": 57
   },
   "runs": [
     {
@@ -1567,6 +1567,27 @@
         "videos_scanned": 1,
         "videos_kept": 7,
         "comments_scanned": 3,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-17_023051",
+      "file": "2026-12-17_023051.json",
+      "industry": "少儿 STEM·英语",
+      "keywords": [
+        "少儿教育 创业",
+        "少儿英语 开店 深圳",
+        "少儿英语培训 装修"
+      ],
+      "city_variant": "深圳",
+      "generated_at": "2026-12-17T02:30:51.839716+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 1,
+        "comments_scanned": 0,
         "candidates": 1,
         "tier_a": 0,
         "tier_b": 0,
@@ -3229,6 +3250,42 @@
       "tier": "D",
       "first_seen_run": "2026-12-15_154146",
       "last_seen_run": "2026-12-15_154146",
+      "seen_runs": 1
+    },
+    {
+      "username": "Richaaaard",
+      "user_url": "https://space.bilibili.com/227513445",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1MJCCzhEpP",
+      "video_title": "少儿英语启蒙 Restaurant - Basic",
+      "video_published_at": "2026-12-13",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "少儿英语 开店 深圳",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "个人英语老师发的启蒙教学内容（BV1MJCCzhEpP：无描述、播放 59、赞 0），非培训机构老板",
+        "pay_capacity": "个人号，无机构规模信息",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「少儿 STEM·英语」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "4 天内，信号新鲜"
+      },
+      "weighted_score": 48,
+      "tier": "D",
+      "first_seen_run": "2026-12-17_023051",
+      "last_seen_run": "2026-12-17_023051",
       "seen_runs": 1
     },
     {

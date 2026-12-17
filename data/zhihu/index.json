@@ -570,7 +570,38 @@
         "tier_c": 0,
         "tier_d": 8
       }
+    },
+    {
+      "run_id": "20261217_130222",
+      "file": "20261217/20261217_130222.json",
+      "generated_at": "2026-12-17T13:02:22+08:00",
+      "industries": [
+        {
+          "code": "05",
+          "name": "高端瑜伽",
+          "tier": "256"
+        },
+        {
+          "code": "06",
+          "name": "网球",
+          "tier": "220"
+        },
+        {
+          "code": "11",
+          "name": "健身私教",
+          "tier": "256"
+        }
+      ],
+      "totals": {
+        "queries": 54,
+        "items_scanned": 540,
+        "candidates": 4,
+        "tier_a": 0,
+        "tier_b": 0,
+        "tier_c": 0,
+        "tier_d": 4
+      }
     }
   ],
-  "updated_at": "2026-12-17T11:02:56+08:00"
+  "updated_at": "2026-12-17T13:02:22+08:00"
 }

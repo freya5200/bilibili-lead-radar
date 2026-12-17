@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T07:01:48.745366+00:00",
+  "generated_at": "2026-12-17T09:08:14.134970+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 78,
-    "candidates": 97,
+    "runs": 79,
+    "candidates": 100,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 27,
-    "tier_d": 58
+    "tier_d": 61
   },
   "by_industry": {
-    "医美（轻医美）": 19,
+    "医美（轻医美）": 22,
     "美容院（皮肤管理）": 15,
     "口腔（牙科）": 13,
     "少儿 STEM·英语": 10,
@@ -29,7 +29,7 @@
   "by_tier": {
     "B": 12,
     "C": 27,
-    "D": 58
+    "D": 61
   },
   "runs": [
     {
@@ -1652,6 +1652,27 @@
         "videos_kept": 2,
         "comments_scanned": 6,
         "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-17_090709",
+      "file": "2026-12-17_090709.json",
+      "industry": "医美（轻医美）",
+      "keywords": [
+        "开医美机构 成本",
+        "医美机构 选址 南京",
+        "医美 开业"
+      ],
+      "city_variant": "南京",
+      "generated_at": "2026-12-17T09:07:09.785629+00:00",
+      "stats": {
+        "videos_scanned": 18,
+        "videos_kept": 3,
+        "comments_scanned": 1,
+        "candidates": 3,
         "tier_a": 0,
         "tier_b": 0,
         "duplicates_removed": 0
@@ -3673,6 +3694,114 @@
       "tier": "D",
       "first_seen_run": "2026-12-15_171233",
       "last_seen_run": "2026-12-15_171233",
+      "seen_runs": 1
+    },
+    {
+      "username": "小科聊诊所-科创医政",
+      "user_url": "https://space.bilibili.com/3707026670619386",
+      "role": "video_author",
+      "author_kind": "content_marketer",
+      "video_url": "https://www.bilibili.com/video/BV1aayUzDEFC",
+      "video_title": "医美机构主诊备案避坑指南！",
+      "video_published_at": "2026-11-26",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "开医美机构 成本",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "医政合规咨询内容号（主诊备案避坑），服务商",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "21 天内，信号新鲜"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-17_090709",
+      "last_seen_run": "2026-12-17_090709",
+      "seen_runs": 1
+    },
+    {
+      "username": "查拉图斯特拉_蛇",
+      "user_url": "https://space.bilibili.com/342496789",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1isxM6EEm3",
+      "video_title": "开YC比开机构赚钱｜普通人没钱别做医美｜什么类型的男生能拿大结果",
+      "video_published_at": "2026-10-27",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "开医美机构 成本",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "商业/自媒体分析号（讲“开YC比开机构赚钱”），非机构老板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "关注经营与成本，需求存在但未到签约时点",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "51 天前"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-17_090709",
+      "last_seen_run": "2026-12-17_090709",
+      "seen_runs": 1
+    },
+    {
+      "username": "花哥课堂",
+      "user_url": "https://space.bilibili.com/392005161",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1wgsp6wEZ1",
+      "video_title": "医美机构不开KOS，单一个专业号流量瓶颈很难突破",
+      "video_published_at": "2026-11-15",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "医美（轻医美）",
+      "keyword": "开医美机构 成本",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "医美营销课程号（讲 KOS/专业号流量），代运营服务商",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "关注经营与成本，需求存在但未到签约时点",
+        "industry_fit": "明确属于「医美（轻医美）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "32 天前"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-17_090709",
+      "last_seen_run": "2026-12-17_090709",
       "seen_runs": 1
     },
     {

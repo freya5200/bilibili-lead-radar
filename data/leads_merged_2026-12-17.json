@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T03:01:28.234224+00:00",
+  "generated_at": "2026-12-17T05:01:08.869329+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 76,
+    "runs": 77,
     "candidates": 97,
     "tier_a": 0,
     "tier_b": 12,
@@ -1610,6 +1610,27 @@
         "videos_kept": 2,
         "comments_scanned": 0,
         "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-17_050039",
+      "file": "2026-12-17_050039.json",
+      "industry": "摄影·婚纱",
+      "keywords": [
+        "婚纱摄影 创业",
+        "婚纱摄影 开店 杭州",
+        "婚纱摄影 找铺"
+      ],
+      "city_variant": "杭州",
+      "generated_at": "2026-12-17T05:00:39.551818+00:00",
+      "stats": {
+        "videos_scanned": 9,
+        "videos_kept": 0,
+        "comments_scanned": 0,
+        "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,
         "duplicates_removed": 0

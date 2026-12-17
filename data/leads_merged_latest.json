@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T11:05:14.361316+00:00",
+  "generated_at": "2026-12-17T13:02:21.364846+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 80,
-    "candidates": 100,
+    "runs": 81,
+    "candidates": 101,
     "tier_a": 0,
     "tier_b": 12,
-    "tier_c": 27,
+    "tier_c": 28,
     "tier_d": 61
   },
   "by_industry": {
     "医美（轻医美）": 22,
-    "美容院（皮肤管理）": 15,
+    "美容院（皮肤管理）": 16,
     "口腔（牙科）": 13,
     "少儿 STEM·英语": 10,
     "普拉提": 9,
@@ -28,7 +28,7 @@
   },
   "by_tier": {
     "B": 12,
-    "C": 27,
+    "C": 28,
     "D": 61
   },
   "runs": [
@@ -1698,6 +1698,27 @@
         "tier_b": 0,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-17_130045",
+      "file": "2026-12-17_130045.json",
+      "industry": "美容院（皮肤管理）",
+      "keywords": [
+        "皮肤管理 加盟",
+        "美业 创业 苏州",
+        "美容院 招聘 店长"
+      ],
+      "city_variant": "苏州",
+      "generated_at": "2026-12-17T13:00:45.031814+00:00",
+      "stats": {
+        "videos_scanned": 2,
+        "videos_kept": 4,
+        "comments_scanned": 6,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -3103,6 +3124,42 @@
       "tier": "C",
       "first_seen_run": "2026-12-15_154146",
       "last_seen_run": "2026-12-15_154146",
+      "seen_runs": 1
+    },
+    {
+      "username": "本色大王老师",
+      "user_url": "https://space.bilibili.com/1937159476",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1iByozUEtj",
+      "video_title": "15年美业人咨询：店越开越小，收入越来越少，过去的赚钱方式失效，新美业的机会在哪里？",
+      "video_published_at": "2026-11-24",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美业 创业 苏州",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 4,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "「15年美业人咨询」= 美业咨询师/服务商，非美容院老板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "「新美业机会在哪」是咨询卖点，不是开店/缺客需求",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "主动求联系，接受沟通",
+        "freshness": "23 天内，信号新鲜"
+      },
+      "weighted_score": 50,
+      "tier": "C",
+      "first_seen_run": "2026-12-17_130045",
+      "last_seen_run": "2026-12-17_130045",
       "seen_runs": 1
     },
     {

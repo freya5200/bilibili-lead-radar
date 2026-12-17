@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T02:32:02.403890+00:00",
+  "generated_at": "2026-12-17T03:01:28.234224+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 75,
-    "candidates": 96,
+    "runs": 76,
+    "candidates": 97,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 27,
-    "tier_d": 57
+    "tier_d": 58
   },
   "by_industry": {
     "医美（轻医美）": 19,
@@ -21,7 +21,7 @@
     "马术俱乐部": 6,
     "网球": 6,
     "摄影·婚纱": 4,
-    "健身私教": 2,
+    "健身私教": 3,
     "高尔夫": 2,
     "少儿艺术·音乐": 2,
     "高端宠物": 1
@@ -29,7 +29,7 @@
   "by_tier": {
     "B": 12,
     "C": 27,
-    "D": 57
+    "D": 58
   },
   "runs": [
     {
@@ -1587,6 +1587,27 @@
       "stats": {
         "videos_scanned": 1,
         "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-17_030043",
+      "file": "2026-12-17_030043.json",
+      "industry": "健身私教",
+      "keywords": [
+        "私教 加盟",
+        "私教工作室 开店 广州",
+        "健身工作室 获客难"
+      ],
+      "city_variant": "广州",
+      "generated_at": "2026-12-17T03:00:43.025704+00:00",
+      "stats": {
+        "videos_scanned": 4,
+        "videos_kept": 2,
         "comments_scanned": 0,
         "candidates": 1,
         "tier_a": 0,
@@ -4546,6 +4567,42 @@
       "tier": "D",
       "first_seen_run": "2026-12-13_193633",
       "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "湖北IC消費机收银机",
+      "user_url": "https://space.bilibili.com/1492411109",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1Y2HZ6kEVR",
+      "video_title": "#游泳馆次卡管理方法 #游泳馆消费系统上门安装 #武汉健身房消费系统 #京玖元智创华腾 晓码客消费机 健身房次卡管理系统是专为健身工作室、连锁健身房、体能训练馆",
+      "video_published_at": "2026-10-07",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "健身私教",
+      "keyword": "健身工作室 获客难",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "收银机/消费系统供应商（标题全是 #消费系统上门安装 #健身次卡管理），非工作室老板",
+        "pay_capacity": "设备商本身规模未知，按低",
+        "urgency": "无开店/选址/缺客信号，卖系统不是需求",
+        "industry_fit": "标题命中健身工作室/连锁健身房，但主体是设备商",
+        "reachability": "UP 主可站内私信",
+        "freshness": "71 天前"
+      },
+      "weighted_score": 41,
+      "tier": "D",
+      "first_seen_run": "2026-12-17_030043",
+      "last_seen_run": "2026-12-17_030043",
       "seen_runs": 1
     },
     {

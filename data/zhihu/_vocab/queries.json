@@ -1,6 +1,6 @@
 {
   "version": "v21",
-  "updated_at": "2026-12-18T17:12:14+08:00",
+  "updated_at": "2026-12-18T20:01:42+08:00",
   "queries": [
     {
       "q": "我开了轻医美诊所 选址",
@@ -9,7 +9,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -21,7 +21,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -33,7 +33,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -45,7 +45,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -57,7 +57,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -68,10 +68,10 @@
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0.0,
-      "calls": 1,
-      "hits": 0,
-      "new_unique": 0,
+      "roi": 0.5,
+      "calls": 2,
+      "hits": 1,
+      "new_unique": 1,
       "retired_at": null
     },
     {
@@ -80,8 +80,8 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 2.0,
-      "calls": 1,
+      "roi": 1.0,
+      "calls": 2,
       "hits": 2,
       "new_unique": 2,
       "retired_at": null
@@ -93,7 +93,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -105,7 +105,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -117,7 +117,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -128,8 +128,8 @@
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -152,8 +152,8 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -188,8 +188,8 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -200,8 +200,8 @@
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 3.0,
-      "calls": 1,
+      "roi": 1.5,
+      "calls": 2,
       "hits": 3,
       "new_unique": 3,
       "retired_at": null
@@ -225,7 +225,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -237,7 +237,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -249,7 +249,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -261,7 +261,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -273,7 +273,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -285,7 +285,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -297,7 +297,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -309,7 +309,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -321,7 +321,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -333,7 +333,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -345,7 +345,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -356,10 +356,10 @@
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0.0,
-      "calls": 1,
-      "hits": 0,
-      "new_unique": 0,
+      "roi": 0.5,
+      "calls": 2,
+      "hits": 1,
+      "new_unique": 1,
       "retired_at": null
     },
     {
@@ -369,7 +369,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -416,8 +416,8 @@
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 3.0,
-      "calls": 1,
+      "roi": 1.5,
+      "calls": 2,
       "hits": 0,
       "new_unique": 3,
       "retired_at": null
@@ -488,8 +488,8 @@
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0,
-      "calls": 0,
+      "roi": 0.0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -500,8 +500,8 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0,
-      "calls": 0,
+      "roi": 0.0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -537,7 +537,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -549,7 +549,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -561,7 +561,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -573,7 +573,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -585,7 +585,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -597,9 +597,9 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 1.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 1,
-      "new_unique": 1,
+      "new_unique": 2,
       "retired_at": null
     },
     {
@@ -609,7 +609,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -621,7 +621,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -633,7 +633,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -645,7 +645,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -656,10 +656,10 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0.0,
-      "calls": 1,
-      "hits": 0,
-      "new_unique": 0,
+      "roi": 0.5,
+      "calls": 2,
+      "hits": 1,
+      "new_unique": 1,
       "retired_at": null
     },
     {
@@ -669,7 +669,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -681,7 +681,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -693,7 +693,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -753,7 +753,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -765,7 +765,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -777,7 +777,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -789,7 +789,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -801,7 +801,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -813,9 +813,9 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 1.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
-      "new_unique": 1,
+      "new_unique": 2,
       "retired_at": null
     },
     {
@@ -825,7 +825,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -837,7 +837,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -849,7 +849,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -861,7 +861,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -873,7 +873,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -885,7 +885,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -897,7 +897,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -932,8 +932,8 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -1065,7 +1065,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1077,7 +1077,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1089,7 +1089,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1101,7 +1101,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1113,7 +1113,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1124,10 +1124,10 @@
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 0,
-      "new_unique": 0,
+      "new_unique": 1,
       "retired_at": null
     },
     {
@@ -1137,7 +1137,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1149,7 +1149,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1161,7 +1161,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1173,7 +1173,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1185,7 +1185,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1197,7 +1197,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1209,7 +1209,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1268,8 +1268,8 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -1281,7 +1281,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1293,7 +1293,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1305,7 +1305,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1317,7 +1317,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1328,10 +1328,10 @@
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0.0,
-      "calls": 1,
-      "hits": 0,
-      "new_unique": 0,
+      "roi": 0.5,
+      "calls": 2,
+      "hits": 1,
+      "new_unique": 1,
       "retired_at": null
     },
     {
@@ -1341,7 +1341,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1353,7 +1353,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1365,7 +1365,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1377,7 +1377,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1389,7 +1389,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1401,7 +1401,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1413,7 +1413,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1425,7 +1425,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1437,7 +1437,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1497,7 +1497,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1509,7 +1509,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1521,7 +1521,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1533,7 +1533,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1545,7 +1545,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1556,10 +1556,10 @@
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 0,
-      "new_unique": 0,
+      "new_unique": 1,
       "retired_at": null
     },
     {
@@ -1569,7 +1569,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1581,7 +1581,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1593,7 +1593,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1605,7 +1605,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1617,7 +1617,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1664,8 +1664,8 @@
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -1676,8 +1676,8 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -1700,8 +1700,8 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 0,
       "new_unique": 1,
       "retired_at": null
@@ -1857,7 +1857,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1869,7 +1869,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1881,7 +1881,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1893,7 +1893,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1905,7 +1905,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1917,7 +1917,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1929,7 +1929,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1940,8 +1940,8 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -1953,7 +1953,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1965,7 +1965,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1977,7 +1977,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1989,7 +1989,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2001,7 +2001,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2013,7 +2013,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2073,7 +2073,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2085,7 +2085,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2097,7 +2097,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2109,7 +2109,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2121,7 +2121,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2133,7 +2133,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2145,7 +2145,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2157,7 +2157,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2169,7 +2169,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2181,7 +2181,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2193,7 +2193,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2216,8 +2216,8 @@
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -2228,8 +2228,8 @@
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -2252,8 +2252,8 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -2289,7 +2289,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2301,7 +2301,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2313,7 +2313,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2325,7 +2325,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2337,7 +2337,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2348,10 +2348,10 @@
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 0,
-      "new_unique": 0,
+      "new_unique": 1,
       "retired_at": null
     },
     {
@@ -2361,7 +2361,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2373,7 +2373,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2385,7 +2385,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2397,7 +2397,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2409,7 +2409,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2421,7 +2421,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2433,7 +2433,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2444,8 +2444,8 @@
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 0,
       "new_unique": 1,
       "retired_at": null
@@ -2649,7 +2649,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2661,7 +2661,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2673,7 +2673,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2684,8 +2684,8 @@
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -2697,7 +2697,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2708,10 +2708,10 @@
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 0,
-      "new_unique": 0,
+      "new_unique": 1,
       "retired_at": null
     },
     {
@@ -2721,7 +2721,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2733,7 +2733,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2745,7 +2745,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2757,7 +2757,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2769,7 +2769,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2780,8 +2780,8 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -2793,7 +2793,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2805,7 +2805,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2865,7 +2865,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2877,7 +2877,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2889,7 +2889,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2901,7 +2901,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2913,7 +2913,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2924,10 +2924,10 @@
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 0,
-      "new_unique": 0,
+      "new_unique": 1,
       "retired_at": null
     },
     {
@@ -2937,7 +2937,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2949,7 +2949,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2961,7 +2961,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2973,7 +2973,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2985,7 +2985,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2997,7 +2997,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3009,7 +3009,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3021,7 +3021,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3081,7 +3081,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3093,7 +3093,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3105,7 +3105,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3117,7 +3117,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3128,8 +3128,8 @@
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -3140,10 +3140,10 @@
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0.0,
-      "calls": 1,
+      "roi": 0.5,
+      "calls": 2,
       "hits": 0,
-      "new_unique": 0,
+      "new_unique": 1,
       "retired_at": null
     },
     {
@@ -3153,7 +3153,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3165,7 +3165,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3176,10 +3176,10 @@
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
-      "roi": 0.0,
-      "calls": 1,
-      "hits": 0,
-      "new_unique": 0,
+      "roi": 0.5,
+      "calls": 2,
+      "hits": 1,
+      "new_unique": 1,
       "retired_at": null
     },
     {
@@ -3189,7 +3189,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3201,7 +3201,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3213,7 +3213,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3225,7 +3225,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3237,7 +3237,7 @@
       "source": "template",
       "enabled_at": "2026-12-16",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null

@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T03:00:24.057316+00:00",
+  "generated_at": "2026-12-18T03:02:26.945330+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 83,
-    "candidates": 102,
+    "runs": 84,
+    "candidates": 103,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 28,
-    "tier_d": 62
+    "tier_d": 63
   },
   "by_industry": {
     "医美（轻医美）": 22,
@@ -18,8 +18,8 @@
     "少儿 STEM·英语": 10,
     "普拉提": 10,
     "高端瑜伽": 7,
+    "网球": 7,
     "马术俱乐部": 6,
-    "网球": 6,
     "摄影·婚纱": 4,
     "健身私教": 3,
     "高尔夫": 2,
@@ -29,7 +29,7 @@
   "by_tier": {
     "B": 12,
     "C": 28,
-    "D": 62
+    "D": 63
   },
   "runs": [
     {
@@ -1757,6 +1757,27 @@
         "videos_kept": 0,
         "comments_scanned": 0,
         "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-18_030129",
+      "file": "2026-12-18_030129.json",
+      "industry": "网球",
+      "keywords": [
+        "网球俱乐部 开店",
+        "网球场 选址 长沙",
+        "网球俱乐部 找铺"
+      ],
+      "city_variant": "长沙",
+      "generated_at": "2026-12-18T03:01:29.251899+00:00",
+      "stats": {
+        "videos_scanned": 0,
+        "videos_kept": 4,
+        "comments_scanned": 8,
+        "candidates": 1,
         "tier_a": 0,
         "tier_b": 0,
         "duplicates_removed": 0
@@ -3922,6 +3943,42 @@
       "tier": "D",
       "first_seen_run": "2026-12-17_090709",
       "last_seen_run": "2026-12-17_090709",
+      "seen_runs": 1
+    },
+    {
+      "username": "网球财神发",
+      "user_url": "https://space.bilibili.com/3691004028783405",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1BomdztE5b",
+      "video_title": "开网球馆别再只盯着租厂房了！搭篷房是真的香",
+      "video_published_at": "2026-12-17",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "网球",
+      "keyword": "网球场 选址 长沙",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1 天内，信号新鲜"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-18_030129",
+      "last_seen_run": "2026-12-18_030129",
       "seen_runs": 1
     },
     {

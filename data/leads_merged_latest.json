@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T12:14:42.398233+00:00",
+  "generated_at": "2026-12-18T13:03:21.092609+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 87,
-    "candidates": 104,
+    "runs": 88,
+    "candidates": 106,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 28,
-    "tier_d": 64
+    "tier_d": 66
   },
   "by_industry": {
     "医美（轻医美）": 22,
     "美容院（皮肤管理）": 16,
     "口腔（牙科）": 13,
-    "少儿 STEM·英语": 10,
+    "少儿 STEM·英语": 12,
     "普拉提": 10,
     "高端瑜伽": 7,
     "马术俱乐部": 7,
@@ -29,7 +29,7 @@
   "by_tier": {
     "B": 12,
     "C": 28,
-    "D": 64
+    "D": 66
   },
   "runs": [
     {
@@ -1845,6 +1845,27 @@
         "tier_b": 0,
         "duplicates_removed": 1
       }
+    },
+    {
+      "run_id": "2026-12-18_130053",
+      "file": "2026-12-18_130053.json",
+      "industry": "少儿 STEM·英语",
+      "keywords": [
+        "少儿英语 招生",
+        "开少儿培训机构 成本 广州",
+        "少儿英语培训 招聘 店长"
+      ],
+      "city_variant": "广州",
+      "generated_at": "2026-12-18T13:00:53.444074+00:00",
+      "stats": {
+        "videos_scanned": 2,
+        "videos_kept": 8,
+        "comments_scanned": 4,
+        "candidates": 2,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -3613,6 +3634,42 @@
       "seen_runs": 1
     },
     {
+      "username": "s奋斗7386",
+      "user_url": "https://space.bilibili.com/3747593553185217",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1sSU3zEEq1",
+      "video_title": "2027 迪诺少儿英语预备级 迪诺少儿英语高效新概念预备级 迪诺英语预备级迪诺英语迪诺少儿英语启蒙 优英迪诺少儿英语预备级【少儿英语 预备级 +高效新概念1AB",
+      "video_published_at": "2026-12-16",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "少儿英语培训 招聘 店长",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "教材/课程推广号",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "招生/卖课是自身业务，不是机构获客需求",
+        "industry_fit": "明确属于「少儿 STEM·英语」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2 天内，信号新鲜"
+      },
+      "weighted_score": 48,
+      "tier": "D",
+      "first_seen_run": "2026-12-18_130053",
+      "last_seen_run": "2026-12-18_130053",
+      "seen_runs": 1
+    },
+    {
       "username": "修仙骑士",
       "user_url": "https://space.bilibili.com/268160214",
       "role": "commenter",
@@ -3646,6 +3703,42 @@
       "tier": "D",
       "first_seen_run": "2026-12-13_193633",
       "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "威威老师少儿雅思托福",
+      "user_url": "https://space.bilibili.com/358807628",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1ehU3zhE7z",
+      "video_title": "超级棒的威威老师招生啦 雅思阅读9 听力8.5口语7.5 少儿英语/KET//PET/托福/雅思",
+      "video_published_at": "2026-12-16",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "少儿 STEM·英语",
+      "keyword": "少儿英语 招生",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "个人英语老师/招生号",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "招生/卖课是自身业务，不是机构获客需求",
+        "industry_fit": "明确属于「少儿 STEM·英语」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2 天内，信号新鲜"
+      },
+      "weighted_score": 48,
+      "tier": "D",
+      "first_seen_run": "2026-12-18_130053",
+      "last_seen_run": "2026-12-18_130053",
       "seen_runs": 1
     },
     {

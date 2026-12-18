@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T15:18:39.251103+00:00",
+  "generated_at": "2026-12-18T03:00:24.057316+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 82,
+    "runs": 83,
     "candidates": 102,
     "tier_a": 0,
     "tier_b": 12,
@@ -1736,6 +1736,27 @@
         "videos_kept": 1,
         "comments_scanned": 0,
         "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-18_025950",
+      "file": "2026-12-18_025950.json",
+      "industry": "高端瑜伽",
+      "keywords": [
+        "瑜伽馆 获客",
+        "开瑜伽馆 成本 厦门",
+        "瑜伽馆 获客难"
+      ],
+      "city_variant": "厦门",
+      "generated_at": "2026-12-18T02:59:50.056725+00:00",
+      "stats": {
+        "videos_scanned": 47,
+        "videos_kept": 0,
+        "comments_scanned": 0,
+        "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,
         "duplicates_removed": 0

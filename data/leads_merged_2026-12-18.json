@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T13:03:21.092609+00:00",
+  "generated_at": "2026-12-18T15:02:37.215019+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 88,
+    "runs": 89,
     "candidates": 106,
     "tier_a": 0,
     "tier_b": 12,
@@ -1862,6 +1862,27 @@
         "videos_kept": 8,
         "comments_scanned": 4,
         "candidates": 2,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-18_150149",
+      "file": "2026-12-18_150149.json",
+      "industry": "健身私教",
+      "keywords": [
+        "健身私教 获客",
+        "开健身工作室 成本 杭州",
+        "健身工作室 装修"
+      ],
+      "city_variant": "杭州",
+      "generated_at": "2026-12-18T15:01:49.686379+00:00",
+      "stats": {
+        "videos_scanned": 3,
+        "videos_kept": 0,
+        "comments_scanned": 0,
+        "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,
         "duplicates_removed": 0

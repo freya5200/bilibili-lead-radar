@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
-  "run_id": "20261218_110137",
-  "generated_at": "2026-12-18T11:01:37+08:00",
+  "run_id": "20261218_130207",
+  "generated_at": "2026-12-18T13:02:07+08:00",
   "source": "zhihu",
   "recent_days": 14,
-  "cutoff": "2026-12-04T11:01:37+08:00",
-  "batch": "B2",
-  "vocab_version": "v17",
-  "quota_used_total": 36,
+  "cutoff": "2026-12-04T13:02:07+08:00",
+  "batch": "B3",
+  "vocab_version": "v18",
+  "quota_used_total": 54,
   "breaker_state": "closed",
   "verification_used": 0,
   "scoring": {
@@ -19,8 +19,8 @@
   },
   "queries": [
     {
-      "q": "我开了皮肤管理店 选址",
-      "industry_code": "03",
+      "q": "我开了高端瑜伽馆 选址",
+      "industry_code": "05",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -32,7 +32,7 @@
     },
     {
       "q": "二店开在商场还是街边 我怎么选",
-      "industry_code": "03",
+      "industry_code": "05",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -44,7 +44,7 @@
     },
     {
       "q": "房租涨了三成 要不要续租",
-      "industry_code": "03",
+      "industry_code": "05",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -55,8 +55,8 @@
       "new_unique": 0
     },
     {
-      "q": "找铺面 装修 皮肤管理 什么时候开工",
-      "industry_code": "03",
+      "q": "找铺面 装修 瑜伽馆 什么时候开工",
+      "industry_code": "05",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -67,8 +67,8 @@
       "new_unique": 0
     },
     {
-      "q": "皮肤管理 搬迁 换地铺 怎么考虑",
-      "industry_code": "03",
+      "q": "瑜伽馆 搬迁 换地铺 怎么考虑",
+      "industry_code": "05",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -80,19 +80,19 @@
     },
     {
       "q": "店址 客流 通勤 我怎么选",
-      "industry_code": "03",
+      "industry_code": "05",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
       "calls": 1,
       "items": 10,
-      "hits": 1,
-      "roi": 1.0,
-      "new_unique": 1
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
     },
     {
-      "q": "这个月一个新客户都没来",
-      "industry_code": "03",
+      "q": "这个月一个新会员都没来",
+      "industry_code": "05",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -103,8 +103,8 @@
       "new_unique": 0
     },
     {
-      "q": "皮肤管理 获客 抖音 小红书 怎么做",
-      "industry_code": "03",
+      "q": "高端瑜伽 获客 抖音 小红书 怎么做",
+      "industry_code": "05",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -115,8 +115,8 @@
       "new_unique": 0
     },
     {
-      "q": "老客 怎么复购 带来新客",
-      "industry_code": "03",
+      "q": "老会员 怎么续卡 带来新会员",
+      "industry_code": "05",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -128,7 +128,7 @@
     },
     {
       "q": "私域 复购 怎么留住",
-      "industry_code": "03",
+      "industry_code": "05",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -139,8 +139,8 @@
       "new_unique": 0
     },
     {
-      "q": "招不到护肤师/技术员 怎么办",
-      "industry_code": "03",
+      "q": "招不到瑜伽老师 怎么办",
+      "industry_code": "05",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -151,8 +151,8 @@
       "new_unique": 0
     },
     {
-      "q": "皮肤管理 团购 评价 转化低 怎么办",
-      "industry_code": "03",
+      "q": "瑜伽馆 团购 评价 转化低 怎么办",
+      "industry_code": "05",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -163,8 +163,8 @@
       "new_unique": 0
     },
     {
-      "q": "皮肤管理 新规 政策 2026 得怎么适配",
-      "industry_code": "03",
+      "q": "瑜伽 新规 政策 2026 得怎么适配",
+      "industry_code": "05",
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -175,8 +175,8 @@
       "new_unique": 0
     },
     {
-      "q": "新店设备预算 我在算",
-      "industry_code": "03",
+      "q": "设备什么时候采购 我在纠结",
+      "industry_code": "05",
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -187,8 +187,8 @@
       "new_unique": 0
     },
     {
-      "q": "我准备开第二家皮肤管理店 怎么选址",
-      "industry_code": "03",
+      "q": "我准备开第二家高端瑜伽馆 怎么选址",
+      "industry_code": "05",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -199,8 +199,8 @@
       "new_unique": 0
     },
     {
-      "q": "我的皮肤管理店 客单价怎么提",
-      "industry_code": "03",
+      "q": "我的瑜伽馆 续卡怎么提",
+      "industry_code": "05",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -212,7 +212,7 @@
     },
     {
       "q": "新店装修 预算 我在控",
-      "industry_code": "03",
+      "industry_code": "05",
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -223,20 +223,20 @@
       "new_unique": 0
     },
     {
-      "q": "老客户 转介绍 活动 怎么做",
-      "industry_code": "03",
+      "q": "老会员 转介绍 活动 怎么做",
+      "industry_code": "05",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
       "calls": 1,
       "items": 10,
-      "hits": 0,
-      "roi": 0.0,
-      "new_unique": 0
+      "hits": 1,
+      "roi": 1.0,
+      "new_unique": 1
     },
     {
-      "q": "我开了普拉提工作室 选址",
-      "industry_code": "04",
+      "q": "我开了网球场 选址",
+      "industry_code": "06",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -248,7 +248,7 @@
     },
     {
       "q": "二店开在商场还是街边 我怎么选",
-      "industry_code": "04",
+      "industry_code": "06",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -260,7 +260,7 @@
     },
     {
       "q": "房租涨了三成 要不要续租",
-      "industry_code": "04",
+      "industry_code": "06",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -271,8 +271,8 @@
       "new_unique": 0
     },
     {
-      "q": "找铺面 装修 普拉提 什么时候开工",
-      "industry_code": "04",
+      "q": "找铺面 装修 网球场 什么时候开工",
+      "industry_code": "06",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -283,8 +283,8 @@
       "new_unique": 0
     },
     {
-      "q": "普拉提 搬迁 换地铺 怎么考虑",
-      "industry_code": "04",
+      "q": "网球场 搬迁 换地铺 怎么考虑",
+      "industry_code": "06",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -295,20 +295,20 @@
       "new_unique": 0
     },
     {
-      "q": "店址 客流 通勤 我怎么选",
-      "industry_code": "04",
+      "q": "店址 客流 车程 我怎么选",
+      "industry_code": "06",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
       "calls": 1,
       "items": 10,
       "hits": 0,
-      "roi": 1.0,
-      "new_unique": 1
+      "roi": 0.0,
+      "new_unique": 0
     },
     {
       "q": "这个月一个新学员都没报",
-      "industry_code": "04",
+      "industry_code": "06",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -319,8 +319,8 @@
       "new_unique": 0
     },
     {
-      "q": "普拉提 获客 抖音 小红书 怎么做",
-      "industry_code": "04",
+      "q": "网球 获客 抖音 小红书 怎么做",
+      "industry_code": "06",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -331,8 +331,8 @@
       "new_unique": 0
     },
     {
-      "q": "老学员 怎么复学 带来新学员",
-      "industry_code": "04",
+      "q": "老学员 怎么续课 带来新学员",
+      "industry_code": "06",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -344,7 +344,7 @@
     },
     {
       "q": "私域 复购 怎么留住",
-      "industry_code": "04",
+      "industry_code": "06",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -355,8 +355,8 @@
       "new_unique": 0
     },
     {
-      "q": "招不到导师/教练 怎么办",
-      "industry_code": "04",
+      "q": "招不到网球教练 怎么办",
+      "industry_code": "06",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -367,8 +367,8 @@
       "new_unique": 0
     },
     {
-      "q": "普拉提 团购 评价 转化低 怎么办",
-      "industry_code": "04",
+      "q": "网球 团购 评价 转化低 怎么办",
+      "industry_code": "06",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -379,20 +379,8 @@
       "new_unique": 0
     },
     {
-      "q": "我做普拉提工作室 五年 怎么复购",
-      "industry_code": "04",
-      "signal_family": "S2",
-      "source": "template",
-      "enabled_at": "2026-12-16",
-      "calls": 1,
-      "items": 10,
-      "hits": 0,
-      "roi": 0.0,
-      "new_unique": 0
-    },
-    {
-      "q": "新店器械预算 我在算",
-      "industry_code": "04",
+      "q": "网球 新规 政策 2026 得怎么适配",
+      "industry_code": "06",
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -403,8 +391,20 @@
       "new_unique": 0
     },
     {
-      "q": "我准备开第二家普拉提工作室 怎么选址",
-      "industry_code": "04",
+      "q": "我做网球场 五年 怎么续课",
+      "industry_code": "06",
+      "signal_family": "S2",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "我准备开第二家网球场 怎么选址",
+      "industry_code": "06",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -415,20 +415,20 @@
       "new_unique": 0
     },
     {
-      "q": "我的普拉提工作室 续课怎么提",
-      "industry_code": "04",
+      "q": "我的网球场 续课怎么提",
+      "industry_code": "06",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
       "calls": 1,
       "items": 10,
-      "hits": 1,
-      "roi": 1.0,
-      "new_unique": 1
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
     },
     {
       "q": "新店装修 预算 我在控",
-      "industry_code": "04",
+      "industry_code": "06",
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -440,7 +440,7 @@
     },
     {
       "q": "老学员 转介绍 活动 怎么做",
-      "industry_code": "04",
+      "industry_code": "06",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -449,13 +449,229 @@
       "hits": 0,
       "roi": 0.0,
       "new_unique": 0
+    },
+    {
+      "q": "我开了健身私教工作室 选址",
+      "industry_code": "11",
+      "signal_family": "S1",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "二店开在商场还是街边 我怎么选",
+      "industry_code": "11",
+      "signal_family": "S1",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "房租涨了三成 要不要续租",
+      "industry_code": "11",
+      "signal_family": "S1",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "找铺面 装修 私教工作室 什么时候开工",
+      "industry_code": "11",
+      "signal_family": "S1",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "私教工作室 搬迁 换地铺 怎么考虑",
+      "industry_code": "11",
+      "signal_family": "S1",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "店址 客流 通勤 我怎么选",
+      "industry_code": "11",
+      "signal_family": "S1",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "这个月一个新会员都没来",
+      "industry_code": "11",
+      "signal_family": "S2",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "健身私教 获客 抖音 小红书 怎么做",
+      "industry_code": "11",
+      "signal_family": "S2",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "老会员 怎么续课 带来新会员",
+      "industry_code": "11",
+      "signal_family": "S2",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "私域 复购 怎么留住",
+      "industry_code": "11",
+      "signal_family": "S2",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "招不到私教教练 怎么办",
+      "industry_code": "11",
+      "signal_family": "S2",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "私教 团购 评价 转化低 怎么办",
+      "industry_code": "11",
+      "signal_family": "S2",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "健身 新规 政策 2026 得怎么适配",
+      "industry_code": "11",
+      "signal_family": "S3",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "器械什么时候采购 我在纠结",
+      "industry_code": "11",
+      "signal_family": "S3",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "我准备开第二家健身私教工作室 怎么选址",
+      "industry_code": "11",
+      "signal_family": "S1",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 1,
+      "roi": 1.0,
+      "new_unique": 1
+    },
+    {
+      "q": "我的私教工作室 续课怎么提",
+      "industry_code": "11",
+      "signal_family": "S2",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 1,
+      "roi": 1.0,
+      "new_unique": 1
+    },
+    {
+      "q": "新店装修 预算 我在控",
+      "industry_code": "11",
+      "signal_family": "S3",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "老会员 转介绍 活动 怎么做",
+      "industry_code": "11",
+      "signal_family": "S2",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 1.0,
+      "new_unique": 1
     }
   ],
   "by_industry": [
     {
-      "industry_code": "03",
-      "industry": "美容院（皮肤管理）",
-      "planned": 320,
+      "industry_code": "05",
+      "industry": "高端瑜伽",
+      "planned": 256,
       "used": 18,
       "items_scanned": 180,
       "tier_a": 0,
@@ -464,58 +680,120 @@
       "tier_d": 1
     },
     {
-      "industry_code": "04",
-      "industry": "普拉提",
+      "industry_code": "06",
+      "industry": "网球",
+      "planned": 220,
+      "used": 18,
+      "items_scanned": 180,
+      "tier_a": 0,
+      "tier_b": 0,
+      "tier_c": 0,
+      "tier_d": 0
+    },
+    {
+      "industry_code": "11",
+      "industry": "健身私教",
       "planned": 256,
       "used": 18,
       "items_scanned": 180,
       "tier_a": 0,
       "tier_b": 0,
       "tier_c": 0,
-      "tier_d": 1
+      "tier_d": 2
     }
   ],
   "candidates": [
     {
-      "username": "AAA生活观察",
+      "username": "刘春发",
       "user_url": null,
-      "author_headline": "",
+      "author_headline": "liu-chun-fa-71",
       "author_badge": "",
       "role": "",
       "author_kind": "unknown",
       "content_type": "article",
-      "content_id": "1504934625632465572",
-      "content_title": "杭州女生想长期练普拉提,怎么选一家能坚持去的馆?",
-      "content_url": "https://zhuanlan.zhihu.com/p/2117211215235643173",
-      "content_excerpt": "在杭州想长期练普拉提的女性，周边并不缺运动的选择，真正难的是找一家自己能稳定去、不轻易半途而废的馆。装修好看只是第一眼，能不能坚持，往往取决于三件事：路上花多久、课好不好约、教练合不合拍。下面按「通勤—环境—人数—课程—费用」的顺序拆开说，",
-      "content_published_at": "2026-12-18T10:55:27+08:00",
-      "content_updated_at": "2026-12-18T10:55:27+08:00",
-      "age_days": 0,
+      "content_id": "4313138702322409220",
+      "content_title": "作品打卡、拼团、转介绍:手作店的低成本拓客组合",
+      "content_url": "https://zhuanlan.zhihu.com/p/2114030942968887165",
+      "content_excerpt": "03拼团：把体验价变成社交裂变\n04转介绍：双向奖励才跑得动\n05渠道推广码：让每个渠道的成本可算\n06四个动作怎么串成一条线\n07常见问题\n为什么手作店适合内容化拓客\n餐饮店的菜品照片千篇一律，手作店的作品却带着强烈的个人印记——客户做完",
+      "content_published_at": "2026-12-09T16:23:00+08:00",
+      "content_updated_at": "2026-12-09T16:23:00+08:00",
+      "age_days": 9,
       "votes": 0,
       "comments": 0,
-      "authority_level": "1",
+      "authority_level": "2",
       "contact_hint": null,
-      "industry": "美容院（皮肤管理）",
-      "industry_code": "03",
-      "keyword": "店址 客流 通勤 我怎么选",
+      "industry": "高端瑜伽",
+      "industry_code": "05",
+      "keyword": "老会员 转介绍 活动 怎么做",
       "scores": {
         "need": 30,
         "payment": 25,
         "authority": 0,
-        "freshness": 15,
+        "freshness": 5,
         "reachability": 5
       },
       "reasons": [
         "需求强度 30：含明确开店/选址/获客/跟进动作",
         "付费证据 25：说预算/租金/装修/设备/采购/价格/成交",
         "决策人身份 0：昵称/签名无门店、职务或自述；与消费/测评信号冲突，取低",
-        "时效性 15：距今 0 天，按公式计",
+        "时效性 5：距今 9 天，按公式计",
         "可达性 5：有公开昵称/签名，可站内沟通；未返回主页 URL",
         "score_conflict：消费/测评信号与经营身份信号冲突，身份维取低"
       ],
-      "weighted_score": 75,
+      "weighted_score": 65,
       "tier": "d",
-      "author_id": "4ec97b86604e9117c60f08fe9e18edf59a0d4bd8",
+      "author_id": "a9a89269298e2fa271d779bfa00b7008ef1b6fa8",
+      "signal_family": "S2",
+      "decision_maker_evidence": "表达开店/选址/获客动作，身份未自述",
+      "suggested_angle": "问咨询转化与复购",
+      "published_at_confidence": "high",
+      "published_at_conflict": false,
+      "dedup": {
+        "l1": false,
+        "l2": false,
+        "l3": false
+      }
+    },
+    {
+      "username": "钢铁猿自助健身",
+      "user_url": null,
+      "author_headline": "",
+      "author_badge": "",
+      "role": "",
+      "author_kind": "unknown",
+      "content_type": "article",
+      "content_id": "6983362399616757967",
+      "content_title": "没经验能开健身房吗?三步自查",
+      "content_url": "https://zhuanlan.zhihu.com/p/2116948477611618462",
+      "content_excerpt": "没经验到底能不能开健身房？答案是：能，但要靠体系和自查，而不是靠热情。开店前先花一周，把点位、租金、时长这三件事逐一过一遍：人流够不够、成本扛不扛得住、每天有没有精力管。三步都有答案，再谈投资，比凭感觉下单稳得多。\n一、为什么新手要先查这三",
+      "content_published_at": "2026-12-17T17:31:54+08:00",
+      "content_updated_at": "2026-12-17T17:31:54+08:00",
+      "age_days": 1,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "3",
+      "contact_hint": null,
+      "industry": "健身私教",
+      "industry_code": "11",
+      "keyword": "我准备开第二家健身私教工作室 怎么选址",
+      "scores": {
+        "need": 30,
+        "payment": 25,
+        "authority": 0,
+        "freshness": 14,
+        "reachability": 5
+      },
+      "reasons": [
+        "需求强度 30：含明确开店/选址/获客/跟进动作",
+        "付费证据 25：说预算/租金/装修/设备/采购/价格/成交",
+        "决策人身份 0：昵称/签名无门店、职务或自述；与消费/测评信号冲突，取低",
+        "时效性 14：距今 1 天，按公式计",
+        "可达性 5：有公开昵称/签名，可站内沟通；未返回主页 URL",
+        "score_conflict：消费/测评信号与经营身份信号冲突，身份维取低"
+      ],
+      "weighted_score": 74,
+      "tier": "d",
+      "author_id": "8c52df78baf23c9eca48f89b52496e5a15f3e741",
       "signal_family": "S1",
       "decision_maker_evidence": "表达开店/选址/获客动作，身份未自述",
       "suggested_angle": "问选址与器械采购",
@@ -528,46 +806,46 @@
       }
     },
     {
-      "username": "晴天哩",
+      "username": "JwCode",
       "user_url": null,
-      "author_headline": "qing-chun-41-3-15",
+      "author_headline": "zhang-xiao-si-53-78",
       "author_badge": "",
       "role": "",
       "author_kind": "unknown",
       "content_type": "article",
-      "content_id": "7880746113952681914",
-      "content_title": "指桑骂槐",
-      "content_url": "https://zhuanlan.zhihu.com/p/2113795699607332386",
-      "content_excerpt": "小爱是一名普拉提教练。\n晚上要给私教会员上课，她心里有点发怵。上次试探着提了一句续课，对方第一反应是：“课还多着呢，急什么？”\n小爱本来就不自信，听到这句话，只能顺着说：“是呀，那……那等你课快没了，续费再找我哈。”\n这件事之后，她一直记在",
-      "content_published_at": "2026-12-09T00:43:42+08:00",
-      "content_updated_at": "2026-12-09T00:43:42+08:00",
-      "age_days": 9,
-      "votes": 1,
+      "content_id": "-1142253906178424844",
+      "content_title": "我花199办了张健身年卡,最后交了一万零一百七十九",
+      "content_url": "https://zhuanlan.zhihu.com/p/2114308693500216640",
+      "content_excerpt": "她回了很长一段，最后一句是「姐，我十月就离职了，我工资还压着两个月」，眼睛没抬\n09\n十二月一号，我请了半天假，去了一趟律师事务所。咨询费两百，半小时。\n律师姓郑，四十来岁，桌上摆着一个很大的计算器。\n她说「你这个案子，能走两条路」，说得很",
+      "content_published_at": "2026-12-10T10:44:43+08:00",
+      "content_updated_at": "2026-12-10T10:44:43+08:00",
+      "age_days": 8,
+      "votes": 0,
       "comments": 0,
-      "authority_level": "3",
+      "authority_level": "2",
       "contact_hint": null,
-      "industry": "普拉提",
-      "industry_code": "04",
-      "keyword": "我的普拉提工作室 续课怎么提",
+      "industry": "健身私教",
+      "industry_code": "11",
+      "keyword": "我的私教工作室 续课怎么提",
       "scores": {
-        "need": 15,
-        "payment": 12,
+        "need": 30,
+        "payment": 25,
         "authority": 0,
-        "freshness": 5,
+        "freshness": 6,
         "reachability": 5
       },
       "reasons": [
-        "需求强度 15：只提经营/门店/客流，未说动作",
-        "付费证据 12：有考虑/计划/关注，未说预算",
-        "决策人身份 0：昵称/签名无门店、职务或自述",
-        "时效性 5：距今 9 天，按公式计",
+        "需求强度 30：含明确开店/选址/获客/跟进动作",
+        "付费证据 25：说预算/租金/装修/设备/采购/价格/成交",
+        "决策人身份 0：正文'我们店'为引用，作者为健身年卡消费者/维权叙事，非店主",
+        "时效性 6：距今 8 天，按公式计",
         "可达性 5：有公开昵称/签名，可站内沟通；未返回主页 URL"
       ],
-      "weighted_score": 37,
+      "weighted_score": 66,
       "tier": "d",
-      "author_id": "8eaa717b7b43d410aa3141a1be9a29be9152a448",
+      "author_id": "311ca8f13b5f1b93345204806599a9bfdfca2a3a",
       "signal_family": "S2",
-      "decision_maker_evidence": "未显示决策者身份",
+      "decision_maker_evidence": "引用'我们店'，作者为消费者/维权叙事，非店主",
       "suggested_angle": "问咨询转化与复购",
       "published_at_confidence": "high",
       "published_at_conflict": false,
@@ -579,13 +857,13 @@
     }
   ],
   "totals": {
-    "queries": 36,
-    "items_scanned": 360,
-    "candidates": 2,
+    "queries": 54,
+    "items_scanned": 540,
+    "candidates": 3,
     "tier_a": 0,
     "tier_b": 0,
     "tier_c": 0,
-    "tier_d": 2
+    "tier_d": 3
   },
   "errors": []
 }

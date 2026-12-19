@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T12:07:40.971826+00:00",
+  "generated_at": "2026-12-19T12:08:58.653541+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 94,
+    "runs": 95,
     "candidates": 109,
     "tier_a": 0,
     "tier_b": 12,
@@ -1987,6 +1987,27 @@
         "videos_scanned": 4,
         "videos_kept": 2,
         "comments_scanned": 5,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-19_120831",
+      "file": "2026-12-19_120831.json",
+      "industry": "普拉提",
+      "keywords": [
+        "普拉提 运营",
+        "普拉提 加盟 厦门",
+        "普拉提馆 招聘 店长"
+      ],
+      "city_variant": "厦门",
+      "generated_at": "2026-12-19T12:08:31.135554+00:00",
+      "stats": {
+        "videos_scanned": 7,
+        "videos_kept": 0,
+        "comments_scanned": 0,
         "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,

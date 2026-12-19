@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T13:02:26.744742+00:00",
+  "generated_at": "2026-12-19T15:01:43.406340+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 96,
-    "candidates": 109,
+    "runs": 97,
+    "candidates": 111,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 28,
-    "tier_d": 69
+    "tier_d": 71
   },
   "by_industry": {
     "医美（轻医美）": 22,
@@ -17,9 +17,9 @@
     "口腔（牙科）": 14,
     "少儿 STEM·英语": 12,
     "普拉提": 10,
+    "网球": 9,
     "高端瑜伽": 7,
     "马术俱乐部": 7,
-    "网球": 7,
     "摄影·婚纱": 6,
     "健身私教": 3,
     "高尔夫": 2,
@@ -29,7 +29,7 @@
   "by_tier": {
     "B": 12,
     "C": 28,
-    "D": 69
+    "D": 71
   },
   "runs": [
     {
@@ -2030,6 +2030,27 @@
         "videos_kept": 3,
         "comments_scanned": 3,
         "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-19_150114",
+      "file": "2026-12-19_150114.json",
+      "industry": "网球",
+      "keywords": [
+        "开网球场 成本",
+        "网球俱乐部 老板 北京",
+        "网球俱乐部 获客难"
+      ],
+      "city_variant": "北京",
+      "generated_at": "2026-12-19T15:01:14.002412+00:00",
+      "stats": {
+        "videos_scanned": 0,
+        "videos_kept": 8,
+        "comments_scanned": 8,
+        "candidates": 2,
         "tier_a": 0,
         "tier_b": 0,
         "duplicates_removed": 0
@@ -4198,6 +4219,42 @@
       "seen_runs": 1
     },
     {
+      "username": "佛山体育材料厂家",
+      "user_url": "https://space.bilibili.com/3546863363951265",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV1hyUVz8ET2",
+      "video_title": "同样是网球场，为什么造价差这么多",
+      "video_published_at": "2026-12-19",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "网球",
+      "keyword": "开网球场 成本",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "0 天内，信号新鲜"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-19_150114",
+      "last_seen_run": "2026-12-19_150114",
+      "seen_runs": 1
+    },
+    {
       "username": "健身piupiu",
       "user_url": "https://space.bilibili.com/267090770",
       "role": "video_author",
@@ -4447,6 +4504,42 @@
       "tier": "D",
       "first_seen_run": "2026-12-18_030129",
       "last_seen_run": "2026-12-18_030129",
+      "seen_runs": 1
+    },
+    {
+      "username": "网球财神发",
+      "user_url": "https://space.bilibili.com/3691004028783405",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "video_url": "https://www.bilibili.com/video/BV11SUez2Eb4",
+      "video_title": "网球馆不懂得运营？那是因为你太看重散客模式了！",
+      "video_published_at": "2026-12-19",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "网球",
+      "keyword": "开网球场 成本",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "0 天内，信号新鲜"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-19_150114",
+      "last_seen_run": "2026-12-19_150114",
       "seen_runs": 1
     },
     {

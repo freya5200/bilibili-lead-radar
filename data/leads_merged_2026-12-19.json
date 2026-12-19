@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T12:05:37.887940+00:00",
+  "generated_at": "2026-12-19T12:06:35.634359+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 92,
-    "candidates": 108,
+    "runs": 93,
+    "candidates": 109,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 28,
-    "tier_d": 68
+    "tier_d": 69
   },
   "by_industry": {
     "医美（轻医美）": 22,
     "美容院（皮肤管理）": 16,
-    "口腔（牙科）": 13,
+    "口腔（牙科）": 14,
     "少儿 STEM·英语": 12,
     "普拉提": 10,
     "高端瑜伽": 7,
@@ -29,7 +29,7 @@
   "by_tier": {
     "B": 12,
     "C": 28,
-    "D": 68
+    "D": 69
   },
   "runs": [
     {
@@ -1946,6 +1946,27 @@
         "videos_kept": 0,
         "comments_scanned": 0,
         "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-19_120610",
+      "file": "2026-12-19_120610.json",
+      "industry": "口腔（牙科）",
+      "keywords": [
+        "牙科 获客",
+        "口腔老板 苏州",
+        "口腔诊所 开业"
+      ],
+      "city_variant": "苏州",
+      "generated_at": "2026-12-19T12:06:10.362987+00:00",
+      "stats": {
+        "videos_scanned": 30,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 1,
         "tier_a": 0,
         "tier_b": 0,
         "duplicates_removed": 0
@@ -4039,6 +4060,42 @@
       "tier": "D",
       "first_seen_run": "2026-12-14_011110",
       "last_seen_run": "2026-12-14_011110",
+      "seen_runs": 1
+    },
+    {
+      "username": "IDSO孙延-口腔门诊赋能",
+      "user_url": "https://space.bilibili.com/1584282917",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1FThx6pEiL",
+      "video_title": "口腔门诊锁客核心：首诊要埋点，复诊率翻倍！",
+      "video_published_at": "2026-09-24",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "牙科 获客",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "「IDSO孙延-口腔门诊赋能」= 门诊运营咨询/赋能服务商，非诊所老板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "「首诊埋点、复诊率翻倍」是咨询卖点",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "86 天前"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-19_120610",
+      "last_seen_run": "2026-12-19_120610",
       "seen_runs": 1
     },
     {

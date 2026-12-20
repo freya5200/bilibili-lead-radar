@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T09:17:55.252558+00:00",
+  "generated_at": "2026-12-20T11:32:48.721515+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 101,
-    "candidates": 113,
+    "runs": 102,
+    "candidates": 114,
     "tier_a": 0,
     "tier_b": 12,
-    "tier_c": 28,
+    "tier_c": 29,
     "tier_d": 73
   },
   "by_industry": {
@@ -21,14 +21,14 @@
     "马术俱乐部": 8,
     "高端瑜伽": 7,
     "摄影·婚纱": 6,
-    "健身私教": 3,
+    "健身私教": 4,
     "少儿艺术·音乐": 3,
     "高尔夫": 2,
     "高端宠物": 1
   },
   "by_tier": {
     "B": 12,
-    "C": 28,
+    "C": 29,
     "D": 73
   },
   "runs": [
@@ -2139,6 +2139,27 @@
         "tier_b": 0,
         "duplicates_removed": 1
       }
+    },
+    {
+      "run_id": "2026-12-20_113204",
+      "file": "2026-12-20_113204.json",
+      "industry": "健身私教",
+      "keywords": [
+        "健身工作室 运营",
+        "健身 创业 成都",
+        "健身工作室 招聘 店长"
+      ],
+      "city_variant": "成都",
+      "generated_at": "2026-12-20T11:32:04.299405+00:00",
+      "stats": {
+        "videos_scanned": 12,
+        "videos_kept": 4,
+        "comments_scanned": 9,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -3040,6 +3061,42 @@
       "tier": "C",
       "first_seen_run": "2026-12-13_193633",
       "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "乌鲁木齐悟空健身",
+      "user_url": "https://space.bilibili.com/3546779242989677",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV12jCDz1EXX",
+      "video_title": "传统商业健身房的末路",
+      "video_published_at": "2026-12-14",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "健身私教",
+      "keyword": "健身工作室 运营",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "账号名「乌鲁木齐悟空健身」疑为本地健身房品牌号，标题《传统商业健身房的末路》为行业观点；未自述老板，保留 2 分待核实",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「健身私教」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "6 天内，信号新鲜"
+      },
+      "weighted_score": 57,
+      "tier": "C",
+      "first_seen_run": "2026-12-20_113204",
+      "last_seen_run": "2026-12-20_113204",
       "seen_runs": 1
     },
     {

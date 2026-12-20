@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T15:01:43.406340+00:00",
+  "generated_at": "2026-12-20T03:09:23.195809+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 97,
+    "runs": 98,
     "candidates": 111,
     "tier_a": 0,
     "tier_b": 12,
@@ -2051,6 +2051,27 @@
         "videos_kept": 8,
         "comments_scanned": 8,
         "candidates": 2,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-20_030856",
+      "file": "2026-12-20_030856.json",
+      "industry": "高尔夫",
+      "keywords": [
+        "高尔夫 运营",
+        "高尔夫 投资 上海",
+        "高尔夫 找铺"
+      ],
+      "city_variant": "上海",
+      "generated_at": "2026-12-20T03:08:56.572170+00:00",
+      "stats": {
+        "videos_scanned": 10,
+        "videos_kept": 3,
+        "comments_scanned": 2,
+        "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,
         "duplicates_removed": 0

@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T03:09:23.195809+00:00",
+  "generated_at": "2026-12-20T05:02:40.616090+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 98,
-    "candidates": 111,
+    "runs": 99,
+    "candidates": 112,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 28,
-    "tier_d": 71
+    "tier_d": 72
   },
   "by_industry": {
     "医美（轻医美）": 22,
@@ -18,8 +18,8 @@
     "少儿 STEM·英语": 12,
     "普拉提": 10,
     "网球": 9,
+    "马术俱乐部": 8,
     "高端瑜伽": 7,
-    "马术俱乐部": 7,
     "摄影·婚纱": 6,
     "健身私教": 3,
     "高尔夫": 2,
@@ -29,7 +29,7 @@
   "by_tier": {
     "B": 12,
     "C": 28,
-    "D": 71
+    "D": 72
   },
   "runs": [
     {
@@ -2072,6 +2072,27 @@
         "videos_kept": 3,
         "comments_scanned": 2,
         "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-20_050207",
+      "file": "2026-12-20_050207.json",
+      "industry": "马术俱乐部",
+      "keywords": [
+        "马术 运营",
+        "马术 投资 深圳",
+        "马术俱乐部 转让"
+      ],
+      "city_variant": "深圳",
+      "generated_at": "2026-12-20T05:02:07.588099+00:00",
+      "stats": {
+        "videos_scanned": 7,
+        "videos_kept": 8,
+        "comments_scanned": 2,
+        "candidates": 1,
         "tier_a": 0,
         "tier_b": 0,
         "duplicates_removed": 0
@@ -4381,6 +4402,42 @@
       "tier": "D",
       "first_seen_run": "2026-12-18_071738",
       "last_seen_run": "2026-12-18_071738",
+      "seen_runs": 1
+    },
+    {
+      "username": "头马官拍马术摄影",
+      "user_url": "https://space.bilibili.com/3546904484907749",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "video_url": "https://www.bilibili.com/video/BV1haU8zCE8Z",
+      "video_title": "2026年山东省首届马术嘉年华来自山东骏腾马术俱乐部盛装舞步骑手门嘉煜搭档马匹公瑾",
+      "video_published_at": "2026-12-18",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "马术俱乐部 转让",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "赛事摄影服务商（拍山东省马术嘉年华），非俱乐部老板",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无开店/选址/缺客信号",
+        "industry_fit": "明确属于「马术俱乐部」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "2 天内，信号新鲜"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "first_seen_run": "2026-12-20_050207",
+      "last_seen_run": "2026-12-20_050207",
       "seen_runs": 1
     },
     {

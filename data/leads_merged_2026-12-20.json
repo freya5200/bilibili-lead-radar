@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T07:28:40.680317+00:00",
+  "generated_at": "2026-12-20T09:17:55.252558+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 100,
+    "runs": 101,
     "candidates": 113,
     "tier_a": 0,
     "tier_b": 12,
@@ -2117,6 +2117,27 @@
         "tier_a": 0,
         "tier_b": 0,
         "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-20_091656",
+      "file": "2026-12-20_091656.json",
+      "industry": "少儿 STEM·英语",
+      "keywords": [
+        "少儿STEM 运营",
+        "少儿英语 加盟 杭州",
+        "少儿英语培训 招合伙人"
+      ],
+      "city_variant": "杭州",
+      "generated_at": "2026-12-20T09:16:56.184420+00:00",
+      "stats": {
+        "videos_scanned": 0,
+        "videos_kept": 5,
+        "comments_scanned": 2,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "duplicates_removed": 1
       }
     }
   ],

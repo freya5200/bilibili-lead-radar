@@ -1,15 +1,19 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T05:07:53.589974+00:00",
+  "generated_at": "2026-12-21T07:02:00.569517+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 107,
+    "runs": 108,
     "candidates": 114,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 29,
-    "tier_d": 73
+    "tier_d": 73,
+    "intent_s": 0,
+    "intent_a": 0,
+    "intent_b": 0,
+    "intent_c": 0
   },
   "by_industry": {
     "医美（轻医美）": 22,
@@ -2263,6 +2267,32 @@
         "candidates": 0,
         "tier_a": 0,
         "tier_b": 0,
+        "duplicates_removed": 1
+      }
+    },
+    {
+      "run_id": "2026-12-21_070112",
+      "file": "2026-12-21_070112.json",
+      "industry": "普拉提",
+      "keywords": [
+        "普拉提馆 开店",
+        "开普拉提馆 成本 长沙",
+        "普拉提馆 扩店"
+      ],
+      "city_variant": "长沙",
+      "generated_at": "2026-12-21T07:01:12.670881+00:00",
+      "stats": {
+        "videos_scanned": 8,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 0,
+        "intent_c": 0,
+        "pruned_queries_skipped": 2,
         "duplicates_removed": 1
       }
     }

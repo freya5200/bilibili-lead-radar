@@ -1,6 +1,6 @@
 {
   "version": "v37",
-  "updated_at": "2026-12-21T17:01:59+08:00",
+  "updated_at": "2026-12-21T20:11:26+08:00",
   "queries": [
     {
       "q": "我开了高尔夫球场 选址",
@@ -14,7 +14,7 @@
       "behavior_signal": "我开了高尔夫球场 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -31,7 +31,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -48,7 +48,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -65,7 +65,7 @@
       "behavior_signal": "找铺面 装修 高尔夫 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -82,7 +82,7 @@
       "behavior_signal": "高尔夫 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -99,7 +99,7 @@
       "behavior_signal": "店址 客流 车程 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 1,
       "retired_at": null
@@ -116,7 +116,7 @@
       "behavior_signal": "这个月一个新会员都没来",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -133,8 +133,8 @@
       "behavior_signal": "高尔夫 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
-      "hits": 0,
+      "calls": 4,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -150,7 +150,7 @@
       "behavior_signal": "老会员 怎么续卡 带来新会员",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -167,7 +167,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -184,7 +184,7 @@
       "behavior_signal": "招不到高尔夫教练 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -201,7 +201,7 @@
       "behavior_signal": "高尔夫 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -218,7 +218,7 @@
       "behavior_signal": "高尔夫 新规 政策 2026 得怎么适配",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -235,7 +235,7 @@
       "behavior_signal": "新店器械 预算 我在算",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -320,7 +320,7 @@
       "behavior_signal": "我开了马术俱乐部 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -337,7 +337,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -354,7 +354,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -371,7 +371,7 @@
       "behavior_signal": "找铺面 装修 马术俱乐部 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -388,7 +388,7 @@
       "behavior_signal": "马术俱乐部 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -405,7 +405,7 @@
       "behavior_signal": "店址 客流 车程 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 1,
       "retired_at": null
@@ -422,7 +422,7 @@
       "behavior_signal": "这个月一个新会员都没来",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -439,7 +439,7 @@
       "behavior_signal": "马术 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -456,7 +456,7 @@
       "behavior_signal": "老会员 怎么续卡 带来新会员",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -473,7 +473,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -490,7 +490,7 @@
       "behavior_signal": "招不到马术教练 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -507,7 +507,7 @@
       "behavior_signal": "马术 新规 政策 2026 得怎么适配",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -524,7 +524,7 @@
       "behavior_signal": "设备什么时候采购 我在纠结",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -626,7 +626,7 @@
       "behavior_signal": "我开了高端宠物店 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -643,7 +643,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -660,7 +660,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -677,7 +677,7 @@
       "behavior_signal": "找铺面 装修 宠物店 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -694,7 +694,7 @@
       "behavior_signal": "宠物店 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -711,7 +711,7 @@
       "behavior_signal": "店址 客流 通勤 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -728,7 +728,7 @@
       "behavior_signal": "这个月一个新客户都没来",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -745,7 +745,7 @@
       "behavior_signal": "高端宠物 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -762,7 +762,7 @@
       "behavior_signal": "老客户 怎么复购 带来新客",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -779,7 +779,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -796,7 +796,7 @@
       "behavior_signal": "招不到宠物美容师 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -813,7 +813,7 @@
       "behavior_signal": "宠物店 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -830,7 +830,7 @@
       "behavior_signal": "我的宠物店 复购怎么提高",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1034,7 +1034,7 @@
       "behavior_signal": "马场 买马 装修 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1102,7 +1102,7 @@
       "behavior_signal": "宠物店 设备采购 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1136,7 +1136,7 @@
       "behavior_signal": "我开了少儿艺术培训机构 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1153,7 +1153,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1170,7 +1170,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1187,7 +1187,7 @@
       "behavior_signal": "找铺面 装修 少儿艺术 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1204,7 +1204,7 @@
       "behavior_signal": "艺术培训 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1221,7 +1221,7 @@
       "behavior_signal": "店址 客流 通勤 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1238,7 +1238,7 @@
       "behavior_signal": "这个月一个新学员都没报",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1255,7 +1255,7 @@
       "behavior_signal": "少儿艺术 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1272,7 +1272,7 @@
       "behavior_signal": "老学员 怎么续费 带来新学员",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1289,7 +1289,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1306,7 +1306,7 @@
       "behavior_signal": "招不到音乐老师 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1323,7 +1323,7 @@
       "behavior_signal": "艺术培训 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1442,7 +1442,7 @@
       "behavior_signal": "我开了少儿STEM机构 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1459,7 +1459,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1476,7 +1476,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1493,7 +1493,7 @@
       "behavior_signal": "找铺面 装修 少儿STEM 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1510,7 +1510,7 @@
       "behavior_signal": "STEM 培训 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1527,7 +1527,7 @@
       "behavior_signal": "店址 客流 通勤 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1544,7 +1544,7 @@
       "behavior_signal": "这个月一个新学员都没报",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1561,7 +1561,7 @@
       "behavior_signal": "少儿STEM 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1578,7 +1578,7 @@
       "behavior_signal": "老学员 怎么续费 带来新学员",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1595,7 +1595,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1612,7 +1612,7 @@
       "behavior_signal": "招不到英语老师 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1629,7 +1629,7 @@
       "behavior_signal": "少儿英语 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1646,7 +1646,7 @@
       "behavior_signal": "少儿培训 新规 政策 2026 得怎么适配",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1748,7 +1748,7 @@
       "behavior_signal": "我开了婚纱摄影店 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1765,7 +1765,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1782,7 +1782,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1799,7 +1799,7 @@
       "behavior_signal": "找铺面 装修 摄影工作室 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1816,7 +1816,7 @@
       "behavior_signal": "婚纱摄影 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1833,7 +1833,7 @@
       "behavior_signal": "店址 客流 通勤 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1850,7 +1850,7 @@
       "behavior_signal": "这个月一个新客户都没来",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1867,7 +1867,7 @@
       "behavior_signal": "婚纱摄影 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1884,7 +1884,7 @@
       "behavior_signal": "老客户 怎么转介绍 带来新客",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1901,7 +1901,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1918,7 +1918,7 @@
       "behavior_signal": "招不到摄影师 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -1935,7 +1935,7 @@
       "behavior_signal": "婚纱摄影 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1952,7 +1952,7 @@
       "behavior_signal": "婚纱摄影 新规 政策 2026 得怎么适配",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1969,7 +1969,7 @@
       "behavior_signal": "设备什么时候采购 我在纠结",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2054,7 +2054,7 @@
       "behavior_signal": "我准备开第二家少儿艺术培训机构 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -2105,7 +2105,7 @@
       "behavior_signal": "少儿音乐 续费 转化 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -2156,7 +2156,7 @@
       "behavior_signal": "新校区 教具采购 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -2258,7 +2258,7 @@
       "behavior_signal": "我开了轻医美诊所 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2275,7 +2275,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2292,7 +2292,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2309,7 +2309,7 @@
       "behavior_signal": "找铺面 装修 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2326,7 +2326,7 @@
       "behavior_signal": "医美 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2343,7 +2343,7 @@
       "behavior_signal": "店址 客流 通勤 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2359,9 +2359,9 @@
       "trigger_event": "同商圈新店分流 / 差评集中 / 核心员工离职或招不到 / 招生季",
       "behavior_signal": "这个月一个新客户都没招到",
       "signal_type": "具体求助",
-      "roi": 2.0,
-      "calls": 1,
-      "hits": 2,
+      "roi": 0.0,
+      "calls": 2,
+      "hits": 3,
       "new_unique": 2,
       "retired_at": null
     },
@@ -2376,8 +2376,8 @@
       "trigger_event": "同商圈新店分流 / 差评集中 / 核心员工离职或招不到 / 招生季",
       "behavior_signal": "轻医美 获客 投流 怎么做",
       "signal_type": "具体求助",
-      "roi": 2.0,
-      "calls": 1,
+      "roi": 0.0,
+      "calls": 2,
       "hits": 2,
       "new_unique": 2,
       "retired_at": null
@@ -2394,7 +2394,7 @@
       "behavior_signal": "老客户 怎么推荐 带来新客户",
       "signal_type": "求推荐",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2411,7 +2411,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2427,8 +2427,8 @@
       "trigger_event": "新规落地 / 设备到期或故障 / 开业倒计时 / 行业展会",
       "behavior_signal": "设备什么时候采购 我在纠结",
       "signal_type": "求报价",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.0,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -2445,7 +2445,7 @@
       "behavior_signal": "我做美容馆 五年 怎么复购",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2478,8 +2478,8 @@
       "trigger_event": "新规落地 / 设备到期或故障 / 开业倒计时 / 行业展会",
       "behavior_signal": "新店仪器 预算 我在算",
       "signal_type": "求报价",
-      "roi": 2.0,
-      "calls": 1,
+      "roi": 0.0,
+      "calls": 2,
       "hits": 2,
       "new_unique": 2,
       "retired_at": null
@@ -2529,8 +2529,8 @@
       "trigger_event": "新规落地 / 设备到期或故障 / 开业倒计时 / 行业展会",
       "behavior_signal": "新店装修 预算 我在控",
       "signal_type": "求报价",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.0,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -2564,7 +2564,7 @@
       "behavior_signal": "我开了口腔诊所 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2581,7 +2581,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2598,7 +2598,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2615,7 +2615,7 @@
       "behavior_signal": "找铺面 装修 种植系统 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2632,7 +2632,7 @@
       "behavior_signal": "口腔 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2649,7 +2649,7 @@
       "behavior_signal": "店址 客流 车程 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2666,7 +2666,7 @@
       "behavior_signal": "这个月一个新病人都没下来",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2683,7 +2683,7 @@
       "behavior_signal": "口腔 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2700,7 +2700,7 @@
       "behavior_signal": "老患者 怎么复查 带来新患者",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2717,7 +2717,7 @@
       "behavior_signal": "私域 复购 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2734,7 +2734,7 @@
       "behavior_signal": "招不到正畸师 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2750,8 +2750,8 @@
       "trigger_event": "新规落地 / 设备到期或故障 / 开业倒计时 / 行业展会",
       "behavior_signal": "开业招聘合作 什么时候排",
       "signal_type": "流程条件",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.0,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -2768,7 +2768,7 @@
       "behavior_signal": "展会培训合作 我去不去",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2785,7 +2785,7 @@
       "behavior_signal": "新店器械 预算 我在算",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2802,7 +2802,7 @@
       "behavior_signal": "我准备开第四家口腔诊所 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2835,8 +2835,8 @@
       "trigger_event": "新规落地 / 设备到期或故障 / 开业倒计时 / 行业展会",
       "behavior_signal": "新店装修 预算 我在控",
       "signal_type": "求报价",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.0,
+      "calls": 2,
       "hits": 0,
       "new_unique": 1,
       "retired_at": null
@@ -2870,7 +2870,7 @@
       "behavior_signal": "我开了皮肤管理店 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2887,7 +2887,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2904,7 +2904,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2921,7 +2921,7 @@
       "behavior_signal": "找铺面 装修 皮肤管理 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2938,7 +2938,7 @@
       "behavior_signal": "皮肤管理 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2955,7 +2955,7 @@
       "behavior_signal": "店址 客流 通勤 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2971,8 +2971,8 @@
       "trigger_event": "同商圈新店分流 / 差评集中 / 核心员工离职或招不到 / 招生季",
       "behavior_signal": "这个月一个新客户都没来",
       "signal_type": "具体求助",
-      "roi": 2.0,
-      "calls": 1,
+      "roi": 0.0,
+      "calls": 2,
       "hits": 2,
       "new_unique": 2,
       "retired_at": null
@@ -2989,7 +2989,7 @@
       "behavior_signal": "皮肤管理 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3006,7 +3006,7 @@
       "behavior_signal": "老客 怎么复购 带来新客",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3023,7 +3023,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3040,7 +3040,7 @@
       "behavior_signal": "招不到护肤师/技术员 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3057,7 +3057,7 @@
       "behavior_signal": "皮肤管理 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3074,7 +3074,7 @@
       "behavior_signal": "皮肤管理 新规 政策 2026 得怎么适配",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3091,7 +3091,7 @@
       "behavior_signal": "皮肤管理店 老客复购怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3176,7 +3176,7 @@
       "behavior_signal": "我开了普拉提工作室 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3193,7 +3193,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3210,7 +3210,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3227,7 +3227,7 @@
       "behavior_signal": "找铺面 装修 普拉提 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3244,7 +3244,7 @@
       "behavior_signal": "普拉提 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3261,7 +3261,7 @@
       "behavior_signal": "店址 客流 通勤 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3278,7 +3278,7 @@
       "behavior_signal": "这个月一个新学员都没报",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3295,7 +3295,7 @@
       "behavior_signal": "普拉提 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3312,7 +3312,7 @@
       "behavior_signal": "老学员 怎么复学 带来新学员",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3329,7 +3329,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3346,7 +3346,7 @@
       "behavior_signal": "招不到导师/教练 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3363,7 +3363,7 @@
       "behavior_signal": "普拉提 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3380,7 +3380,7 @@
       "behavior_signal": "我做普拉提工作室 五年 怎么复购",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3464,8 +3464,8 @@
       "trigger_event": "同商圈新店分流 / 差评集中 / 核心员工离职或招不到 / 招生季",
       "behavior_signal": "老学员 转介绍 活动 怎么跟进",
       "signal_type": "具体求助",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.0,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -3482,7 +3482,7 @@
       "behavior_signal": "我开了高端瑜伽馆 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3499,7 +3499,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3516,7 +3516,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3532,8 +3532,8 @@
       "trigger_event": "房东涨租 / 租约到期 / 二店筹备 / 搬迁窗口",
       "behavior_signal": "找铺面 装修 瑜伽馆 什么时候开工",
       "signal_type": "求报价",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.0,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -3550,7 +3550,7 @@
       "behavior_signal": "瑜伽馆 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3567,7 +3567,7 @@
       "behavior_signal": "店址 客流 通勤 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3584,7 +3584,7 @@
       "behavior_signal": "这个月一个新会员都没来",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3601,7 +3601,7 @@
       "behavior_signal": "高端瑜伽 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3618,7 +3618,7 @@
       "behavior_signal": "老会员 怎么续卡 带来新会员",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3635,7 +3635,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3652,7 +3652,7 @@
       "behavior_signal": "招不到瑜伽老师 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3668,8 +3668,8 @@
       "trigger_event": "同商圈新店分流 / 差评集中 / 核心员工离职或招不到 / 招生季",
       "behavior_signal": "瑜伽馆 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
-      "roi": 1.0,
-      "calls": 1,
+      "roi": 0.0,
+      "calls": 2,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -3686,7 +3686,7 @@
       "behavior_signal": "瑜伽 新规 政策 2026 得怎么适配",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3703,7 +3703,7 @@
       "behavior_signal": "老会员 转介绍 活动 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3788,7 +3788,7 @@
       "behavior_signal": "我开了网球场 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3805,7 +3805,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3822,7 +3822,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3839,7 +3839,7 @@
       "behavior_signal": "找铺面 装修 网球场 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3856,7 +3856,7 @@
       "behavior_signal": "网球场 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3873,7 +3873,7 @@
       "behavior_signal": "店址 客流 车程 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3890,7 +3890,7 @@
       "behavior_signal": "这个月一个新学员都没报",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3907,7 +3907,7 @@
       "behavior_signal": "网球 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3924,7 +3924,7 @@
       "behavior_signal": "老学员 怎么续课 带来新学员",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3941,7 +3941,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3958,7 +3958,7 @@
       "behavior_signal": "招不到网球教练 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3975,7 +3975,7 @@
       "behavior_signal": "网球 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3992,7 +3992,7 @@
       "behavior_signal": "网球 新规 政策 2026 得怎么适配",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4009,7 +4009,7 @@
       "behavior_signal": "我做网球场 五年 怎么续课",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4094,7 +4094,7 @@
       "behavior_signal": "我开了健身私教工作室 选址",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4111,7 +4111,7 @@
       "behavior_signal": "二店开在商场还是街边 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4128,7 +4128,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4145,7 +4145,7 @@
       "behavior_signal": "找铺面 装修 私教工作室 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4162,7 +4162,7 @@
       "behavior_signal": "私教工作室 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4179,7 +4179,7 @@
       "behavior_signal": "店址 客流 通勤 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4196,7 +4196,7 @@
       "behavior_signal": "这个月一个新会员都没来",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4213,7 +4213,7 @@
       "behavior_signal": "健身私教 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4230,7 +4230,7 @@
       "behavior_signal": "老会员 怎么续课 带来新会员",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4247,7 +4247,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4264,7 +4264,7 @@
       "behavior_signal": "招不到私教教练 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4281,7 +4281,7 @@
       "behavior_signal": "我准备开第二家健身私教工作室 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4298,7 +4298,7 @@
       "behavior_signal": "我的私教工作室 续课怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4315,7 +4315,7 @@
       "behavior_signal": "老会员 转介绍 活动 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null

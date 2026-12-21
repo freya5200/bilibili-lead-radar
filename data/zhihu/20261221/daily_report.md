@@ -55,7 +55,7 @@
 
 ## 5. 待补推清单与降级说明
 
-- 待补推：无知乎侧待补推；B1–B5 已推送，B6 收尾提交（本批）已在本地提交，push 待下一次用户会话补推（本次为后台收尾，远端推送需用户在场审批）；`.local/pending` 无待补推。
+- 待补推：无。B1–B6 全部已提交推送（B6 收尾提交在后台完成后于本批补推至 origin/master）；`.local/pending` 无待补推。
 - 详情补全降级：`zhihu creator detail/comments` 仅支持已授权用户本人内容，无法打开其他用户内容详情；本轮 0 次详情调用；已完成队列正文/摘要来自 `zhihu search` 结果，未绕过登录墙。
 - A 层核验：A 层 0 条，无 A 层可抽样 / HEAD 校验；verification_used 0。
 

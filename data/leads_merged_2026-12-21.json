@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T09:02:28.338354+00:00",
+  "generated_at": "2026-12-21T11:49:31.788149+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 109,
+    "runs": 110,
     "candidates": 114,
     "tier_a": 0,
     "tier_b": 12,
@@ -2318,6 +2318,32 @@
         "intent_a": 0,
         "intent_b": 0,
         "intent_c": 0,
+        "pruned_queries_skipped": 2,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-21_114849",
+      "file": "2026-12-21_114849.json",
+      "industry": "网球",
+      "keywords": [
+        "网球场 选址",
+        "网球俱乐部 转让 上海",
+        "网球俱乐部 开业"
+      ],
+      "city_variant": "上海",
+      "generated_at": "2026-12-21T11:48:49.851426+00:00",
+      "stats": {
+        "videos_scanned": 4,
+        "videos_kept": 2,
+        "comments_scanned": 1,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 0,
+        "intent_c": 2,
         "pruned_queries_skipped": 2,
         "duplicates_removed": 0
       }

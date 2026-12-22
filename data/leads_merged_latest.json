@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T05:00:48.454428+00:00",
+  "generated_at": "2026-12-22T07:15:48.313251+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 115,
-    "candidates": 116,
+    "runs": 116,
+    "candidates": 118,
     "tier_a": 0,
     "tier_b": 12,
-    "tier_c": 29,
-    "tier_d": 75,
+    "tier_c": 30,
+    "tier_d": 76,
     "intent_s": 0,
     "intent_a": 0,
-    "intent_b": 0,
-    "intent_c": 2
+    "intent_b": 1,
+    "intent_c": 3
   },
   "by_industry": {
     "医美（轻医美）": 22,
@@ -23,8 +23,8 @@
     "马术俱乐部": 10,
     "普拉提": 10,
     "网球": 9,
+    "摄影·婚纱": 8,
     "高端瑜伽": 7,
-    "摄影·婚纱": 6,
     "健身私教": 4,
     "少儿艺术·音乐": 3,
     "高尔夫": 2,
@@ -32,8 +32,8 @@
   },
   "by_tier": {
     "B": 12,
-    "C": 29,
-    "D": 75
+    "C": 30,
+    "D": 76
   },
   "runs": [
     {
@@ -2477,6 +2477,32 @@
         "pruned_queries_skipped": 2,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-22_071128",
+      "file": "2026-12-22_071128.json",
+      "industry": "摄影·婚纱",
+      "keywords": [
+        "婚纱摄影 开店",
+        "开摄影工作室 成本 武汉",
+        "婚纱摄影 老板"
+      ],
+      "city_variant": "武汉",
+      "generated_at": "2026-12-22T07:11:28.623063+00:00",
+      "stats": {
+        "videos_scanned": 14,
+        "videos_kept": 2,
+        "comments_scanned": 0,
+        "candidates": 2,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 1,
+        "intent_c": 1,
+        "pruned_queries_skipped": 1,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -3270,6 +3296,46 @@
       "tier": "C",
       "first_seen_run": "2026-12-14_011110",
       "last_seen_run": "2026-12-14_011110",
+      "seen_runs": 1
+    },
+    {
+      "username": "旅拍杨阳",
+      "user_url": "https://space.bilibili.com/3707036556593813",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "intent": "B",
+      "intent_evidence": "挑战！婚纱店老板穿女装！陪客户拍婚纱照！",
+      "video_url": "https://www.bilibili.com/video/BV1UVad6XEkP",
+      "video_title": "挑战！婚纱店老板穿女装！陪客户拍婚纱照！",
+      "video_published_at": "2026-09-30",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "摄影·婚纱",
+      "keyword": "婚纱摄影 老板",
+      "scores": {
+        "decision_power": 2,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "账号「旅拍杨阳」疑为婚纱旅拍店老板本人，标题「婚纱店老板穿女装」为挑战内容、未第一人称自述，保留 2 分待核实",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「摄影·婚纱」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "83 天前"
+      },
+      "weighted_score": 58,
+      "tier": "C",
+      "cause": "signal",
+      "purchase": "",
+      "first_seen_run": "2026-12-22_071128",
+      "last_seen_run": "2026-12-22_071128",
       "seen_runs": 1
     },
     {
@@ -4574,6 +4640,46 @@
       "tier": "D",
       "first_seen_run": "2026-12-13_193628",
       "last_seen_run": "2026-12-13_193628",
+      "seen_runs": 1
+    },
+    {
+      "username": "乔拓云网上",
+      "user_url": "https://space.bilibili.com/3546893906872464",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "intent": "C",
+      "intent_evidence": "service_provider：非采购方",
+      "video_url": "https://www.bilibili.com/video/BV1ExUezPEpx",
+      "video_title": "做婚纱旅拍、摄像跟拍的老板，还在用微信零散接待备婚客户吗？这套摄影小程序，可以上架旅拍套餐、展示客片、发放优惠券、线上预约档期，支持拼团裂变，直接沉淀私域",
+      "video_published_at": "2026-12-18",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "摄影·婚纱",
+      "keyword": "婚纱摄影 老板",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 5,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "摄影小程序 SaaS 服务商（旅拍套餐/预约/拼团），非婚纱店老板",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "卖系统不是开店需求",
+        "industry_fit": "明确属于「摄影·婚纱」",
+        "reachability": "主动留联系方式/可立即触达",
+        "freshness": "4 天内，信号新鲜"
+      },
+      "weighted_score": 47,
+      "tier": "D",
+      "cause": "signal",
+      "purchase": "",
+      "first_seen_run": "2026-12-22_071128",
+      "last_seen_run": "2026-12-22_071128",
       "seen_runs": 1
     },
     {

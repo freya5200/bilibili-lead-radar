@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T11:01:05.828323+00:00",
+  "generated_at": "2026-12-22T16:42:15.137727+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 118,
-    "candidates": 121,
+    "runs": 119,
+    "candidates": 122,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 30,
-    "tier_d": 79,
+    "tier_d": 80,
     "intent_s": 0,
     "intent_a": 1,
     "intent_b": 2,
-    "intent_c": 4
+    "intent_c": 5
   },
   "by_industry": {
     "医美（轻医美）": 22,
     "美容院（皮肤管理）": 16,
-    "口腔（牙科）": 14,
+    "口腔（牙科）": 15,
     "少儿 STEM·英语": 12,
     "马术俱乐部": 10,
     "普拉提": 10,
@@ -33,7 +33,7 @@
   "by_tier": {
     "B": 12,
     "C": 30,
-    "D": 79
+    "D": 80
   },
   "runs": [
     {
@@ -2553,6 +2553,32 @@
         "intent_b": 0,
         "intent_c": 4,
         "pruned_queries_skipped": 2,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-22_163618",
+      "file": "2026-12-22_163618.json",
+      "industry": "口腔（牙科）",
+      "keywords": [
+        "开牙科诊所 成本",
+        "口腔诊所 运营 厦门",
+        "口腔诊所 开业"
+      ],
+      "city_variant": "厦门",
+      "generated_at": "2026-12-22T16:36:18.246247+00:00",
+      "stats": {
+        "videos_scanned": 20,
+        "videos_kept": 1,
+        "comments_scanned": 0,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 0,
+        "intent_c": 1,
+        "pruned_queries_skipped": 3,
         "duplicates_removed": 0
       }
     }
@@ -6400,6 +6426,46 @@
       "tier": "D",
       "first_seen_run": "2026-12-13_193633",
       "last_seen_run": "2026-12-13_193633",
+      "seen_runs": 1
+    },
+    {
+      "username": "商业秘境",
+      "user_url": "https://space.bilibili.com/1970131477",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "intent": "C",
+      "intent_evidence": "无采购意图表达",
+      "video_url": "https://www.bilibili.com/video/BV17HWt6KEne",
+      "video_title": "牙科诊所越开越多，为什么很多门店却很难赚到钱？",
+      "video_published_at": "2026-11-09",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "口腔（牙科）",
+      "keyword": "开牙科诊所 成本",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "「商业秘境」商业分析内容号（讲牙科诊所盈利难），非诊所老板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "行业分析不是开店/缺客需求",
+        "industry_fit": "明确属于「口腔（牙科）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "43 天前"
+      },
+      "weighted_score": 41,
+      "tier": "D",
+      "cause": "open",
+      "purchase": "选址评估+开业获客",
+      "first_seen_run": "2026-12-22_163618",
+      "last_seen_run": "2026-12-22_163618",
       "seen_runs": 1
     },
     {

@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T16:42:15.137727+00:00",
+  "generated_at": "2026-12-22T16:45:56.375419+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 119,
-    "candidates": 122,
+    "runs": 120,
+    "candidates": 123,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 30,
-    "tier_d": 80,
+    "tier_d": 81,
     "intent_s": 0,
     "intent_a": 1,
     "intent_b": 2,
-    "intent_c": 5
+    "intent_c": 6
   },
   "by_industry": {
     "医美（轻医美）": 22,
-    "美容院（皮肤管理）": 16,
+    "美容院（皮肤管理）": 17,
     "口腔（牙科）": 15,
     "少儿 STEM·英语": 12,
     "马术俱乐部": 10,
@@ -33,7 +33,7 @@
   "by_tier": {
     "B": 12,
     "C": 30,
-    "D": 80
+    "D": 81
   },
   "runs": [
     {
@@ -2581,6 +2581,32 @@
         "pruned_queries_skipped": 3,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-22_164252",
+      "file": "2026-12-22_164252.json",
+      "industry": "美容院（皮肤管理）",
+      "keywords": [
+        "美容院 亏损",
+        "美容院 闭店 长沙",
+        "美容院 招合伙人"
+      ],
+      "city_variant": "长沙",
+      "generated_at": "2026-12-22T16:42:52.032182+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 8,
+        "comments_scanned": 16,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 1,
+        "intent_c": 18,
+        "pruned_queries_skipped": 1,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -4866,6 +4892,46 @@
       "tier": "D",
       "first_seen_run": "2026-12-14_011110",
       "last_seen_run": "2026-12-14_011110",
+      "seen_runs": 1
+    },
+    {
+      "username": "AI美业大脑",
+      "user_url": "https://space.bilibili.com/3707053262506730",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "intent": "C",
+      "intent_evidence": "service_provider：非采购方",
+      "video_url": "https://www.bilibili.com/video/BV1njUazaEKr",
+      "video_title": "美容院复购难做，别只靠打折！一套闲环运营，让顾客主动反复到店",
+      "video_published_at": "2026-12-21",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 亏损",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1 天内，信号新鲜"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "cause": "turn",
+      "purchase": "诊断+选址/获客",
+      "first_seen_run": "2026-12-22_164252",
+      "last_seen_run": "2026-12-22_164252",
       "seen_runs": 1
     },
     {

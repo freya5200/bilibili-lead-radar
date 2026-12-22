@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T02:11:28.699480+00:00",
+  "generated_at": "2026-12-22T02:13:28.150770+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 112,
+    "runs": 113,
     "candidates": 116,
     "tier_a": 0,
     "tier_b": 12,
@@ -2398,6 +2398,32 @@
         "intent_c": 8,
         "pruned_queries_skipped": 2,
         "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-22_021306",
+      "file": "2026-12-22_021306.json",
+      "industry": "少儿艺术·音乐",
+      "keywords": [
+        "少儿艺术培训 开店",
+        "音乐机构 创业 杭州",
+        "少儿艺术培训 装修"
+      ],
+      "city_variant": "杭州",
+      "generated_at": "2026-12-22T02:13:06.255356+00:00",
+      "stats": {
+        "videos_scanned": 0,
+        "videos_kept": 4,
+        "comments_scanned": 3,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 0,
+        "intent_c": 2,
+        "pruned_queries_skipped": 2,
+        "duplicates_removed": 1
       }
     }
   ],

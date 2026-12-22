@@ -1,28 +1,28 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T13:04:22.326524+00:00",
+  "generated_at": "2026-12-22T02:11:28.699480+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 111,
-    "candidates": 114,
+    "runs": 112,
+    "candidates": 116,
     "tier_a": 0,
     "tier_b": 12,
     "tier_c": 29,
-    "tier_d": 73,
+    "tier_d": 75,
     "intent_s": 0,
     "intent_a": 0,
     "intent_b": 0,
-    "intent_c": 0
+    "intent_c": 2
   },
   "by_industry": {
     "医美（轻医美）": 22,
     "美容院（皮肤管理）": 16,
     "口腔（牙科）": 14,
     "少儿 STEM·英语": 12,
+    "马术俱乐部": 10,
     "普拉提": 10,
     "网球": 9,
-    "马术俱乐部": 8,
     "高端瑜伽": 7,
     "摄影·婚纱": 6,
     "健身私教": 4,
@@ -33,7 +33,7 @@
   "by_tier": {
     "B": 12,
     "C": 29,
-    "D": 73
+    "D": 75
   },
   "runs": [
     {
@@ -2373,6 +2373,32 @@
         "pruned_queries_skipped": 2,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-22_021048",
+      "file": "2026-12-22_021048.json",
+      "industry": "马术俱乐部",
+      "keywords": [
+        "开马术俱乐部 成本",
+        "马术 投资 广州",
+        "马术俱乐部 招聘 店长"
+      ],
+      "city_variant": "广州",
+      "generated_at": "2026-12-22T02:10:48.466561+00:00",
+      "stats": {
+        "videos_scanned": 0,
+        "videos_kept": 8,
+        "comments_scanned": 6,
+        "candidates": 2,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 0,
+        "intent_c": 8,
+        "pruned_queries_skipped": 2,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -4033,6 +4059,46 @@
       "seen_runs": 1
     },
     {
+      "username": "潇骏马术俱乐部",
+      "user_url": "https://space.bilibili.com/1927924924",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "intent": "C",
+      "intent_evidence": "service_provider：非采购方",
+      "video_url": "https://www.bilibili.com/video/BV1KwSwzWEg7",
+      "video_title": "山西应用科技学院，山西工商学院，潇骏马术俱乐部",
+      "video_published_at": "2026-12-21",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "开马术俱乐部 成本",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 4,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「马术俱乐部」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1 天内，信号新鲜"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "cause": "open",
+      "purchase": "选址评估+开业获客",
+      "first_seen_run": "2026-12-22_021048",
+      "last_seen_run": "2026-12-22_021048",
+      "seen_runs": 1
+    },
+    {
       "username": "糖糖的日常",
       "user_url": "https://space.bilibili.com/1914527355",
       "role": "video_author",
@@ -4066,6 +4132,46 @@
       "tier": "D",
       "first_seen_run": "2026-12-13_200020",
       "last_seen_run": "2026-12-13_200020",
+      "seen_runs": 1
+    },
+    {
+      "username": "纵横马术学院",
+      "user_url": "https://space.bilibili.com/3706944646810347",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "intent": "C",
+      "intent_evidence": "service_provider：非采购方",
+      "video_url": "https://www.bilibili.com/video/BV11D1LzpE9p",
+      "video_title": "2026龙马同心挑战赛50/80/90cm｜纵横马术首日赛场瞬间记录 #北京马术培训价格 #成人马术 #北京马术推荐 #附近马术俱乐部推荐",
+      "video_published_at": "2026-11-29",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "开马术俱乐部 成本",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 4,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「马术俱乐部」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "23 天内，信号新鲜"
+      },
+      "weighted_score": 49,
+      "tier": "D",
+      "cause": "open",
+      "purchase": "选址评估+开业获客",
+      "first_seen_run": "2026-12-22_021048",
+      "last_seen_run": "2026-12-22_021048",
       "seen_runs": 1
     },
     {

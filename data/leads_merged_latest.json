@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T16:45:56.375419+00:00",
+  "generated_at": "2026-12-23T01:52:30.564409+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 120,
+    "runs": 121,
     "candidates": 123,
     "tier_a": 0,
     "tier_b": 12,
@@ -2606,6 +2606,32 @@
         "intent_c": 18,
         "pruned_queries_skipped": 1,
         "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-23_015047",
+      "file": "2026-12-23_015047.json",
+      "industry": "普拉提",
+      "keywords": [
+        "普拉提 创业",
+        "普拉提工作室 选址 北京",
+        "普拉提馆 招聘 店长"
+      ],
+      "city_variant": "北京",
+      "generated_at": "2026-12-23T01:50:47.029371+00:00",
+      "stats": {
+        "videos_scanned": 7,
+        "videos_kept": 3,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 0,
+        "intent_c": 1,
+        "pruned_queries_skipped": 4,
+        "duplicates_removed": 2
       }
     }
   ],

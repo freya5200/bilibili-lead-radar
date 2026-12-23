@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T11:01:00.198835+00:00",
+  "generated_at": "2026-12-23T13:01:28.373245+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 126,
+    "runs": 127,
     "candidates": 123,
     "tier_a": 0,
     "tier_b": 12,
@@ -2761,6 +2761,32 @@
         "intent_b": 0,
         "intent_c": 2,
         "pruned_queries_skipped": 2,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-23_130110",
+      "file": "2026-12-23_130110.json",
+      "industry": "少儿 STEM·英语",
+      "keywords": [
+        "少儿教育 创业",
+        "少儿英语 招生 南京",
+        "少儿英语培训 转让"
+      ],
+      "city_variant": "南京",
+      "generated_at": "2026-12-23T13:01:10.080069+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 4,
+        "comments_scanned": 1,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 0,
+        "intent_c": 3,
+        "pruned_queries_skipped": 1,
         "duplicates_removed": 0
       }
     }

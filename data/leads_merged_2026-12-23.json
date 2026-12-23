@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T13:01:28.373245+00:00",
+  "generated_at": "2026-12-23T16:59:01.141423+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 127,
-    "candidates": 123,
+    "runs": 128,
+    "candidates": 124,
     "tier_a": 0,
-    "tier_b": 12,
+    "tier_b": 13,
     "tier_c": 30,
     "tier_d": 81,
     "intent_s": 0,
     "intent_a": 1,
-    "intent_b": 2,
+    "intent_b": 3,
     "intent_c": 6
   },
   "by_industry": {
@@ -25,13 +25,13 @@
     "网球": 9,
     "摄影·婚纱": 8,
     "高端瑜伽": 7,
-    "健身私教": 4,
+    "健身私教": 5,
     "高端宠物": 4,
     "少儿艺术·音乐": 3,
     "高尔夫": 2
   },
   "by_tier": {
-    "B": 12,
+    "B": 13,
     "C": 30,
     "D": 81
   },
@@ -2789,6 +2789,32 @@
         "pruned_queries_skipped": 1,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-23_165747",
+      "file": "2026-12-23_165747.json",
+      "industry": "健身私教",
+      "keywords": [
+        "健身 创业",
+        "健身工作室 选址 武汉",
+        "健身工作室 开业"
+      ],
+      "city_variant": "武汉",
+      "generated_at": "2026-12-23T16:57:47.459023+00:00",
+      "stats": {
+        "videos_scanned": 15,
+        "videos_kept": 7,
+        "comments_scanned": 5,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 1,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 1,
+        "intent_c": 8,
+        "pruned_queries_skipped": 4,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -3078,6 +3104,46 @@
       "tier": "B",
       "first_seen_run": "2026-12-14_032530",
       "last_seen_run": "2026-12-14_032530",
+      "seen_runs": 1
+    },
+    {
+      "username": "噢你米米",
+      "user_url": "https://space.bilibili.com/3493292641618844",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "intent": "B",
+      "intent_evidence": "自述刚开健身工作室（深圳），新店通常马上有获客/选址需求",
+      "video_url": "https://www.bilibili.com/video/BV11eU2zjEqm",
+      "video_title": "情侣创业｜我们在深圳开了健身工作室",
+      "video_published_at": "2026-12-23",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "健身私教",
+      "keyword": "健身 创业",
+      "scores": {
+        "decision_power": 4,
+        "pay_capacity": 3,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "标题第一人称自述「我们在深圳开了健身工作室」（2026-12-23 发布，播放 261/赞 5，已核实 BV11eU2zjEqm），夫妻店老板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「健身私教」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "0 天内，信号新鲜"
+      },
+      "weighted_score": 69,
+      "tier": "B",
+      "cause": "open",
+      "purchase": "选址评估+开业获客",
+      "first_seen_run": "2026-12-23_165747",
+      "last_seen_run": "2026-12-23_165747",
       "seen_runs": 1
     },
     {

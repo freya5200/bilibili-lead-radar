@@ -1,12 +1,12 @@
 {
   "schema_version": "1.1",
-  "run_id": "20261223_094427",
-  "generated_at": "2026-12-23T09:44:27+08:00",
+  "run_id": "20261223_110219",
+  "generated_at": "2026-12-23T11:02:19+08:00",
   "source": "zhihu",
   "recent_days": 14,
-  "cutoff": "2026-12-09T09:44:27+08:00",
-  "batch": "B1",
-  "vocab_version": "v42",
+  "cutoff": "2026-12-09T11:02:19+08:00",
+  "batch": "B2",
+  "vocab_version": "v43",
   "quota_used_total": 36,
   "breaker_state": "closed",
   "verification_used": 0,
@@ -19,8 +19,8 @@
   },
   "queries": [
     {
-      "q": "我开了轻医美诊所 选址",
-      "industry_code": "01",
+      "q": "我开了皮肤管理店 选址",
+      "industry_code": "03",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -32,7 +32,7 @@
     },
     {
       "q": "二店开在商场还是街边 我怎么选",
-      "industry_code": "01",
+      "industry_code": "03",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -44,19 +44,7 @@
     },
     {
       "q": "房租涨了三成 要不要续租",
-      "industry_code": "01",
-      "signal_family": "S1",
-      "source": "template",
-      "enabled_at": "2026-12-16",
-      "calls": 1,
-      "items": 10,
-      "hits": 1,
-      "roi": 0.0,
-      "new_unique": 1
-    },
-    {
-      "q": "找铺面 装修 什么时候开工",
-      "industry_code": "01",
+      "industry_code": "03",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -67,8 +55,20 @@
       "new_unique": 0
     },
     {
-      "q": "医美 搬迁 换地铺 怎么考虑",
-      "industry_code": "01",
+      "q": "找铺面 装修 皮肤管理 什么时候开工",
+      "industry_code": "03",
+      "signal_family": "S1",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "皮肤管理 搬迁 换地铺 怎么考虑",
+      "industry_code": "03",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -80,7 +80,7 @@
     },
     {
       "q": "店址 客流 通勤 我怎么选",
-      "industry_code": "01",
+      "industry_code": "03",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -91,8 +91,8 @@
       "new_unique": 0
     },
     {
-      "q": "这个月一个新客户都没招到",
-      "industry_code": "01",
+      "q": "这个月一个新客户都没来",
+      "industry_code": "03",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -103,8 +103,8 @@
       "new_unique": 2
     },
     {
-      "q": "轻医美 获客 投流 怎么做",
-      "industry_code": "01",
+      "q": "皮肤管理 获客 抖音 小红书 怎么做",
+      "industry_code": "03",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -115,8 +115,8 @@
       "new_unique": 0
     },
     {
-      "q": "老客户 怎么推荐 带来新客户",
-      "industry_code": "01",
+      "q": "老客 怎么复购 带来新客",
+      "industry_code": "03",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -128,7 +128,7 @@
     },
     {
       "q": "私域 复购 怎么留住",
-      "industry_code": "01",
+      "industry_code": "03",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -139,8 +139,32 @@
       "new_unique": 0
     },
     {
-      "q": "设备什么时候采购 我在纠结",
-      "industry_code": "01",
+      "q": "招不到护肤师/技术员 怎么办",
+      "industry_code": "03",
+      "signal_family": "S2",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "皮肤管理 团购 评价 转化低 怎么办",
+      "industry_code": "03",
+      "signal_family": "S2",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "皮肤管理 新规 政策 2026 得怎么适配",
+      "industry_code": "03",
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -151,8 +175,8 @@
       "new_unique": 0
     },
     {
-      "q": "我做美容馆 五年 怎么复购",
-      "industry_code": "01",
+      "q": "皮肤管理店 老客复购怎么提",
+      "industry_code": "03",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -163,32 +187,8 @@
       "new_unique": 0
     },
     {
-      "q": "我的皮肤管理店 客单价怎么提",
-      "industry_code": "01",
-      "signal_family": "S2",
-      "source": "template",
-      "enabled_at": "2026-12-16",
-      "calls": 1,
-      "items": 10,
-      "hits": 0,
-      "roi": 0.0,
-      "new_unique": 0
-    },
-    {
-      "q": "新店仪器 预算 我在算",
-      "industry_code": "01",
-      "signal_family": "S3",
-      "source": "template",
-      "enabled_at": "2026-12-16",
-      "calls": 1,
-      "items": 10,
-      "hits": 0,
-      "roi": 0.0,
-      "new_unique": 0
-    },
-    {
-      "q": "我准备开第四家轻医美诊所 怎么选址",
-      "industry_code": "01",
+      "q": "我准备开第五家皮肤管理店 怎么选址",
+      "industry_code": "03",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -199,8 +199,8 @@
       "new_unique": 0
     },
     {
-      "q": "轻医美 老客转介绍怎么提",
-      "industry_code": "01",
+      "q": "皮肤管理店 老客转介绍怎么提",
+      "industry_code": "03",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -212,20 +212,8 @@
     },
     {
       "q": "新店装修 预算 我在控",
-      "industry_code": "01",
+      "industry_code": "03",
       "signal_family": "S3",
-      "source": "template",
-      "enabled_at": "2026-12-16",
-      "calls": 1,
-      "items": 10,
-      "hits": 1,
-      "roi": 0.0,
-      "new_unique": 1
-    },
-    {
-      "q": "老客户 转介绍 活动 怎么跟进",
-      "industry_code": "01",
-      "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
       "calls": 1,
@@ -235,8 +223,20 @@
       "new_unique": 0
     },
     {
-      "q": "我开了口腔诊所 选址",
-      "industry_code": "02",
+      "q": "老客户 转介绍 活动 怎么跟进",
+      "industry_code": "03",
+      "signal_family": "S2",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 1,
+      "roi": 0.0,
+      "new_unique": 1
+    },
+    {
+      "q": "我开了普拉提工作室 选址",
+      "industry_code": "04",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -248,7 +248,7 @@
     },
     {
       "q": "二店开在商场还是街边 我怎么选",
-      "industry_code": "02",
+      "industry_code": "04",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -260,7 +260,7 @@
     },
     {
       "q": "房租涨了三成 要不要续租",
-      "industry_code": "02",
+      "industry_code": "04",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -271,8 +271,8 @@
       "new_unique": 0
     },
     {
-      "q": "找铺面 装修 种植系统 什么时候开工",
-      "industry_code": "02",
+      "q": "找铺面 装修 普拉提 什么时候开工",
+      "industry_code": "04",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -283,8 +283,8 @@
       "new_unique": 0
     },
     {
-      "q": "口腔 搬迁 换地铺 怎么考虑",
-      "industry_code": "02",
+      "q": "普拉提 搬迁 换地铺 怎么考虑",
+      "industry_code": "04",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -295,8 +295,8 @@
       "new_unique": 0
     },
     {
-      "q": "店址 客流 车程 我怎么选",
-      "industry_code": "02",
+      "q": "店址 客流 通勤 我怎么选",
+      "industry_code": "04",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -307,8 +307,8 @@
       "new_unique": 0
     },
     {
-      "q": "这个月一个新病人都没下来",
-      "industry_code": "02",
+      "q": "这个月一个新学员都没报",
+      "industry_code": "04",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -319,8 +319,8 @@
       "new_unique": 0
     },
     {
-      "q": "口腔 获客 抖音 小红书 怎么做",
-      "industry_code": "02",
+      "q": "普拉提 获客 抖音 小红书 怎么做",
+      "industry_code": "04",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -331,8 +331,8 @@
       "new_unique": 0
     },
     {
-      "q": "老患者 怎么复查 带来新患者",
-      "industry_code": "02",
+      "q": "老学员 怎么复学 带来新学员",
+      "industry_code": "04",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -343,8 +343,8 @@
       "new_unique": 0
     },
     {
-      "q": "私域 复购 怎么跟进",
-      "industry_code": "02",
+      "q": "私域 复购 怎么留住",
+      "industry_code": "04",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -355,8 +355,8 @@
       "new_unique": 0
     },
     {
-      "q": "招不到正畸师 怎么办",
-      "industry_code": "02",
+      "q": "招不到导师/教练 怎么办",
+      "industry_code": "04",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -367,9 +367,9 @@
       "new_unique": 0
     },
     {
-      "q": "开业招聘合作 什么时候排",
-      "industry_code": "02",
-      "signal_family": "S3",
+      "q": "普拉提 团购 评价 转化低 怎么办",
+      "industry_code": "04",
+      "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
       "calls": 1,
@@ -379,9 +379,9 @@
       "new_unique": 0
     },
     {
-      "q": "展会培训合作 我去不去",
-      "industry_code": "02",
-      "signal_family": "S3",
+      "q": "我做普拉提工作室 五年 怎么复购",
+      "industry_code": "04",
+      "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
       "calls": 1,
@@ -391,20 +391,8 @@
       "new_unique": 0
     },
     {
-      "q": "新店器械 预算 我在算",
-      "industry_code": "02",
-      "signal_family": "S3",
-      "source": "template",
-      "enabled_at": "2026-12-16",
-      "calls": 1,
-      "items": 10,
-      "hits": 0,
-      "roi": 0.0,
-      "new_unique": 0
-    },
-    {
-      "q": "我准备开第四家口腔诊所 怎么选址",
-      "industry_code": "02",
+      "q": "我准备开第三家普拉提工作室 怎么选址",
+      "industry_code": "04",
       "signal_family": "S1",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -415,8 +403,20 @@
       "new_unique": 0
     },
     {
-      "q": "口腔 老客转介绍怎么提",
-      "industry_code": "02",
+      "q": "我准备开第五家普拉提工作室 怎么选址",
+      "industry_code": "04",
+      "signal_family": "S1",
+      "source": "template",
+      "enabled_at": "2026-12-16",
+      "calls": 1,
+      "items": 10,
+      "hits": 0,
+      "roi": 0.0,
+      "new_unique": 0
+    },
+    {
+      "q": "普拉提工作室 老学员转介绍怎么提",
+      "industry_code": "04",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -428,7 +428,7 @@
     },
     {
       "q": "新店装修 预算 我在控",
-      "industry_code": "02",
+      "industry_code": "04",
       "signal_family": "S3",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -439,8 +439,8 @@
       "new_unique": 0
     },
     {
-      "q": "老客户 转介绍 活动 怎么跟进",
-      "industry_code": "02",
+      "q": "老学员 转介绍 活动 怎么跟进",
+      "industry_code": "04",
       "signal_family": "S2",
       "source": "template",
       "enabled_at": "2026-12-16",
@@ -453,20 +453,20 @@
   ],
   "by_industry": [
     {
-      "industry_code": "01",
-      "industry": "医美（轻医美）",
+      "industry_code": "03",
+      "industry": "美容院（皮肤管理）",
       "planned": 320,
       "used": 18,
       "items_scanned": 180,
       "tier_a": 0,
       "tier_b": 0,
       "tier_c": 0,
-      "tier_d": 4
+      "tier_d": 3
     },
     {
-      "industry_code": "02",
-      "industry": "口腔（牙科）",
-      "planned": 320,
+      "industry_code": "04",
+      "industry": "普拉提",
+      "planned": 256,
       "used": 18,
       "items_scanned": 180,
       "tier_a": 0,
@@ -477,27 +477,27 @@
   ],
   "candidates": [
     {
-      "username": "富士国际语学院",
+      "username": "壹玖纵横",
       "user_url": null,
       "author_headline": "",
-      "author_badge": "",
+      "author_badge": "已认证机构号",
       "role": "",
       "author_kind": "unknown",
       "content_type": "article",
-      "content_id": "-3574221809784448211",
-      "content_title": "东京房价「崩了」,为什么房租还在涨?",
-      "content_url": "https://zhuanlan.zhihu.com/p/2118664211614254733",
-      "content_excerpt": "东京房价「崩了」，为什么房租还在涨？\n先把两个数字放在一起。一个在跌，一个在涨。这不矛盾，但「崩了」这个说法，需要打折扣。\n2026 年 11 月，东京都心六区 70㎡ 二手公寓平均挂牌价 1.7146 亿日元，环比 -2.1%，连续 7 ",
-      "content_published_at": "2026-12-23T08:46:06+08:00",
-      "content_updated_at": "2026-12-23T08:46:06+08:00",
+      "content_id": "9073830048983211302",
+      "content_title": "2026年复购率低、老客户留不住?利他模式或许是破局关键",
+      "content_url": "https://zhuanlan.zhihu.com/p/2119020360788190745",
+      "content_excerpt": "你有没有算过一笔账：获取一个新客户的成本，是留住一个老客户的5倍。可现实是，很多老板把80%的精力花在拉新上，老客户却像沙子一样从指缝溜走。\n我见过一位餐饮老板，开业三个月天天排队，半年后门可罗雀。他跟我说：“产品没变、价格没涨，人就是不来",
+      "content_published_at": "2026-12-23T10:44:10+08:00",
+      "content_updated_at": "2026-12-23T10:44:10+08:00",
       "age_days": 0,
       "votes": 0,
       "comments": 0,
       "authority_level": "2",
       "contact_hint": null,
-      "industry": "医美（轻医美）",
-      "industry_code": "01",
-      "keyword": "房租涨了三成 要不要续租",
+      "industry": "美容院（皮肤管理）",
+      "industry_code": "03",
+      "keyword": "这个月一个新客户都没来",
       "scores": {
         "need": 30,
         "payment": 25,
@@ -515,10 +515,10 @@
       ],
       "weighted_score": 75,
       "tier": "d",
-      "author_id": "9676c77d8212fe2bdacf80b4eae3b328ebf7fdbd",
-      "signal_family": "S1",
+      "author_id": "9c344743b065cc9c1bef6744fad65f4e10bd9b6f",
+      "signal_family": "S2",
       "decision_maker_evidence": "表达开店/选址/获客动作，身份未自述",
-      "suggested_angle": "问选址与装修进度",
+      "suggested_angle": "问咨询转化与复购",
       "published_at_confidence": "high",
       "published_at_conflict": false,
       "dedup": {
@@ -528,148 +528,97 @@
       }
     },
     {
-      "username": "奥凯工业品电商",
+      "username": "黑增老祖",
       "user_url": null,
       "author_headline": "",
       "author_badge": "",
       "role": "",
       "author_kind": "unknown",
       "content_type": "article",
-      "content_id": "3628449526160314437",
-      "content_title": "工厂AI获客/工厂AI获客,卡住老板的真是工具吗?找不到、不敢用、不会用你中了几个?",
-      "content_url": "https://zhuanlan.zhihu.com/p/2118651856327135960",
-      "content_excerpt": "开头结论：同样是工厂AI获客，有的工厂真能出询盘，有的尝试了一年都没有一条线索。原因出在哪？其实不是工具不行，而是找不到、不敢用、不会用这3层错位把工厂老板给挡住了。今天就把这3层讲清楚，再讲怎么做。\n【一句话定义】工厂AI获客，是把AI嵌",
-      "content_published_at": "2026-12-23T09:26:53+08:00",
-      "content_updated_at": "2026-12-23T09:26:53+08:00",
+      "content_id": "4078325913705278434",
+      "content_title": "忙了一天,微信里一个新咨询都没有?先做三查",
+      "content_url": "https://zhuanlan.zhihu.com/p/2118958202494702736",
+      "content_excerpt": "晚上刷微信，全是老客售后和供应商，没有一个新面孔问价。白天忙得脚不沾地，客户却一个没多。\n判断先放前面：忙的是生意，不一定是获客。一天的时间分三类：交付（做已成交的活）、救火（售后、催款、对供应商）、获客（只对还没买的人有用的事）。多数经营",
+      "content_published_at": "2026-12-23T06:38:00+08:00",
+      "content_updated_at": "2026-12-23T06:38:00+08:00",
       "age_days": 0,
+      "votes": 0,
+      "comments": 0,
+      "authority_level": "2",
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "industry_code": "03",
+      "keyword": "这个月一个新客户都没来",
+      "scores": {
+        "need": 30,
+        "payment": 25,
+        "authority": 0,
+        "freshness": 15,
+        "reachability": 5
+      },
+      "reasons": [
+        "需求强度 30：含明确开店/选址/获客/跟进动作",
+        "付费证据 25：说预算/租金/装修/设备/采购/价格/成交",
+        "决策人身份 0：昵称/签名无门店、职务或自述",
+        "时效性 15：距今 0 天，按公式计",
+        "可达性 5：有公开昵称/签名，可站内沟通；未返回主页 URL"
+      ],
+      "weighted_score": 75,
+      "tier": "d",
+      "author_id": "b7415e4e8f81fe2bc4a90c08d3a1bcd418313c1e",
+      "signal_family": "S2",
+      "decision_maker_evidence": "表达开店/选址/获客动作，身份未自述",
+      "suggested_angle": "问咨询转化与复购",
+      "published_at_confidence": "high",
+      "published_at_conflict": false,
+      "dedup": {
+        "l1": false,
+        "l2": false,
+        "l3": false
+      }
+    },
+    {
+      "username": "高畅讲家居AI增长",
+      "user_url": null,
+      "author_headline": "lgfdoudp",
+      "author_badge": "",
+      "role": "",
+      "author_kind": "unknown",
+      "content_type": "article",
+      "content_id": "935406523973493683",
+      "content_title": "全屋定制门店如何运营老客户转介绍?",
+      "content_url": "https://zhuanlan.zhihu.com/p/2116113155386614879",
+      "content_excerpt": "三、老客户不是“资源”，是需要被持续喂养的“关系”\n很多门店对老客户的做法是“签单前热情，签单后失联”。转介绍的前提是客户还记着你、信任你。维系不是靠群发，是靠低频但有信息增量的触达。\n具体怎么做？每季度做一次“老客户专属内容推送”，注意不",
+      "content_published_at": "2026-12-15T10:11:58+08:00",
+      "content_updated_at": "2026-12-15T10:11:58+08:00",
+      "age_days": 8,
       "votes": 0,
       "comments": 0,
       "authority_level": "3",
       "contact_hint": null,
-      "industry": "医美（轻医美）",
-      "industry_code": "01",
-      "keyword": "这个月一个新客户都没招到",
+      "industry": "美容院（皮肤管理）",
+      "industry_code": "03",
+      "keyword": "老客户 转介绍 活动 怎么跟进",
       "scores": {
         "need": 30,
         "payment": 25,
         "authority": 0,
-        "freshness": 15,
+        "freshness": 6,
         "reachability": 5
       },
       "reasons": [
         "需求强度 30：含明确开店/选址/获客/跟进动作",
         "付费证据 25：说预算/租金/装修/设备/采购/价格/成交",
         "决策人身份 0：昵称/签名无门店、职务或自述",
-        "时效性 15：距今 0 天，按公式计",
+        "时效性 6：距今 8 天，按公式计",
         "可达性 5：有公开昵称/签名，可站内沟通；未返回主页 URL"
       ],
-      "weighted_score": 75,
+      "weighted_score": 66,
       "tier": "d",
-      "author_id": "8da1bad9a28c0475a9b7894b6240c0435eacb401",
+      "author_id": "31952ef046d1a03732e30be286f802fe05ebe56f",
       "signal_family": "S2",
       "decision_maker_evidence": "表达开店/选址/获客动作，身份未自述",
-      "suggested_angle": "问获客与复购来源",
-      "published_at_confidence": "high",
-      "published_at_conflict": false,
-      "dedup": {
-        "l1": false,
-        "l2": false,
-        "l3": false
-      }
-    },
-    {
-      "username": "引领者Louis",
-      "user_url": null,
-      "author_headline": "",
-      "author_badge": "互联网/信息技术行业 从业者",
-      "role": "",
-      "author_kind": "unknown",
-      "content_type": "answer",
-      "content_id": "-8483436765738040785",
-      "content_title": "销售获客资源从哪里来?",
-      "content_url": "https://www.zhihu.com/question/502954808/answer/2118999202604791098",
-      "content_excerpt": "在网上：知乎、公众号里，总能看到有人问同一个问题：销售到底怎么获客？而这种获客肯定都是跟ToG、ToB领域相关的，一定不是ToC。提问题的人也不把这个内容写清楚，我在这里补充清楚好了。\n这种问题问的人多，说明这个问题卡住了不少人。但这是个很",
-      "content_published_at": "2026-12-23T09:19:39+08:00",
-      "content_updated_at": "2026-12-23T09:19:39+08:00",
-      "age_days": 0,
-      "votes": 0,
-      "comments": 0,
-      "authority_level": "2",
-      "contact_hint": null,
-      "industry": "医美（轻医美）",
-      "industry_code": "01",
-      "keyword": "这个月一个新客户都没招到",
-      "scores": {
-        "need": 30,
-        "payment": 25,
-        "authority": 0,
-        "freshness": 15,
-        "reachability": 5
-      },
-      "reasons": [
-        "需求强度 30：含明确开店/选址/获客/跟进动作",
-        "付费证据 25：说预算/租金/装修/设备/采购/价格/成交",
-        "决策人身份 0：昵称/签名无门店、职务或自述",
-        "时效性 15：距今 0 天，按公式计",
-        "可达性 5：有公开昵称/签名，可站内沟通；未返回主页 URL"
-      ],
-      "weighted_score": 75,
-      "tier": "d",
-      "author_id": "278dc9b47c3f421b0fb5ccd8ff1403ba04781509",
-      "signal_family": "S2",
-      "decision_maker_evidence": "表达开店/选址/获客动作，身份未自述",
-      "suggested_angle": "问获客与复购来源",
-      "published_at_confidence": "high",
-      "published_at_conflict": false,
-      "dedup": {
-        "l1": false,
-        "l2": false,
-        "l3": false
-      }
-    },
-    {
-      "username": "金生吉赵工",
-      "user_url": null,
-      "author_headline": "",
-      "author_badge": "",
-      "role": "",
-      "author_kind": "unknown",
-      "content_type": "answer",
-      "content_id": "1611465066923067575",
-      "content_title": "为什么大多数人在装修的时候都会超预算,有哪些制定装修预算的技巧和经验值得分享?",
-      "content_url": "https://www.zhihu.com/question/14562407017/answer/2118820365510112915",
-      "content_excerpt": "先说结论：装修超预算不是最后一步才发生的，多数在报价单头几行就埋好了。能压住超支的只有两件事，把钱分成三层、把每次变更做成书面单；缺一样，返工一次就得停 3 天工。\n我在北京做墙面这些年，业主拿着报价单来问，最怕的不是花多少钱，是心里没底、",
-      "content_published_at": "2026-12-22T21:29:00+08:00",
-      "content_updated_at": "2026-12-22T21:29:00+08:00",
-      "age_days": 1,
-      "votes": 1,
-      "comments": 0,
-      "authority_level": "4",
-      "contact_hint": null,
-      "industry": "医美（轻医美）",
-      "industry_code": "01",
-      "keyword": "新店装修 预算 我在控",
-      "scores": {
-        "need": 30,
-        "payment": 25,
-        "authority": 0,
-        "freshness": 14,
-        "reachability": 5
-      },
-      "reasons": [
-        "需求强度 30：含明确开店/选址/获客/跟进动作",
-        "付费证据 25：说预算/租金/装修/设备/采购/价格/成交",
-        "决策人身份 0：昵称/签名无门店、职务或自述；与消费/测评信号冲突，取低",
-        "时效性 14：距今 1 天，按公式计",
-        "可达性 5：有公开昵称/签名，可站内沟通；未返回主页 URL",
-        "score_conflict：消费/测评信号与经营身份信号冲突，身份维取低"
-      ],
-      "weighted_score": 74,
-      "tier": "d",
-      "author_id": "4d809d13f8ab6e7c460e9175ed057be08366be90",
-      "signal_family": "S3",
-      "decision_maker_evidence": "表达开店/选址/获客动作，身份未自述",
-      "suggested_angle": "问设备采购与开业时间",
+      "suggested_angle": "问咨询转化与复购",
       "published_at_confidence": "high",
       "published_at_conflict": false,
       "dedup": {
@@ -682,11 +631,11 @@
   "totals": {
     "queries": 36,
     "items_scanned": 360,
-    "candidates": 4,
+    "candidates": 3,
     "tier_a": 0,
     "tier_b": 0,
     "tier_c": 0,
-    "tier_d": 4
+    "tier_d": 3
   },
   "errors": []
 }

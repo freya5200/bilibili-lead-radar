@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T01:52:30.564409+00:00",
+  "generated_at": "2026-12-23T03:01:33.528754+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 121,
+    "runs": 122,
     "candidates": 123,
     "tier_a": 0,
     "tier_b": 12,
@@ -2632,6 +2632,32 @@
         "intent_c": 1,
         "pruned_queries_skipped": 4,
         "duplicates_removed": 2
+      }
+    },
+    {
+      "run_id": "2026-12-23_030053",
+      "file": "2026-12-23_030053.json",
+      "industry": "高端瑜伽",
+      "keywords": [
+        "高端瑜伽 创业",
+        "高端瑜伽 选址 上海",
+        "瑜伽馆 装修"
+      ],
+      "city_variant": "上海",
+      "generated_at": "2026-12-23T03:00:53.156498+00:00",
+      "stats": {
+        "videos_scanned": 3,
+        "videos_kept": 5,
+        "comments_scanned": 9,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 0,
+        "intent_c": 8,
+        "pruned_queries_skipped": 3,
+        "duplicates_removed": 0
       }
     }
   ],

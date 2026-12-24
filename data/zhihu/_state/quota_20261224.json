@@ -1,14 +1,17 @@
 {
   "date": "2026-12-24",
-  "batch": "B2",
-  "used_total": 72,
+  "batch": "B3",
+  "used_total": 126,
   "used_by_industry": {
     "01": 18,
     "02": 18,
     "03": 18,
-    "04": 18
+    "04": 18,
+    "05": 18,
+    "06": 18,
+    "11": 18
   },
   "buffer_used": 0,
   "breaker_state": "closed",
-  "updated_at": "2026-12-24T11:27:26+08:00"
+  "updated_at": "2026-12-24T13:11:35+08:00"
 }

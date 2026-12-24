@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T15:47:57.780362+00:00",
+  "generated_at": "2026-12-24T15:49:10.602368+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 132,
-    "candidates": 125,
+    "runs": 133,
+    "candidates": 127,
     "tier_a": 0,
     "tier_b": 13,
     "tier_c": 30,
-    "tier_d": 82,
+    "tier_d": 84,
     "intent_s": 0,
     "intent_a": 1,
     "intent_b": 4,
-    "intent_c": 6
+    "intent_c": 8
   },
   "by_industry": {
     "医美（轻医美）": 22,
-    "美容院（皮肤管理）": 17,
+    "美容院（皮肤管理）": 19,
     "口腔（牙科）": 15,
     "少儿 STEM·英语": 12,
     "马术俱乐部": 10,
@@ -33,7 +33,7 @@
   "by_tier": {
     "B": 13,
     "C": 30,
-    "D": 82
+    "D": 84
   },
   "runs": [
     {
@@ -2919,6 +2919,32 @@
         "pruned_queries_skipped": 5,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-24_154824",
+      "file": "2026-12-24_154824.json",
+      "industry": "美容院（皮肤管理）",
+      "keywords": [
+        "美容院 开店",
+        "开美容院 成本 北京",
+        "美容院 找铺"
+      ],
+      "city_variant": "北京",
+      "generated_at": "2026-12-24T15:48:24.015539+00:00",
+      "stats": {
+        "videos_scanned": 12,
+        "videos_kept": 2,
+        "comments_scanned": 0,
+        "candidates": 2,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 0,
+        "intent_c": 2,
+        "pruned_queries_skipped": 1,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -5099,6 +5125,46 @@
       "seen_runs": 1
     },
     {
+      "username": "HY皮肤管理产品订货号",
+      "user_url": "https://space.bilibili.com/560739221",
+      "role": "video_author",
+      "author_kind": "service_provider",
+      "intent": "C",
+      "intent_evidence": "service_provider：非采购方",
+      "video_url": "https://www.bilibili.com/video/BV1ZWp26QEF2",
+      "video_title": "皮肤管理开店选品看这里，2026院线品牌合集",
+      "video_published_at": "2026-10-19",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 开店",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 4,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "疑似运营/营销服务商，是卖方而非付费方",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "内容为媒体/服务商选题，非自身需求",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "66 天前"
+      },
+      "weighted_score": 47,
+      "tier": "D",
+      "cause": "open",
+      "purchase": "选址评估+开业获客",
+      "first_seen_run": "2026-12-24_154824",
+      "last_seen_run": "2026-12-24_154824",
+      "seen_runs": 1
+    },
+    {
       "username": "乔拓云网上",
       "user_url": "https://space.bilibili.com/3546893906872464",
       "role": "video_author",
@@ -6960,6 +7026,46 @@
       "tier": "D",
       "first_seen_run": "2026-12-17_030043",
       "last_seen_run": "2026-12-17_030043",
+      "seen_runs": 1
+    },
+    {
+      "username": "狐团团美业门店增长",
+      "user_url": "https://space.bilibili.com/3546882632583991",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "intent": "C",
+      "intent_evidence": "无采购意图表达",
+      "video_url": "https://www.bilibili.com/video/BV1rFnv6QEWw",
+      "video_title": "美容院开业活动怎样接住第一批新客",
+      "video_published_at": "2026-10-21",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "美容院（皮肤管理）",
+      "keyword": "美容院 开店",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "美业门店增长顾问/内容号（讲美容院开业活动），非店主",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "招生意的干货不是开店需求",
+        "industry_fit": "明确属于「美容院（皮肤管理）」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "64 天前"
+      },
+      "weighted_score": 41,
+      "tier": "D",
+      "cause": "open",
+      "purchase": "选址评估+开业获客",
+      "first_seen_run": "2026-12-24_154824",
+      "last_seen_run": "2026-12-24_154824",
       "seen_runs": 1
     },
     {

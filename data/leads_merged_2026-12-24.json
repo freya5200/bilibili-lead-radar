@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T15:51:40.783116+00:00",
+  "generated_at": "2026-12-24T15:53:21.884676+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 135,
-    "candidates": 128,
+    "runs": 136,
+    "candidates": 130,
     "tier_a": 0,
     "tier_b": 13,
     "tier_c": 31,
-    "tier_d": 84,
+    "tier_d": 86,
     "intent_s": 0,
     "intent_a": 1,
-    "intent_b": 4,
+    "intent_b": 6,
     "intent_c": 9
   },
   "by_industry": {
@@ -21,8 +21,8 @@
     "口腔（牙科）": 15,
     "少儿 STEM·英语": 12,
     "普拉提": 11,
+    "网球": 11,
     "马术俱乐部": 10,
-    "网球": 9,
     "摄影·婚纱": 8,
     "高端瑜伽": 7,
     "健身私教": 5,
@@ -33,7 +33,7 @@
   "by_tier": {
     "B": 13,
     "C": 31,
-    "D": 84
+    "D": 86
   },
   "runs": [
     {
@@ -2995,6 +2995,32 @@
         "intent_b": 0,
         "intent_c": 1,
         "pruned_queries_skipped": 5,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-24_155213",
+      "file": "2026-12-24_155213.json",
+      "industry": "网球",
+      "keywords": [
+        "网球场 投资",
+        "网球 创业 广州",
+        "网球俱乐部 转让"
+      ],
+      "city_variant": "广州",
+      "generated_at": "2026-12-24T15:52:13.517590+00:00",
+      "stats": {
+        "videos_scanned": 7,
+        "videos_kept": 2,
+        "comments_scanned": 0,
+        "candidates": 2,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 2,
+        "intent_c": 0,
+        "pruned_queries_skipped": 3,
         "duplicates_removed": 0
       }
     }
@@ -7158,6 +7184,86 @@
       "purchase": "选址评估+开业获客",
       "first_seen_run": "2026-12-24_154824",
       "last_seen_run": "2026-12-24_154824",
+      "seen_runs": 1
+    },
+    {
+      "username": "网球财神发",
+      "user_url": "https://space.bilibili.com/3691004028783405",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "intent": "B",
+      "intent_evidence": "车贬值？不如投资网球场稳盈利 ",
+      "video_url": "https://www.bilibili.com/video/BV1Nea865E98",
+      "video_title": "谁还在全款买车贬值？不如投资网球场稳盈利",
+      "video_published_at": "2026-09-27",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "网球",
+      "keyword": "网球场 投资",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "网球馆运营内容号（投资网球场稳盈利话术）",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "供应商/内容号推广，不是场馆老板需求",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "88 天前"
+      },
+      "weighted_score": 41,
+      "tier": "D",
+      "cause": "open",
+      "purchase": "选址评估+开业获客",
+      "first_seen_run": "2026-12-24_155213",
+      "last_seen_run": "2026-12-24_155213",
+      "seen_runs": 1
+    },
+    {
+      "username": "隆旗体育",
+      "user_url": "https://space.bilibili.com/668954234",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "intent": "B",
+      "intent_evidence": "资建议，丙烯酸网球场建设成本 未来网球场市场卷不卷，",
+      "video_url": "https://www.bilibili.com/video/BV1ec4e69E7g",
+      "video_title": "投资建网球场，到底赚不赚钱？网球俱乐部投资建议，丙烯酸网球场建设成本",
+      "video_published_at": "2026-11-06",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "网球",
+      "keyword": "网球场 投资",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 4
+      },
+      "reasons": {
+        "decision_power": "网球场建设/材料商（丙烯酸球场建设成本）",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "供应商/内容号推广，不是场馆老板需求",
+        "industry_fit": "明确属于「网球」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "48 天前"
+      },
+      "weighted_score": 41,
+      "tier": "D",
+      "cause": "open",
+      "purchase": "选址评估+开业获客",
+      "first_seen_run": "2026-12-24_155213",
+      "last_seen_run": "2026-12-24_155213",
       "seen_runs": 1
     },
     {

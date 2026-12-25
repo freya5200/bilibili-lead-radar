@@ -1,6 +1,6 @@
 {
-  "version": "v55",
-  "updated_at": "2026-12-25T13:02:34+08:00",
+  "version": "v56",
+  "updated_at": "2026-12-25T18:07:45+08:00",
   "queries": [
     {
       "q": "我开了高尔夫球场 选址",
@@ -133,7 +133,7 @@
       "behavior_signal": "高尔夫 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -167,7 +167,7 @@
       "behavior_signal": "私域 复购 怎么留住",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -201,10 +201,10 @@
       "behavior_signal": "高尔夫 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:07:45+08:00"
     },
     {
       "q": "高尔夫 新规 政策 2026 得怎么适配",
@@ -218,7 +218,7 @@
       "behavior_signal": "高尔夫 新规 政策 2026 得怎么适配",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -235,10 +235,10 @@
       "behavior_signal": "新店器械 预算 我在算",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:07:45+08:00"
     },
     {
       "q": "我准备开第四家高尔夫练习场 怎么选址",
@@ -371,7 +371,7 @@
       "behavior_signal": "找铺面 装修 马术俱乐部 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -490,10 +490,10 @@
       "behavior_signal": "招不到马术教练 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:07:45+08:00"
     },
     {
       "q": "马术 新规 政策 2026 得怎么适配",
@@ -507,10 +507,10 @@
       "behavior_signal": "马术 新规 政策 2026 得怎么适配",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:07:45+08:00"
     },
     {
       "q": "设备什么时候采购 我在纠结",
@@ -524,10 +524,10 @@
       "behavior_signal": "设备什么时候采购 我在纠结",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:07:45+08:00"
     },
     {
       "q": "新店器械 预算 我在算",
@@ -541,7 +541,7 @@
       "behavior_signal": "新店器械 预算 我在算",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 9,
+      "calls": 10,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -677,7 +677,7 @@
       "behavior_signal": "找铺面 装修 宠物店 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -728,7 +728,7 @@
       "behavior_signal": "这个月一个新客户都没来",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 3,
       "new_unique": 0,
       "retired_at": null
@@ -796,7 +796,7 @@
       "behavior_signal": "招不到宠物美容师 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -813,7 +813,7 @@
       "behavior_signal": "宠物店 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -847,10 +847,10 @@
       "behavior_signal": "新店器械 预算 我在算",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 9,
+      "calls": 10,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:07:45+08:00"
     },
     {
       "q": "我准备开第四家高端宠物店 怎么选址",
@@ -932,10 +932,10 @@
       "behavior_signal": "我准备开第二家高尔夫练习场 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:07:45+08:00"
     },
     {
       "q": "高尔夫球会 老会员转介绍怎么提",
@@ -949,7 +949,7 @@
       "behavior_signal": "高尔夫球会 老会员转介绍怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -966,7 +966,7 @@
       "behavior_signal": "练习场 设备采购 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -983,7 +983,7 @@
       "behavior_signal": "高尔夫 会员 续卡 转化 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1000,7 +1000,7 @@
       "behavior_signal": "我准备开第二家马术俱乐部 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1017,7 +1017,7 @@
       "behavior_signal": "马术俱乐部 老会员转介绍怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1034,7 +1034,7 @@
       "behavior_signal": "马场 买马 装修 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 3,
       "new_unique": 0,
       "retired_at": null
@@ -1051,7 +1051,7 @@
       "behavior_signal": "马术 会员 续课 转化 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -1068,10 +1068,10 @@
       "behavior_signal": "我准备开第二家高端宠物店 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:07:45+08:00"
     },
     {
       "q": "宠物店 老客户转介绍怎么提",
@@ -1085,10 +1085,10 @@
       "behavior_signal": "宠物店 老客户转介绍怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:07:45+08:00"
     },
     {
       "q": "宠物店 设备采购 预算 我在控",
@@ -1102,7 +1102,7 @@
       "behavior_signal": "宠物店 设备采购 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1119,7 +1119,7 @@
       "behavior_signal": "宠物店 会员 续卡 转化 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4400,7 +4400,7 @@
       "behavior_signal": "求对比（租 vs 买、长期成本）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -4417,7 +4417,7 @@
       "behavior_signal": "求对比/求帮助（流失挽回）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4434,7 +4434,7 @@
       "behavior_signal": "求流程/条件（招商合作）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -4451,7 +4451,7 @@
       "behavior_signal": "求对比/求流程（合同租期）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -4468,7 +4468,7 @@
       "behavior_signal": "求对比/求帮助（流失挽回）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4485,8 +4485,8 @@
       "behavior_signal": "求报价/流程（预算采购）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 4,
-      "hits": 1,
+      "calls": 5,
+      "hits": 2,
       "new_unique": 0,
       "retired_at": null
     },
@@ -4502,7 +4502,7 @@
       "behavior_signal": "求对比（商场 vs 单店）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4519,7 +4519,7 @@
       "behavior_signal": "求对比/求帮助（复购）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4536,7 +4536,7 @@
       "behavior_signal": "求报价/流程（设备采购）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5063,7 +5063,7 @@
       "behavior_signal": "求对比/求报价（续租改造 vs 搬迁）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5080,7 +5080,7 @@
       "behavior_signal": "求流程/条件（团建包场获客）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -5097,7 +5097,7 @@
       "behavior_signal": "求报价（灯光改造预算）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5114,7 +5114,7 @@
       "behavior_signal": "求对比/求报价（续租改造 vs 搬迁）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5131,7 +5131,7 @@
       "behavior_signal": "求流程/条件（体验课招生）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5148,7 +5148,7 @@
       "behavior_signal": "求报价/流程（马匹采购）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5165,7 +5165,7 @@
       "behavior_signal": "求对比/求报价（续租改造 vs 搬迁）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5182,7 +5182,7 @@
       "behavior_signal": "求流程/条件（异业合作引流）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5199,7 +5199,7 @@
       "behavior_signal": "求报价（设备升级预算）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5726,7 +5726,7 @@
       "behavior_signal": "求帮助/避坑（施工超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5743,7 +5743,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5760,8 +5760,8 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -5777,8 +5777,8 @@
       "behavior_signal": "求帮助/避坑（施工超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -5794,7 +5794,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5811,7 +5811,7 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5828,7 +5828,7 @@
       "behavior_signal": "求帮助/避坑（装修超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5845,7 +5845,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5862,7 +5862,7 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6370,6 +6370,159 @@
       "root_cause": "私教器械采购成本与供应稳定性影响毛利与扩店投入",
       "trigger_event": "器械涨价/断供或新品引进，店主寻找供应商与报价",
       "behavior_signal": "求推荐/求报价（器械供应商）",
+      "signal_type": "找供应商",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "高尔夫练习场 消防 验收 整改 怎么过",
+      "industry_code": "07",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "07-H1e",
+      "root_cause": "消防验收整改不合规导致开业延期与额外改造成本",
+      "trigger_event": "开业前消防验收/整改，店主寻求合规通过路径",
+      "behavior_signal": "求流程/条件（消防验收）",
+      "signal_type": "流程条件",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "高尔夫 大众点评 差评 怎么处理",
+      "industry_code": "07",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "07-H2e",
+      "root_cause": "差评集中影响门店口碑与到店客流",
+      "trigger_event": "差评集中出现后，店主寻求处理与口碑修复方案",
+      "behavior_signal": "求帮助/避坑（差评处理）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "高尔夫 练习场 草坪 养护 设备 供应商 怎么选",
+      "industry_code": "07",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "07-H3e",
+      "root_cause": "草坪养护设备采购成本与供应稳定性影响运营",
+      "trigger_event": "设备涨价/断供或新品引进，店主寻找供应商与报价",
+      "behavior_signal": "求推荐/求报价（养护设备供应商）",
+      "signal_type": "找供应商",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "马术俱乐部 消防 验收 整改 怎么过",
+      "industry_code": "08",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "08-H1e",
+      "root_cause": "消防验收整改不合规导致开业延期与额外改造成本",
+      "trigger_event": "开业前消防验收/整改，店主寻求合规通过路径",
+      "behavior_signal": "求流程/条件（消防验收）",
+      "signal_type": "流程条件",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "马术俱乐部 大众点评 差评 怎么处理",
+      "industry_code": "08",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "08-H2e",
+      "root_cause": "差评集中影响门店口碑与到店客流",
+      "trigger_event": "差评集中出现后，店主寻求处理与口碑修复方案",
+      "behavior_signal": "求帮助/避坑（差评处理）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "马术 骑具 马鞍 供应商 怎么选",
+      "industry_code": "08",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "08-H3e",
+      "root_cause": "骑具马鞍采购成本与供应稳定性影响运营",
+      "trigger_event": "装备涨价/断供或新品引进，店主寻找供应商与报价",
+      "behavior_signal": "求推荐/求报价（骑具供应商）",
+      "signal_type": "找供应商",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "高端宠物店 消防 验收 整改 怎么过",
+      "industry_code": "13",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "13-H1e",
+      "root_cause": "消防验收整改不合规导致开业延期与额外改造成本",
+      "trigger_event": "开业前消防验收/整改，店主寻求合规通过路径",
+      "behavior_signal": "求流程/条件（消防验收）",
+      "signal_type": "流程条件",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "宠物店 大众点评 差评 怎么处理",
+      "industry_code": "13",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "13-H2e",
+      "root_cause": "差评集中影响门店口碑与到店客流",
+      "trigger_event": "差评集中出现后，店主寻求处理与口碑修复方案",
+      "behavior_signal": "求帮助/避坑（差评处理）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "宠物店 宠物 粮 供应商 怎么选",
+      "industry_code": "13",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "13-H3e",
+      "root_cause": "宠物粮采购成本与供应稳定性影响毛利与复购",
+      "trigger_event": "粮价上涨/断供或新品引进，店主寻找供应商与报价",
+      "behavior_signal": "求推荐/求报价（宠物粮供应商）",
       "signal_type": "找供应商",
       "roi": 0.0,
       "calls": 0,

@@ -2409,7 +2409,38 @@
         "tier_c": 0,
         "tier_d": 4
       }
+    },
+    {
+      "run_id": "20261225_180745",
+      "file": "20261225/20261225_180745.json",
+      "generated_at": "2026-12-25T18:07:45+08:00",
+      "industries": [
+        {
+          "code": "07",
+          "name": "高尔夫",
+          "tier": "220"
+        },
+        {
+          "code": "08",
+          "name": "马术俱乐部",
+          "tier": "160"
+        },
+        {
+          "code": "13",
+          "name": "高端宠物",
+          "tier": "220"
+        }
+      ],
+      "totals": {
+        "queries": 54,
+        "items_scanned": 540,
+        "candidates": 3,
+        "tier_a": 0,
+        "tier_b": 0,
+        "tier_c": 0,
+        "tier_d": 3
+      }
     }
   ],
-  "updated_at": "2026-12-25T13:02:34+08:00"
+  "updated_at": "2026-12-25T18:07:45+08:00"
 }

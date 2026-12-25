@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T10:07:35.207174+00:00",
+  "generated_at": "2026-12-25T10:09:45.916621+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 140,
+    "runs": 141,
     "candidates": 131,
     "tier_a": 0,
     "tier_b": 13,
@@ -3126,6 +3126,32 @@
         "intent_c": 1,
         "pruned_queries_skipped": 3,
         "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-25_100826",
+      "file": "2026-12-25_100826.json",
+      "industry": "健身私教",
+      "keywords": [
+        "健身工作室 转让",
+        "健身工作室 亏损 苏州",
+        "健身工作室 获客难"
+      ],
+      "city_variant": "苏州",
+      "generated_at": "2026-12-25T10:08:26.242584+00:00",
+      "stats": {
+        "videos_scanned": 9,
+        "videos_kept": 2,
+        "comments_scanned": 0,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 0,
+        "intent_c": 0,
+        "pruned_queries_skipped": 5,
+        "duplicates_removed": 1
       }
     }
   ],

@@ -1,6 +1,6 @@
 {
-  "version": "v56",
-  "updated_at": "2026-12-25T18:07:45+08:00",
+  "version": "v57",
+  "updated_at": "2026-12-25T18:16:52+08:00",
   "queries": [
     {
       "q": "我开了高尔夫球场 选址",
@@ -1187,7 +1187,7 @@
       "behavior_signal": "找铺面 装修 少儿艺术 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1204,7 +1204,7 @@
       "behavior_signal": "艺术培训 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1323,7 +1323,7 @@
       "behavior_signal": "艺术培训 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1340,10 +1340,10 @@
       "behavior_signal": "少儿艺术 新规 政策 2026 得怎么适配",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 9,
+      "calls": 10,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:16:52+08:00"
     },
     {
       "q": "设备什么时候采购 我在纠结",
@@ -1357,10 +1357,10 @@
       "behavior_signal": "设备什么时候采购 我在纠结",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 9,
+      "calls": 10,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:16:52+08:00"
     },
     {
       "q": "我准备开第四家少儿艺术机构 怎么选址",
@@ -1493,7 +1493,7 @@
       "behavior_signal": "找铺面 装修 少儿STEM 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1561,7 +1561,7 @@
       "behavior_signal": "少儿STEM 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1629,10 +1629,10 @@
       "behavior_signal": "少儿英语 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:16:52+08:00"
     },
     {
       "q": "少儿培训 新规 政策 2026 得怎么适配",
@@ -1646,7 +1646,7 @@
       "behavior_signal": "少儿培训 新规 政策 2026 得怎么适配",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1663,10 +1663,10 @@
       "behavior_signal": "我做少儿英语 五年 怎么续费",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 9,
+      "calls": 10,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:16:52+08:00"
     },
     {
       "q": "我准备开第四家少儿STEM机构 怎么选址",
@@ -1850,7 +1850,7 @@
       "behavior_signal": "这个月一个新客户都没来",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1918,7 +1918,7 @@
       "behavior_signal": "招不到摄影师 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -1935,10 +1935,10 @@
       "behavior_signal": "婚纱摄影 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:16:52+08:00"
     },
     {
       "q": "婚纱摄影 新规 政策 2026 得怎么适配",
@@ -1952,7 +1952,7 @@
       "behavior_signal": "婚纱摄影 新规 政策 2026 得怎么适配",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -1969,10 +1969,10 @@
       "behavior_signal": "设备什么时候采购 我在纠结",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:16:52+08:00"
     },
     {
       "q": "我准备开第四家婚纱摄影店 怎么选址",
@@ -2054,7 +2054,7 @@
       "behavior_signal": "我准备开第二家少儿艺术培训机构 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -2071,10 +2071,10 @@
       "behavior_signal": "艺术培训机构 老学员转介绍怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:16:52+08:00"
     },
     {
       "q": "新校区 装修 预算 我在控",
@@ -2088,7 +2088,7 @@
       "behavior_signal": "新校区 装修 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2105,7 +2105,7 @@
       "behavior_signal": "少儿音乐 续费 转化 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -2122,7 +2122,7 @@
       "behavior_signal": "我准备开第二家少儿STEM机构 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -2139,10 +2139,10 @@
       "behavior_signal": "少儿英语机构 老学员转介绍怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:16:52+08:00"
     },
     {
       "q": "新校区 教具采购 预算 我在控",
@@ -2156,7 +2156,7 @@
       "behavior_signal": "新校区 教具采购 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 4,
       "new_unique": 0,
       "retired_at": null
@@ -2173,7 +2173,7 @@
       "behavior_signal": "少儿STEM 续费 转化 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -2190,7 +2190,7 @@
       "behavior_signal": "我准备开第二家婚纱摄影工作室 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -2207,10 +2207,10 @@
       "behavior_signal": "摄影工作室 老客户转介绍怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-25T18:16:52+08:00"
     },
     {
       "q": "影棚 设备采购 预算 我在控",
@@ -2224,8 +2224,8 @@
       "behavior_signal": "影棚 设备采购 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 7,
-      "hits": 1,
+      "calls": 8,
+      "hits": 2,
       "new_unique": 0,
       "retired_at": null
     },
@@ -2241,7 +2241,7 @@
       "behavior_signal": "婚纱摄影 套餐 续订 转化 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -4553,7 +4553,7 @@
       "behavior_signal": "求对比（租 vs 买、长期成本）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -4570,7 +4570,7 @@
       "behavior_signal": "求对比/求帮助（流失挽回）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4587,8 +4587,8 @@
       "behavior_signal": "求流程/条件（招商合作）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
-      "hits": 0,
+      "calls": 4,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -4604,7 +4604,7 @@
       "behavior_signal": "求对比/求流程（合同租期）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4621,7 +4621,7 @@
       "behavior_signal": "求对比/求帮助（流失挽回）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4638,7 +4638,7 @@
       "behavior_signal": "求报价/流程（预算采购）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -4655,7 +4655,7 @@
       "behavior_signal": "求对比（商场 vs 单店）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -4672,7 +4672,7 @@
       "behavior_signal": "求对比/求帮助（复购）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 4,
       "new_unique": 0,
       "retired_at": null
@@ -4689,7 +4689,7 @@
       "behavior_signal": "求报价/流程（设备采购）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5216,7 +5216,7 @@
       "behavior_signal": "求对比/求报价（续租改造 vs 搬迁）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5233,7 +5233,7 @@
       "behavior_signal": "求流程/条件（暑期招生获客）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5250,7 +5250,7 @@
       "behavior_signal": "求报价（设备升级预算）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5267,7 +5267,7 @@
       "behavior_signal": "求对比/求报价（续租改造 vs 搬迁）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5284,7 +5284,7 @@
       "behavior_signal": "求流程/条件（异业合作引流）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5301,7 +5301,7 @@
       "behavior_signal": "求报价（设备升级预算）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5318,7 +5318,7 @@
       "behavior_signal": "求对比/求报价（续租改造 vs 搬迁）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -5335,7 +5335,7 @@
       "behavior_signal": "求流程/条件（旅拍获客引流）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5352,7 +5352,7 @@
       "behavior_signal": "求报价（器材升级预算）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5879,7 +5879,7 @@
       "behavior_signal": "求帮助/避坑（装修超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5896,7 +5896,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5913,8 +5913,8 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -5930,7 +5930,7 @@
       "behavior_signal": "求帮助/避坑（装修超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5947,7 +5947,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5964,8 +5964,8 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -5981,8 +5981,8 @@
       "behavior_signal": "求帮助/避坑（装修超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -5998,7 +5998,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6015,8 +6015,8 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -6523,6 +6523,159 @@
       "root_cause": "宠物粮采购成本与供应稳定性影响毛利与复购",
       "trigger_event": "粮价上涨/断供或新品引进，店主寻找供应商与报价",
       "behavior_signal": "求推荐/求报价（宠物粮供应商）",
+      "signal_type": "找供应商",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "少儿艺术 机构 消防 验收 整改 怎么过",
+      "industry_code": "09",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "09-H1e",
+      "root_cause": "消防验收整改不合规导致开业延期与额外改造成本",
+      "trigger_event": "开业前消防验收/整改，店主寻求合规通过路径",
+      "behavior_signal": "求流程/条件（消防验收）",
+      "signal_type": "流程条件",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "少儿艺术 机构 大众点评 差评 怎么处理",
+      "industry_code": "09",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "09-H2e",
+      "root_cause": "差评集中影响机构口碑与到店客流",
+      "trigger_event": "差评集中出现后，店主寻求处理与口碑修复方案",
+      "behavior_signal": "求帮助/避坑（差评处理）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "少儿艺术 培训机构 乐器 供应商 怎么选",
+      "industry_code": "09",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "09-H3e",
+      "root_cause": "乐器采购成本与供应稳定性影响毛利与开课",
+      "trigger_event": "乐器涨价/断供或新课引进，店主寻找供应商与报价",
+      "behavior_signal": "求推荐/求报价（乐器供应商）",
+      "signal_type": "找供应商",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "少儿STEM 机构 消防 验收 整改 怎么过",
+      "industry_code": "10",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "10-H1e",
+      "root_cause": "消防验收整改不合规导致开业延期与额外改造成本",
+      "trigger_event": "开业前消防验收/整改，店主寻求合规通过路径",
+      "behavior_signal": "求流程/条件（消防验收）",
+      "signal_type": "流程条件",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "少儿STEM 机构 大众点评 差评 怎么处理",
+      "industry_code": "10",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "10-H2e",
+      "root_cause": "差评集中影响机构口碑与到店客流",
+      "trigger_event": "差评集中出现后，店主寻求处理与口碑修复方案",
+      "behavior_signal": "求帮助/避坑（差评处理）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "少儿英语 教材 供应商 怎么选",
+      "industry_code": "10",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "10-H3e",
+      "root_cause": "教材采购成本与供应稳定性影响毛利与续班",
+      "trigger_event": "教材涨价/断供或新课引进，店主寻找供应商与报价",
+      "behavior_signal": "求推荐/求报价（教材供应商）",
+      "signal_type": "找供应商",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "婚纱摄影 工作室 消防 验收 整改 怎么过",
+      "industry_code": "12",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "12-H1e",
+      "root_cause": "消防验收整改不合规导致开业延期与额外改造成本",
+      "trigger_event": "开业前消防验收/整改，店主寻求合规通过路径",
+      "behavior_signal": "求流程/条件（消防验收）",
+      "signal_type": "流程条件",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "婚纱摄影 大众点评 差评 怎么处理",
+      "industry_code": "12",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "12-H2e",
+      "root_cause": "差评集中影响门店口碑与到店客流",
+      "trigger_event": "差评集中出现后，店主寻求处理与口碑修复方案",
+      "behavior_signal": "求帮助/避坑（差评处理）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "婚纱摄影 相册 相框 供应商 怎么选",
+      "industry_code": "12",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-25",
+      "hypothesis_id": "12-H3e",
+      "root_cause": "相册相框等后期产品采购成本与供应稳定性影响毛利",
+      "trigger_event": "产品涨价/断供或新品引进，店主寻找供应商与报价",
+      "behavior_signal": "求推荐/求报价（相册相框供应商）",
       "signal_type": "找供应商",
       "roi": 0.0,
       "calls": 0,

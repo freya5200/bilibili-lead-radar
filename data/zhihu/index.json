@@ -2440,7 +2440,38 @@
         "tier_c": 0,
         "tier_d": 3
       }
+    },
+    {
+      "run_id": "20261225_181652",
+      "file": "20261225/20261225_181652.json",
+      "generated_at": "2026-12-25T18:16:52+08:00",
+      "industries": [
+        {
+          "code": "09",
+          "name": "少儿艺术·音乐",
+          "tier": "256"
+        },
+        {
+          "code": "10",
+          "name": "少儿STEM·英语",
+          "tier": "256"
+        },
+        {
+          "code": "12",
+          "name": "摄影·婚纱",
+          "tier": "256"
+        }
+      ],
+      "totals": {
+        "queries": 54,
+        "items_scanned": 540,
+        "candidates": 6,
+        "tier_a": 0,
+        "tier_b": 0,
+        "tier_c": 0,
+        "tier_d": 6
+      }
     }
   ],
-  "updated_at": "2026-12-25T18:07:45+08:00"
+  "updated_at": "2026-12-25T18:16:52+08:00"
 }

@@ -1,28 +1,28 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T04:46:33.875904+00:00",
+  "generated_at": "2026-12-25T04:48:31.842442+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 137,
-    "candidates": 130,
+    "runs": 138,
+    "candidates": 131,
     "tier_a": 0,
     "tier_b": 13,
     "tier_c": 31,
-    "tier_d": 86,
+    "tier_d": 87,
     "intent_s": 0,
     "intent_a": 1,
     "intent_b": 6,
-    "intent_c": 9
+    "intent_c": 10
   },
   "by_industry": {
     "医美（轻医美）": 22,
     "美容院（皮肤管理）": 19,
     "口腔（牙科）": 15,
     "少儿 STEM·英语": 12,
+    "马术俱乐部": 11,
     "普拉提": 11,
     "网球": 11,
-    "马术俱乐部": 10,
     "摄影·婚纱": 8,
     "高端瑜伽": 7,
     "健身私教": 5,
@@ -33,7 +33,7 @@
   "by_tier": {
     "B": 13,
     "C": 31,
-    "D": 86
+    "D": 87
   },
   "runs": [
     {
@@ -3049,6 +3049,32 @@
         "pruned_queries_skipped": 5,
         "duplicates_removed": 0
       }
+    },
+    {
+      "run_id": "2026-12-25_044800",
+      "file": "2026-12-25_044800.json",
+      "industry": "马术俱乐部",
+      "keywords": [
+        "马术 转让",
+        "马术 亏损 成都",
+        "马术俱乐部 招合伙人"
+      ],
+      "city_variant": "成都",
+      "generated_at": "2026-12-25T04:48:00.418325+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 8,
+        "comments_scanned": 16,
+        "candidates": 1,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 1,
+        "intent_c": 12,
+        "pruned_queries_skipped": 4,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -5782,6 +5808,46 @@
       "tier": "D",
       "first_seen_run": "2026-12-20_050207",
       "last_seen_run": "2026-12-20_050207",
+      "seen_runs": 1
+    },
+    {
+      "username": "头马官拍马术摄影",
+      "user_url": "https://space.bilibili.com/3546904484907749",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "intent": "C",
+      "intent_evidence": "无采购意图表达",
+      "video_url": "https://www.bilibili.com/video/BV1W2SszQELn",
+      "video_title": "2026年山东省首届马术嘉年华来自山东骏腾马术俱乐部90cm场地障碍骑手修子晴好搭档马匹好歌剧",
+      "video_published_at": "2026-12-24",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "马术俱乐部",
+      "keyword": "马术俱乐部 招合伙人",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 3,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "赛事摄影服务商（山东省马术嘉年华），非俱乐部老板",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无开店/选址/缺客信号",
+        "industry_fit": "明确属于「马术俱乐部」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "1 天内，信号新鲜"
+      },
+      "weighted_score": 46,
+      "tier": "D",
+      "cause": "signal",
+      "purchase": "",
+      "first_seen_run": "2026-12-25_044800",
+      "last_seen_run": "2026-12-25_044800",
       "seen_runs": 1
     },
     {

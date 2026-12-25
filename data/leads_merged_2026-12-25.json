@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T13:47:18.795199+00:00",
+  "generated_at": "2026-12-25T15:01:53.331330+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 143,
+    "runs": 144,
     "candidates": 135,
     "tier_a": 0,
     "tier_b": 15,
@@ -3203,6 +3203,32 @@
         "intent_b": 4,
         "intent_c": 2,
         "pruned_queries_skipped": 5,
+        "duplicates_removed": 0
+      }
+    },
+    {
+      "run_id": "2026-12-25_150047",
+      "file": "2026-12-25_150047.json",
+      "industry": "医美（轻医美）",
+      "keywords": [
+        "医美 转让",
+        "医美 亏损 长沙",
+        "医美 扩店"
+      ],
+      "city_variant": "长沙",
+      "generated_at": "2026-12-25T15:00:47.256669+00:00",
+      "stats": {
+        "videos_scanned": 2,
+        "videos_kept": 8,
+        "comments_scanned": 20,
+        "candidates": 0,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 2,
+        "intent_c": 20,
+        "pruned_queries_skipped": 3,
         "duplicates_removed": 0
       }
     }

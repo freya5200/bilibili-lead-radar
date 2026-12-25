@@ -1,29 +1,29 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T10:09:45.916621+00:00",
+  "generated_at": "2026-12-25T11:02:45.769218+00:00",
   "source": "bilibili.com（中国大陆）",
   "description": "13 个高端线下服务行业的 B 站决策者线索合并集；六维评分 0-100，A≥80 / B 65-79 / C 50-64 / D <50。",
   "totals": {
-    "runs": 141,
-    "candidates": 131,
+    "runs": 142,
+    "candidates": 134,
     "tier_a": 0,
-    "tier_b": 13,
+    "tier_b": 15,
     "tier_c": 31,
-    "tier_d": 87,
+    "tier_d": 88,
     "intent_s": 0,
     "intent_a": 1,
-    "intent_b": 6,
-    "intent_c": 10
+    "intent_b": 7,
+    "intent_c": 12
   },
   "by_industry": {
     "医美（轻医美）": 22,
     "美容院（皮肤管理）": 19,
     "口腔（牙科）": 15,
     "少儿 STEM·英语": 12,
+    "摄影·婚纱": 11,
     "马术俱乐部": 11,
     "普拉提": 11,
     "网球": 11,
-    "摄影·婚纱": 8,
     "高端瑜伽": 7,
     "健身私教": 5,
     "高端宠物": 5,
@@ -31,9 +31,9 @@
     "高尔夫": 2
   },
   "by_tier": {
-    "B": 13,
+    "B": 15,
     "C": 31,
-    "D": 87
+    "D": 88
   },
   "runs": [
     {
@@ -3153,6 +3153,32 @@
         "pruned_queries_skipped": 5,
         "duplicates_removed": 1
       }
+    },
+    {
+      "run_id": "2026-12-25_110143",
+      "file": "2026-12-25_110143.json",
+      "industry": "摄影·婚纱",
+      "keywords": [
+        "摄影工作室 选址",
+        "婚纱摄影 转让 宁波",
+        "婚纱摄影 找铺"
+      ],
+      "city_variant": "宁波",
+      "generated_at": "2026-12-25T11:01:43.058380+00:00",
+      "stats": {
+        "videos_scanned": 1,
+        "videos_kept": 8,
+        "comments_scanned": 11,
+        "candidates": 3,
+        "tier_a": 0,
+        "tier_b": 0,
+        "intent_s": 0,
+        "intent_a": 0,
+        "intent_b": 3,
+        "intent_c": 9,
+        "pruned_queries_skipped": 4,
+        "duplicates_removed": 0
+      }
     }
   ],
   "candidates": [
@@ -3521,6 +3547,46 @@
       "seen_runs": 1
     },
     {
+      "username": "莫禾云集美食商业摄影",
+      "user_url": "https://space.bilibili.com/397772501",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "intent": "B",
+      "intent_evidence": "在商业摄影一线接单、持续经营了七八年的摄影团队的视角",
+      "video_url": "https://www.bilibili.com/video/BV1LDUGzqEd5",
+      "video_title": "AI时代商业摄影的出路在哪，聊聊一个7年商业摄影团队的现状",
+      "video_published_at": "2026-12-19",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "摄影·婚纱",
+      "keyword": "摄影工作室 选址",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 3,
+        "urgency": 3,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "账号即「莫禾云集」美食商业摄影工作室，标题自述 7 年团队现状，疑主理人",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "关注经营与成本，需求存在但未到签约时点",
+        "industry_fit": "明确属于「摄影·婚纱」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "6 天内，信号新鲜"
+      },
+      "weighted_score": 68,
+      "tier": "B",
+      "cause": "move",
+      "purchase": "选址评估",
+      "first_seen_run": "2026-12-25_110143",
+      "last_seen_run": "2026-12-25_110143",
+      "seen_runs": 1
+    },
+    {
       "username": "爱运动的龚老师",
       "user_url": "https://space.bilibili.com/76623430",
       "role": "video_author",
@@ -3590,6 +3656,46 @@
       "tier": "B",
       "first_seen_run": "2026-12-14_030037",
       "last_seen_run": "2026-12-14_030037",
+      "seen_runs": 1
+    },
+    {
+      "username": "静静婚纱摄影写真",
+      "user_url": "https://space.bilibili.com/3546919687162406",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "intent": "C",
+      "intent_evidence": "无采购意图表达",
+      "video_url": "https://www.bilibili.com/video/BV1mASKzuEeM",
+      "video_title": "【静静婚纱摄影】更新啦，赶紧来围观吧！",
+      "video_published_at": "2026-12-22",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "摄影·婚纱",
+      "keyword": "婚纱摄影 转让 宁波",
+      "scores": {
+        "decision_power": 3,
+        "pay_capacity": 4,
+        "urgency": 2,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "「静静婚纱摄影」店铺官方号（发店内更新），疑店主/主理人，未第一人称自述故 3 分",
+        "pay_capacity": "高端/高客单信号",
+        "urgency": "无明确需求信号",
+        "industry_fit": "明确属于「摄影·婚纱」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "3 天内，信号新鲜"
+      },
+      "weighted_score": 66,
+      "tier": "B",
+      "cause": "move",
+      "purchase": "选址评估",
+      "first_seen_run": "2026-12-25_110143",
+      "last_seen_run": "2026-12-25_110143",
       "seen_runs": 1
     },
     {
@@ -6946,6 +7052,46 @@
       "tier": "D",
       "first_seen_run": "2026-12-13_193822",
       "last_seen_run": "2026-12-13_193822",
+      "seen_runs": 1
+    },
+    {
+      "username": "摸鱼摄影师",
+      "user_url": "https://space.bilibili.com/108866409",
+      "role": "video_author",
+      "author_kind": "unknown_creator",
+      "intent": "C",
+      "intent_evidence": "无采购意图表达",
+      "video_url": "https://www.bilibili.com/video/BV1Qb1Cz3ESv",
+      "video_title": "我办了一场人人都能参与的摄影展",
+      "video_published_at": "2026-12-02",
+      "comment": null,
+      "comment_published_at": null,
+      "comment_likes": null,
+      "contact_hint": null,
+      "industry": "摄影·婚纱",
+      "keyword": "摄影工作室 选址",
+      "scores": {
+        "decision_power": 1,
+        "pay_capacity": 2,
+        "urgency": 1,
+        "industry_fit": 5,
+        "reachability": 3,
+        "freshness": 5
+      },
+      "reasons": {
+        "decision_power": "独立摄影师办摄影展（个人活动），非婚纱/摄影工作室老板",
+        "pay_capacity": "无明确规模信息，按中性估计",
+        "urgency": "办展不是开店/选址/获客需求",
+        "industry_fit": "明确属于「摄影·婚纱」",
+        "reachability": "UP 主可站内私信",
+        "freshness": "23 天内，信号新鲜"
+      },
+      "weighted_score": 43,
+      "tier": "D",
+      "cause": "move",
+      "purchase": "选址评估",
+      "first_seen_run": "2026-12-25_110143",
+      "last_seen_run": "2026-12-25_110143",
       "seen_runs": 1
     },
     {

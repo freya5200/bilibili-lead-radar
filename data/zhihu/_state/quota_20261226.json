@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-26",
+  "batch": "B1",
+  "used_total": 36,
+  "used_by_industry": {
+    "01": 18,
+    "02": 18
+  },
+  "buffer_used": 0,
+  "breaker_state": "closed",
+  "updated_at": "2026-12-26T10:28:52+08:00"
+}

@@ -422,3 +422,32 @@
 词库 ROI：A/B 命中×3 + 去重后新增 ÷ 调用；本批标记 retired_at 9 条、同日补 9 条新假设 query；批后 13 行业合计 234 启用，v57。
 
 已知限制：搜索接口不返回作者主页 URL，author_id 退化为 sha1(昵称)，user_url 置 null；正文已含在搜索结果中，未额外打开详情页；历史 L2 仅能用旧 excerpt 前 200 字代理指纹；L3 覆盖本次与 12-15/12-16/12-17/12-18/12-19/12-20/12-21/12-22/12-23/12-24 run 昵称（monthly index）。
+
+## B6 收尾与日报（20261225_235500）
+
+- 边界声明：我们只识别选址意图信号并交付线索，不做商圈分析，不做租金测算，不给开店建议。
+- 配额账：行业合计 234 + buffer 184 = 日累计 418；行业合计 234 ≤3316；buffer 184 ≤184；日累计 418 ≤3500；熔断 closed。
+- 详情补全：`zhihu creator detail/comments` 仅支持已授权用户本人内容，其他用户详情不可用；本轮 0 次详情调用；已完成队列正文/摘要来自 `zhihu search` 结果；未绕过登录墙。
+- 失败模式：0；B1-B5 errors 0；B6 errors 0。
+- 词库：v57；13 行业各 18 enabled（lineage 字段齐全）；本日 L5：B1–B5 每行业剪枝 3 条（累计 calls≥5、ROI 0）并各补 3 条新假设（共 39/39），B6 无淘汰/无补词；B6 补采 calls 已累加；词库 calls 合计 2282（跨日累计），今日各批调用合计 234 + buffer 184 = 418 与日累计一致。
+- schema_snapshot：顶层键 ['schema_version', 'run_id', 'generated_at', 'source', 'recent_days', 'cutoff', 'batch', 'vocab_version', 'quota_used_total', 'breaker_state', 'verification_used', 'scoring', 'queries', 'by_industry', 'candidates', 'totals', 'errors']；candidate 键 ['username', 'user_url', 'author_headline', 'author_badge', 'role', 'author_kind', 'content_type', 'content_id', 'content_title', 'content_url', 'content_excerpt', 'content_published_at', 'content_updated_at', 'age_days', 'votes', 'comments', 'authority_level', 'contact_hint', 'industry', 'industry_code', 'keyword', 'scores', 'reasons', 'weighted_score', 'tier', 'author_id', 'signal_family', 'decision_maker_evidence', 'suggested_angle', 'published_at_confidence', 'published_at_conflict', 'dedup']。
+- L1–L5 推导覆盖：13 行业见本文件各批段（B1 01/02；B2 03/04；B3 05/06/11；B4 07/08/13；B5 09/10/12）；L5 保留/剪枝记录：B1–B5 每行业剪枝 3 并补 3（见各批段词库 ROI 行），B6 buffer 补采 14 条/行业（02 16 条），无剪枝/无补词。
+- DoD：见 daily_report.md（12 项；A 层 0 条，第 4 项抽样按实际情况标注）。
+
+| 行业 | 计划 | 实采 | 扫描 | A | B | C | D |
+|---|---|---|---|---|---|---|---|
+| 01 医美（轻医美） | 320 | 14 | 140 | 0 | 0 | 0 | 1 |
+| 02 口腔（牙科） | 320 | 16 | 160 | 0 | 0 | 0 | 1 |
+| 03 美容院（皮肤管理） | 320 | 14 | 140 | 0 | 0 | 0 | 0 |
+| 04 普拉提 | 256 | 14 | 140 | 0 | 0 | 0 | 0 |
+| 05 高端瑜伽 | 256 | 14 | 140 | 0 | 0 | 0 | 1 |
+| 06 网球 | 220 | 14 | 140 | 0 | 0 | 0 | 2 |
+| 07 高尔夫 | 220 | 14 | 140 | 0 | 0 | 0 | 0 |
+| 08 马术俱乐部 | 160 | 14 | 140 | 0 | 0 | 0 | 0 |
+| 09 少儿艺术·音乐 | 256 | 14 | 140 | 0 | 0 | 0 | 0 |
+| 10 少儿STEM·英语 | 256 | 14 | 140 | 0 | 0 | 0 | 0 |
+| 11 健身私教 | 256 | 14 | 140 | 0 | 0 | 0 | 0 |
+| 12 摄影·婚纱 | 256 | 14 | 140 | 0 | 0 | 0 | 0 |
+| 13 高端宠物 | 220 | 14 | 140 | 0 | 0 | 0 | 0 |
+
+已知限制：搜索接口不返回作者主页 URL；author_id 退化为 sha1(昵称)；正文已含在搜索结果中；L2 用 excerpt 前 200 字；L3 覆盖 12-15/12-16/12-17/12-18/12-19/12-20/12-21/12-22/12-23/12-24/12-25 run。

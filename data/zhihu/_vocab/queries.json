@@ -1,6 +1,6 @@
 {
-  "version": "v59",
-  "updated_at": "2026-12-26T11:01:33+08:00",
+  "version": "v60",
+  "updated_at": "2026-12-26T13:19:47+08:00",
   "queries": [
     {
       "q": "我开了高尔夫球场 选址",
@@ -3533,7 +3533,7 @@
       "behavior_signal": "找铺面 装修 瑜伽馆 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -3567,7 +3567,7 @@
       "behavior_signal": "店址 客流 通勤 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -3652,7 +3652,7 @@
       "behavior_signal": "招不到瑜伽老师 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -3669,7 +3669,7 @@
       "behavior_signal": "瑜伽馆 团购 评价 转化低 怎么办",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 1,
       "retired_at": null
@@ -3703,7 +3703,7 @@
       "behavior_signal": "老会员 转介绍 活动 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 9,
+      "calls": 10,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -3720,10 +3720,10 @@
       "behavior_signal": "我准备开第五家高端瑜伽馆 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-26T13:19:47+08:00"
     },
     {
       "q": "瑜伽馆 老会员转介绍怎么提",
@@ -3737,10 +3737,10 @@
       "behavior_signal": "瑜伽馆 老会员转介绍怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-26T13:19:47+08:00"
     },
     {
       "q": "新店装修 预算 我在控",
@@ -3754,8 +3754,8 @@
       "behavior_signal": "新店装修 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 9,
-      "hits": 1,
+      "calls": 10,
+      "hits": 2,
       "new_unique": 0,
       "retired_at": null
     },
@@ -3771,10 +3771,10 @@
       "behavior_signal": "老会员 转介绍 活动 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-26T13:19:47+08:00"
     },
     {
       "q": "我开了网球场 选址",
@@ -3839,7 +3839,7 @@
       "behavior_signal": "找铺面 装修 网球场 什么时候开工",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -3856,7 +3856,7 @@
       "behavior_signal": "网球场 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 3,
       "new_unique": 0,
       "retired_at": null
@@ -3873,7 +3873,7 @@
       "behavior_signal": "店址 客流 车程 我怎么选",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -3907,7 +3907,7 @@
       "behavior_signal": "网球 获客 抖音 小红书 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -4009,10 +4009,10 @@
       "behavior_signal": "我做网球场 五年 怎么续课",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-26T13:19:47+08:00"
     },
     {
       "q": "我准备开第五家网球场 怎么选址",
@@ -4026,10 +4026,10 @@
       "behavior_signal": "我准备开第五家网球场 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-26T13:19:47+08:00"
     },
     {
       "q": "网球场 老学员转介绍怎么提",
@@ -4043,10 +4043,10 @@
       "behavior_signal": "网球场 老学员转介绍怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-26T13:19:47+08:00"
     },
     {
       "q": "新店装修 预算 我在控",
@@ -4060,7 +4060,7 @@
       "behavior_signal": "新店装修 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4077,7 +4077,7 @@
       "behavior_signal": "老学员 转介绍 活动 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4162,7 +4162,7 @@
       "behavior_signal": "私教工作室 搬迁 换地铺 怎么考虑",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -4264,10 +4264,10 @@
       "behavior_signal": "招不到私教教练 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-26T13:19:47+08:00"
     },
     {
       "q": "我准备开第二家健身私教工作室 怎么选址",
@@ -4281,10 +4281,10 @@
       "behavior_signal": "我准备开第二家健身私教工作室 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-26T13:19:47+08:00"
     },
     {
       "q": "我的私教工作室 续课怎么提",
@@ -4298,10 +4298,10 @@
       "behavior_signal": "我的私教工作室 续课怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-26T13:19:47+08:00"
     },
     {
       "q": "老会员 转介绍 活动 怎么做",
@@ -4315,7 +4315,7 @@
       "behavior_signal": "老会员 转介绍 活动 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4332,7 +4332,7 @@
       "behavior_signal": "我准备开第五家健身私教工作室 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4349,7 +4349,7 @@
       "behavior_signal": "私教工作室 老会员转介绍怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4366,7 +4366,7 @@
       "behavior_signal": "新店装修 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 8,
+      "calls": 9,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4383,7 +4383,7 @@
       "behavior_signal": "老会员 转介绍 活动 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4910,7 +4910,7 @@
       "behavior_signal": "求对比（租 vs 买、长期成本）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4927,7 +4927,7 @@
       "behavior_signal": "求对比/求帮助（流失挽回）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4944,7 +4944,7 @@
       "behavior_signal": "求流程/条件（招商合作）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -4961,7 +4961,7 @@
       "behavior_signal": "求对比/求流程（合同租期）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4978,7 +4978,7 @@
       "behavior_signal": "求对比/求帮助（流失挽回）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4995,7 +4995,7 @@
       "behavior_signal": "求报价/流程（设备采购）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -5012,7 +5012,7 @@
       "behavior_signal": "求对比（商场 vs 单店）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5029,7 +5029,7 @@
       "behavior_signal": "求对比/求帮助（续课复购）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5046,7 +5046,7 @@
       "behavior_signal": "求报价/流程（器械采购）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5573,7 +5573,7 @@
       "behavior_signal": "求帮助/避坑（装修超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5590,7 +5590,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5607,7 +5607,7 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -5624,7 +5624,7 @@
       "behavior_signal": "求帮助/避坑（施工超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5641,7 +5641,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5658,7 +5658,7 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5675,7 +5675,7 @@
       "behavior_signal": "求帮助/避坑（装修超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5692,7 +5692,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5709,7 +5709,7 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -6236,8 +6236,8 @@
       "behavior_signal": "求流程/条件（消防验收）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 2,
       "new_unique": 0,
       "retired_at": null
     },
@@ -6253,7 +6253,7 @@
       "behavior_signal": "求帮助/避坑（差评处理）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6270,8 +6270,8 @@
       "behavior_signal": "求推荐/求报价（辅具供应商）",
       "signal_type": "找供应商",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -6287,7 +6287,7 @@
       "behavior_signal": "求流程/条件（消防验收）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6304,8 +6304,8 @@
       "behavior_signal": "求帮助/避坑（差评处理）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -6321,7 +6321,7 @@
       "behavior_signal": "求推荐/求报价（设备供应商）",
       "signal_type": "找供应商",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6338,7 +6338,7 @@
       "behavior_signal": "求流程/条件（消防验收）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6355,7 +6355,7 @@
       "behavior_signal": "求帮助/避坑（差评处理）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6372,7 +6372,7 @@
       "behavior_signal": "求推荐/求报价（器械供应商）",
       "signal_type": "找供应商",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6878,6 +6878,159 @@
       "enabled_at": "2026-12-26",
       "hypothesis_id": "04-H3f",
       "root_cause": "普拉提教练短缺影响排课与客流承接",
+      "trigger_event": "工作室缺教练，店主急招或寻找招聘渠道",
+      "behavior_signal": "急招（教练招聘）",
+      "signal_type": "急招",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "瑜伽馆 环评 备案 怎么办",
+      "industry_code": "05",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-26",
+      "hypothesis_id": "05-H1f",
+      "root_cause": "环评/备案手续不齐导致开业合规风险与时间成本",
+      "trigger_event": "开业前办理环评备案，店主寻求流程与条件",
+      "behavior_signal": "求流程/条件（环评备案）",
+      "signal_type": "流程条件",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "瑜伽 年卡 退款 纠纷 怎么处理",
+      "industry_code": "05",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-26",
+      "hypothesis_id": "05-H2f",
+      "root_cause": "年卡预付费退款纠纷影响口碑、现金流与复购",
+      "trigger_event": "年卡退款/纠纷出现后，店主寻求处理方案",
+      "behavior_signal": "求帮助/避坑（退款纠纷）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "瑜伽 老师 招聘 怎么找",
+      "industry_code": "05",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-26",
+      "hypothesis_id": "05-H3f",
+      "root_cause": "瑜伽老师短缺影响排课与客流承接",
+      "trigger_event": "馆内缺老师，店主急招或寻找招聘渠道",
+      "behavior_signal": "急招（老师招聘）",
+      "signal_type": "急招",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "网球场 环评 备案 怎么办",
+      "industry_code": "06",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-26",
+      "hypothesis_id": "06-H1f",
+      "root_cause": "环评/备案手续不齐导致开业合规风险与时间成本",
+      "trigger_event": "开业前办理环评备案，店主寻求流程与条件",
+      "behavior_signal": "求流程/条件（环评备案）",
+      "signal_type": "流程条件",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "网球 培训 课时 退款 纠纷 怎么处理",
+      "industry_code": "06",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-26",
+      "hypothesis_id": "06-H2f",
+      "root_cause": "课时预付费退款纠纷影响口碑、现金流与复购",
+      "trigger_event": "课时退款/纠纷出现后，店主寻求处理方案",
+      "behavior_signal": "求帮助/避坑（退款纠纷）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "网球 教练 招聘 怎么找",
+      "industry_code": "06",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-26",
+      "hypothesis_id": "06-H3f",
+      "root_cause": "网球教练短缺影响排课与客流承接",
+      "trigger_event": "场馆缺教练，店主急招或寻找招聘渠道",
+      "behavior_signal": "急招（教练招聘）",
+      "signal_type": "急招",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "私教工作室 环评 备案 怎么办",
+      "industry_code": "11",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-26",
+      "hypothesis_id": "11-H1f",
+      "root_cause": "环评/备案手续不齐导致开业合规风险与时间成本",
+      "trigger_event": "开业前办理环评备案，店主寻求流程与条件",
+      "behavior_signal": "求流程/条件（环评备案）",
+      "signal_type": "流程条件",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "私教 课包 退款 纠纷 怎么处理",
+      "industry_code": "11",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-26",
+      "hypothesis_id": "11-H2f",
+      "root_cause": "课包预付费退款纠纷影响口碑、现金流与复购",
+      "trigger_event": "课包退款/纠纷出现后，店主寻求处理方案",
+      "behavior_signal": "求帮助/避坑（退款纠纷）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "健身私教 招聘 怎么找",
+      "industry_code": "11",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-26",
+      "hypothesis_id": "11-H3f",
+      "root_cause": "健身私教教练短缺影响排课与客流承接",
       "trigger_event": "工作室缺教练，店主急招或寻找招聘渠道",
       "behavior_signal": "急招（教练招聘）",
       "signal_type": "急招",

@@ -1,6 +1,6 @@
 {
-  "version": "v63",
-  "updated_at": "2026-12-27T10:39:01+08:00",
+  "version": "v64",
+  "updated_at": "2026-12-27T11:01:49+08:00",
   "queries": [
     {
       "q": "我开了高尔夫球场 选址",
@@ -2972,7 +2972,7 @@
       "behavior_signal": "这个月一个新客户都没来",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 12,
+      "calls": 13,
       "hits": 5,
       "new_unique": 2,
       "retired_at": null
@@ -3091,10 +3091,10 @@
       "behavior_signal": "皮肤管理店 老客复购怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 12,
+      "calls": 13,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-27T11:01:49+08:00"
     },
     {
       "q": "我准备开第五家皮肤管理店 怎么选址",
@@ -3108,7 +3108,7 @@
       "behavior_signal": "我准备开第五家皮肤管理店 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -3125,10 +3125,10 @@
       "behavior_signal": "皮肤管理店 老客转介绍怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-27T11:01:49+08:00"
     },
     {
       "q": "新店装修 预算 我在控",
@@ -3142,10 +3142,10 @@
       "behavior_signal": "新店装修 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 9,
+      "calls": 10,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-27T11:01:49+08:00"
     },
     {
       "q": "老客户 转介绍 活动 怎么跟进",
@@ -3159,7 +3159,7 @@
       "behavior_signal": "老客户 转介绍 活动 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -3312,7 +3312,7 @@
       "behavior_signal": "老学员 怎么复学 带来新学员",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 12,
+      "calls": 13,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -3397,10 +3397,10 @@
       "behavior_signal": "我准备开第三家普拉提工作室 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-27T11:01:49+08:00"
     },
     {
       "q": "我准备开第五家普拉提工作室 怎么选址",
@@ -3414,10 +3414,10 @@
       "behavior_signal": "我准备开第五家普拉提工作室 怎么选址",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-27T11:01:49+08:00"
     },
     {
       "q": "普拉提工作室 老学员转介绍怎么提",
@@ -3431,10 +3431,10 @@
       "behavior_signal": "普拉提工作室 老学员转介绍怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-27T11:01:49+08:00"
     },
     {
       "q": "新店装修 预算 我在控",
@@ -3448,7 +3448,7 @@
       "behavior_signal": "新店装修 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 9,
+      "calls": 10,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -3465,7 +3465,7 @@
       "behavior_signal": "老学员 转介绍 活动 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 12,
+      "calls": 13,
       "hits": 2,
       "new_unique": 1,
       "retired_at": null
@@ -4808,7 +4808,7 @@
       "behavior_signal": "求对比（租 vs 买、长期成本）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4825,7 +4825,7 @@
       "behavior_signal": "求对比/求帮助（流失挽回）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4842,7 +4842,7 @@
       "behavior_signal": "求流程/条件（招商合作）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -4859,7 +4859,7 @@
       "behavior_signal": "求对比/求流程（合同租期）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -4876,7 +4876,7 @@
       "behavior_signal": "求对比/求帮助（流失挽回）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -4893,7 +4893,7 @@
       "behavior_signal": "求报价/流程（器械采购）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 5,
+      "calls": 6,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5471,7 +5471,7 @@
       "behavior_signal": "求帮助/避坑（装修超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -5488,7 +5488,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -5505,7 +5505,7 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -5522,7 +5522,7 @@
       "behavior_signal": "求帮助/避坑（装修超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -5539,7 +5539,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5556,7 +5556,7 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -6134,7 +6134,7 @@
       "behavior_signal": "求流程/条件（消防验收）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6151,7 +6151,7 @@
       "behavior_signal": "求帮助/避坑（差评处理）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6168,7 +6168,7 @@
       "behavior_signal": "求推荐/求报价（院线产品供应商）",
       "signal_type": "找供应商",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6185,7 +6185,7 @@
       "behavior_signal": "求流程/条件（消防验收）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6202,7 +6202,7 @@
       "behavior_signal": "求帮助/避坑（差评处理）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6219,7 +6219,7 @@
       "behavior_signal": "求推荐/求报价（器械供应商）",
       "signal_type": "找供应商",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6797,8 +6797,8 @@
       "behavior_signal": "求流程/条件（环评备案）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -6814,8 +6814,8 @@
       "behavior_signal": "求帮助/避坑（退款纠纷）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -6831,7 +6831,7 @@
       "behavior_signal": "急招（美容师招聘）",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6848,8 +6848,8 @@
       "behavior_signal": "求流程/条件（环评备案）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -6865,8 +6865,8 @@
       "behavior_signal": "求帮助/避坑（退款纠纷）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 2,
       "new_unique": 0,
       "retired_at": null
     },
@@ -6882,7 +6882,7 @@
       "behavior_signal": "急招（教练招聘）",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -7441,6 +7441,108 @@
       "root_cause": "牙椅/诊疗设备故障影响接诊与营收，现有维修方案失效",
       "trigger_event": "设备故障或过保，店主寻找维修与替代方案",
       "behavior_signal": "找供应商/求报价（设备维修）",
+      "signal_type": "找供应商",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "美容院 转让 接手 怎么谈",
+      "industry_code": "03",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-27",
+      "hypothesis_id": "03-H1g",
+      "root_cause": "现成美容院转让/接手可快速获得客源与装修，但需评估转让费与租约风险",
+      "trigger_event": "看到转让信息或接手机会，店主评估转让条件与合同",
+      "behavior_signal": "求流程/条件（转让接手）",
+      "signal_type": "转让接手",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "美容院 同商圈 新店 竞争 怎么应对",
+      "industry_code": "03",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-27",
+      "hypothesis_id": "03-H2g",
+      "root_cause": "同商圈新店分流导致客流与转化下滑",
+      "trigger_event": "隔壁/同商圈新店开业或促销，店主寻找应对方案",
+      "behavior_signal": "求对比/求帮助（竞争应对）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "美容院 仪器 故障 维修 怎么找",
+      "industry_code": "03",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-27",
+      "hypothesis_id": "03-H3g",
+      "root_cause": "美容仪器故障/停摆影响服务与营收，现有维修方案失效",
+      "trigger_event": "仪器故障或过保，店主寻找维修与替代方案",
+      "behavior_signal": "找供应商/求报价（设备维修）",
+      "signal_type": "找供应商",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "普拉提工作室 转让 接手 怎么谈",
+      "industry_code": "04",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-27",
+      "hypothesis_id": "04-H1g",
+      "root_cause": "现成工作室转让/接手可快速获得会员与器械，但需评估转让费与租约风险",
+      "trigger_event": "看到转让信息或接手机会，店主评估转让条件与合同",
+      "behavior_signal": "求流程/条件（转让接手）",
+      "signal_type": "转让接手",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "普拉提 同商圈 新店 竞争 怎么应对",
+      "industry_code": "04",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-27",
+      "hypothesis_id": "04-H2g",
+      "root_cause": "同商圈新店分流导致客流与转化下滑",
+      "trigger_event": "隔壁/同商圈新店开业或促销，店主寻找应对方案",
+      "behavior_signal": "求对比/求帮助（竞争应对）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "普拉提 器械 故障 维修 怎么找",
+      "industry_code": "04",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-27",
+      "hypothesis_id": "04-H3g",
+      "root_cause": "普拉提器械故障/停摆影响排课与营收，现有维修方案失效",
+      "trigger_event": "器械故障或过保，店主寻找维修与替代方案",
+      "behavior_signal": "找供应商/求报价（器械维修）",
       "signal_type": "找供应商",
       "roi": 0.0,
       "calls": 0,

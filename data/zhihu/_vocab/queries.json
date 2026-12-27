@@ -1,6 +1,6 @@
 {
-  "version": "v62",
-  "updated_at": "2026-12-26T23:12:27+08:00",
+  "version": "v63",
+  "updated_at": "2026-12-27T10:39:01+08:00",
   "queries": [
     {
       "q": "我开了高尔夫球场 选址",
@@ -2292,7 +2292,7 @@
       "behavior_signal": "房租涨了三成 要不要续租",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 12,
+      "calls": 13,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -2360,7 +2360,7 @@
       "behavior_signal": "这个月一个新客户都没招到",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 12,
+      "calls": 13,
       "hits": 13,
       "new_unique": 2,
       "retired_at": null
@@ -2377,7 +2377,7 @@
       "behavior_signal": "轻医美 获客 投流 怎么做",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 12,
+      "calls": 13,
       "hits": 3,
       "new_unique": 2,
       "retired_at": null
@@ -2428,7 +2428,7 @@
       "behavior_signal": "设备什么时候采购 我在纠结",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 12,
+      "calls": 13,
       "hits": 2,
       "new_unique": 1,
       "retired_at": null
@@ -2462,7 +2462,7 @@
       "behavior_signal": "我的皮肤管理店 客单价怎么提",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 11,
+      "calls": 12,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -2479,8 +2479,8 @@
       "behavior_signal": "新店仪器 预算 我在算",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 12,
-      "hits": 2,
+      "calls": 13,
+      "hits": 3,
       "new_unique": 2,
       "retired_at": null
     },
@@ -2530,8 +2530,8 @@
       "behavior_signal": "新店装修 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 12,
-      "hits": 2,
+      "calls": 13,
+      "hits": 3,
       "new_unique": 1,
       "retired_at": null
     },
@@ -2700,7 +2700,7 @@
       "behavior_signal": "老患者 怎么复查 带来新患者",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 12,
+      "calls": 13,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -2734,7 +2734,7 @@
       "behavior_signal": "招不到正畸师 怎么办",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 12,
+      "calls": 13,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -2751,7 +2751,7 @@
       "behavior_signal": "开业招聘合作 什么时候排",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 12,
+      "calls": 13,
       "hits": 2,
       "new_unique": 1,
       "retired_at": null
@@ -2785,7 +2785,7 @@
       "behavior_signal": "新店器械 预算 我在算",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 12,
+      "calls": 13,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -2836,10 +2836,10 @@
       "behavior_signal": "新店装修 预算 我在控",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 11,
+      "calls": 12,
       "hits": 0,
       "new_unique": 1,
-      "retired_at": null
+      "retired_at": "2026-12-27T10:39:01+08:00"
     },
     {
       "q": "老客户 转介绍 活动 怎么跟进",
@@ -2853,10 +2853,10 @@
       "behavior_signal": "老客户 转介绍 活动 怎么跟进",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 10,
+      "calls": 11,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-27T10:39:01+08:00"
     },
     {
       "q": "我开了皮肤管理店 选址",
@@ -4723,10 +4723,10 @@
       "behavior_signal": "求对比/求帮助（流失挽回）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 1,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-27T10:39:01+08:00"
     },
     {
       "q": "轻医美 仪器 展会 合作 招商 怎么做",
@@ -4740,10 +4740,10 @@
       "behavior_signal": "求流程/条件（招商合作）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 5,
+      "calls": 6,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-27T10:39:01+08:00"
     },
     {
       "q": "口腔诊所 场地 租期 押金 合同 怎么谈",
@@ -4757,10 +4757,10 @@
       "behavior_signal": "求对比/求流程（合同租期）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 7,
+      "calls": 8,
       "hits": 0,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-27T10:39:01+08:00"
     },
     {
       "q": "口腔 患者 复诊 流失 怎么挽回 回访",
@@ -4774,7 +4774,7 @@
       "behavior_signal": "求对比/求帮助（复诊挽回）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -4791,7 +4791,7 @@
       "behavior_signal": "求报价/流程（设备采购）",
       "signal_type": "求报价",
       "roi": 0.0,
-      "calls": 6,
+      "calls": 7,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5369,10 +5369,10 @@
       "behavior_signal": "求帮助/避坑（装修超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
-      "retired_at": null
+      "retired_at": "2026-12-27T10:39:01+08:00"
     },
     {
       "q": "轻医美 咨询 到店 转化率 低 怎么提升",
@@ -5386,7 +5386,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5403,7 +5403,7 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -5420,7 +5420,7 @@
       "behavior_signal": "求帮助/避坑（装修超支）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 5,
+      "calls": 6,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -5437,7 +5437,7 @@
       "behavior_signal": "求对比/求帮助（转化提升）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -5454,7 +5454,7 @@
       "behavior_signal": "求对比（租赁 vs 买断）",
       "signal_type": "求对比",
       "roi": 0.0,
-      "calls": 4,
+      "calls": 5,
       "hits": 2,
       "new_unique": 0,
       "retired_at": null
@@ -6032,7 +6032,7 @@
       "behavior_signal": "求流程/条件（消防验收）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6049,7 +6049,7 @@
       "behavior_signal": "求帮助/避坑（差评处理）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -6066,7 +6066,7 @@
       "behavior_signal": "求推荐/求报价（耗材供应商）",
       "signal_type": "找供应商",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6083,7 +6083,7 @@
       "behavior_signal": "求流程/条件（消防验收）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 3,
+      "calls": 4,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6100,7 +6100,7 @@
       "behavior_signal": "求帮助/避坑（差评处理）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 1,
       "new_unique": 0,
       "retired_at": null
@@ -6117,7 +6117,7 @@
       "behavior_signal": "求推荐/求报价（耗材供应商）",
       "signal_type": "找供应商",
       "roi": 0.0,
-      "calls": 2,
+      "calls": 3,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6695,8 +6695,8 @@
       "behavior_signal": "求流程/条件（环评备案）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -6712,8 +6712,8 @@
       "behavior_signal": "求帮助/避坑（退款纠纷）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -6729,8 +6729,8 @@
       "behavior_signal": "急招（医生招聘）",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -6746,7 +6746,7 @@
       "behavior_signal": "求流程/条件（环评备案）",
       "signal_type": "流程条件",
       "roi": 0.0,
-      "calls": 1,
+      "calls": 2,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -6763,8 +6763,8 @@
       "behavior_signal": "求帮助/避坑（退款纠纷）",
       "signal_type": "具体求助",
       "roi": 0.0,
-      "calls": 0,
-      "hits": 0,
+      "calls": 1,
+      "hits": 1,
       "new_unique": 0,
       "retired_at": null
     },
@@ -6780,7 +6780,7 @@
       "behavior_signal": "急招（牙医招聘）",
       "signal_type": "急招",
       "roi": 0.0,
-      "calls": 0,
+      "calls": 1,
       "hits": 0,
       "new_unique": 0,
       "retired_at": null
@@ -7340,6 +7340,108 @@
       "trigger_event": "工作室缺摄影师或化妆师，店主急招或寻找招聘渠道",
       "behavior_signal": "急招（摄影师/化妆师招聘）",
       "signal_type": "急招",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "轻医美 诊所 转让 接手 怎么谈",
+      "industry_code": "01",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-27",
+      "hypothesis_id": "01-H1g",
+      "root_cause": "现成诊所转让/接手可快速获得牌照与装修，但需评估转让费与租约风险",
+      "trigger_event": "看到转让信息或接手机会，店主评估转让条件与合同",
+      "behavior_signal": "求流程/条件（转让接手）",
+      "signal_type": "转让接手",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "轻医美 同商圈 新店 竞争 怎么应对",
+      "industry_code": "01",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-27",
+      "hypothesis_id": "01-H2g",
+      "root_cause": "同商圈新店分流导致客流与转化下滑",
+      "trigger_event": "隔壁/同商圈新店开业或促销，店主寻找应对方案",
+      "behavior_signal": "求对比/求帮助（竞争应对）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "轻医美 设备 故障 维修 怎么找",
+      "industry_code": "01",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-27",
+      "hypothesis_id": "01-H3g",
+      "root_cause": "设备故障/停摆影响项目开展与营收，现有维修方案失效",
+      "trigger_event": "仪器故障或过保，店主寻找维修与替代方案",
+      "behavior_signal": "找供应商/求报价（设备维修）",
+      "signal_type": "找供应商",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "口腔诊所 转让 接手 怎么谈",
+      "industry_code": "02",
+      "signal_family": "S1",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-27",
+      "hypothesis_id": "02-H1g",
+      "root_cause": "现成诊所转让/接手可快速获得牌照与装修，但需评估转让费与租约风险",
+      "trigger_event": "看到转让信息或接手机会，店主评估转让条件与合同",
+      "behavior_signal": "求流程/条件（转让接手）",
+      "signal_type": "转让接手",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "口腔 同商圈 新店 竞争 怎么应对",
+      "industry_code": "02",
+      "signal_family": "S2",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-27",
+      "hypothesis_id": "02-H2g",
+      "root_cause": "同商圈新店分流导致客流与转化下滑",
+      "trigger_event": "隔壁/同商圈新店开业或促销，店主寻找应对方案",
+      "behavior_signal": "求对比/求帮助（竞争应对）",
+      "signal_type": "具体求助",
+      "roi": 0.0,
+      "calls": 0,
+      "hits": 0,
+      "new_unique": 0,
+      "retired_at": null
+    },
+    {
+      "q": "牙科 椅位 设备 故障 维修 怎么找",
+      "industry_code": "02",
+      "signal_family": "S3",
+      "source": "hypothesis",
+      "enabled_at": "2026-12-27",
+      "hypothesis_id": "02-H3g",
+      "root_cause": "牙椅/诊疗设备故障影响接诊与营收，现有维修方案失效",
+      "trigger_event": "设备故障或过保，店主寻找维修与替代方案",
+      "behavior_signal": "找供应商/求报价（设备维修）",
+      "signal_type": "找供应商",
       "roi": 0.0,
       "calls": 0,
       "hits": 0,
